@@ -13,7 +13,7 @@ deals.json 의 형식(새 스키마):
   "note": "가격 확인 기준 안내 문구",
   "deals": [ { id, name, brand, price, was, disc, unitLabel, unitValue, unitBase,
                unitWord, badges[], condition, source, sourceNote, checked, url,
-               refUrl, note, ages[], cat, emoji, addedAt }, ... ],
+               refUrl, note, ages[], cat, emoji, image, addedAt }, ... ],
   "lives": [ { id, date, time, platform, title, tag, note, url }, ... ]
 }
 """
