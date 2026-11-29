@@ -103,6 +103,7 @@
   .thumb{position:relative;aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden}
   .thumb::before{content:"";position:absolute;left:50%;top:50%;width:58%;padding-bottom:58%;transform:translate(-50%,-50%);border-radius:50%;background:rgba(255,255,255,.5)}
   .thumb .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block;background:#fff}
+  .thumb.has-img .wm{display:none}
   .thumb .emoji{position:relative;font-size:40px;filter:drop-shadow(0 5px 8px rgba(80,40,20,.16))}
   .thumb .wm{position:absolute;right:9px;bottom:7px;font-size:9.5px;font-weight:800;color:rgba(122,80,64,.62);letter-spacing:-.2px;max-width:60%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;background:rgba(255,255,255,.78);padding:1px 5px;border-radius:5px}
   .thumb .catmark{position:absolute;bottom:8px;left:9px;font-size:9.5px;font-weight:700;color:#8A7C76;background:rgba(255,255,255,.75);padding:2px 6px;border-radius:6px;letter-spacing:-.2px}
@@ -586,7 +587,7 @@ const EMBEDDED = {"updatedAt":"2026-11-29T10:00:00+09:00","note":"가격은 확�
     var badges = (d.badges||[]).map(function(b){ return '<span class="bdg '+badgeClass(b)+'">'+escapeHtml(b)+'</span>'; }).join("");
     var fresh = !!state.newIds[d.id];
     return '<article class="card" data-id="'+escapeHtml(d.id)+'" tabindex="0" role="button" aria-label="'+escapeHtml(d.name)+' 상세 보기">'
-      + '<div class="thumb" style="background:'+(GRAD[d.cat]||GRAD["유아용품"])+'">'
+      + '<div class="thumb'+(d.image?' has-img':'')+'" style="background:'+(GRAD[d.cat]||GRAD["유아용품"])+'">'
       +   '<span class="emoji" aria-hidden="true">'+escapeHtml(d.emoji||EMOJI[d.cat]||"🛍")+'</span>'
       +   (d.image? '<img class="pimg" src="'+escapeHtml(d.image)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">' : '')
       +   '<span class="catmark">'+escapeHtml(d.cat)+'</span>'
