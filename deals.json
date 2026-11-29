@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:15:00+09:00",
+  "updatedAt": "2026-11-29T13:35:00+09:00",
   "note": "가격은 확인 시점에 판매처 페이지에서 직접 확인한 값입니다. 쿠폰·멤버십·카드 조건에 따라 결제가가 달라질 수 있습니다.",
   "deals": [
     {
@@ -1440,6 +1440,308 @@
       "emoji": "🍽️",
       "image": "https://gdimg.gmarket.co.kr/4681511206/still/600",
       "addedAt": "2026-11-29T11:00:00+09:00"
+    },
+    {
+      "id": "kakaotalkdeal-01",
+      "name": "팸퍼스 기저귀 2박스 골라담기 + 체험팩 16매 (엔젤브리즈·통잠·터치오브네이처 등)",
+      "brand": "팸퍼스",
+      "price": 146900,
+      "was": 187200,
+      "disc": 22,
+      "unitLabel": "",
+      "unitValue": null,
+      "unitBase": null,
+      "unitWord": "",
+      "badges": [
+        "무료배송"
+      ],
+      "condition": "무료배송 · 정가 187,200원 · 톡딜 11/30 16:59까지",
+      "source": "카카오톡딜",
+      "sourceNote": "22% 할인·무료배송 · 주문 1,953",
+      "checked": "2026-11-29 13:35",
+      "url": "https://store.kakao.com/pngshop/products/759303138",
+      "refUrl": "",
+      "note": "엔젤브리즈·통잠·터치오브네이처 중 2박스 골라담기. 최대혜택가 122,732원, 톡딜 11/30 16:59 마감.",
+      "ages": [
+        "infant",
+        "toddler"
+      ],
+      "cat": "기저귀·물티슈",
+      "emoji": "🧷",
+      "image": "https://st.kakaocdn.net/shoppingstore/product/20261026162843_f5be1515238c452bbc4b89ad8a0990d8.jpg",
+      "addedAt": "2026-11-29T13:35:00+09:00"
+    },
+    {
+      "id": "kakaotalkdeal-02",
+      "name": "베베숲 시그니처 위드블루 70매 캡 20팩 + 라이트 휴대 4팩",
+      "brand": "베베숲",
+      "price": 30990,
+      "was": 50990,
+      "disc": 39,
+      "unitLabel": "1매당",
+      "unitValue": 22,
+      "unitBase": 1400,
+      "unitWord": "매",
+      "badges": [
+        "무료배송"
+      ],
+      "condition": "무료배송 · 70매 20팩+휴대 4팩 · 톡딜 11/30 23:59까지",
+      "source": "카카오톡딜",
+      "sourceNote": "39% 할인·무료배송 · 생활 랭킹 1위",
+      "checked": "2026-11-29 13:35",
+      "url": "https://store.kakao.com/bebesup/products/116333987",
+      "refUrl": "",
+      "note": "생활 랭킹 1위 물티슈, 누적구매 14.7만. 매당 약 22원, 리뷰 1,812개.",
+      "ages": [
+        "infant",
+        "toddler"
+      ],
+      "cat": "기저귀·물티슈",
+      "emoji": "🧻",
+      "image": "https://st.kakaocdn.net/shoppingstore/product/20261123134820_c8394ebdd20044e5a2e635720c1bd080.jpg",
+      "addedAt": "2026-11-29T13:35:00+09:00"
+    },
+    {
+      "id": "kakaotalkdeal-03",
+      "name": "토비앤몰리 1+1 원터치락 PPSU 빨대컵 + 빨대솔 2P",
+      "brand": "토비앤몰리",
+      "price": 34000,
+      "was": 78000,
+      "disc": 56,
+      "unitLabel": "",
+      "unitValue": null,
+      "unitBase": null,
+      "unitWord": "",
+      "badges": [
+        "무료배송"
+      ],
+      "condition": "무료배송 · 1+1 구성 · 톡딜 11/30 16:59까지",
+      "source": "카카오톡딜",
+      "sourceNote": "56% 할인·무료배송 · 리뷰 264",
+      "checked": "2026-11-29 13:35",
+      "url": "https://store.kakao.com/toviandmolly/products/165625856",
+      "refUrl": "",
+      "note": "PPSU 빨대컵 2개에 빨대솔 2P 사은품. 최대혜택가 31,620원, 누적구매 7,290.",
+      "ages": [
+        "infant",
+        "toddler"
+      ],
+      "cat": "유아용품",
+      "emoji": "🥤",
+      "image": "https://st.kakaocdn.net/shoppingstore/product/20261001172803_83ec6b99dd1c4c04bb409cc409b971c4.jpg",
+      "addedAt": "2026-11-29T13:35:00+09:00"
+    },
+    {
+      "id": "kakaotalkdeal-04",
+      "name": "바이시유 신상 겨울 키즈부츠 유아 아동 방한화 털 안감 부츠 모음",
+      "brand": "바이시유",
+      "price": 9900,
+      "was": 19900,
+      "disc": 50,
+      "unitLabel": "",
+      "unitValue": null,
+      "unitBase": null,
+      "unitWord": "",
+      "badges": [
+        "무료배송",
+        "오늘마감"
+      ],
+      "condition": "무료배송 · 41가지 디자인 · 톡딜 오늘 23:59 마감",
+      "source": "카카오톡딜",
+      "sourceNote": "50% 할인·무료배송 · 출산/유아동 7위",
+      "checked": "2026-11-29 13:35",
+      "url": "https://store.kakao.com/bysiyu/products/329244481",
+      "refUrl": "",
+      "note": "41가지 디자인 7,900~23,900원. 9,900원은 퍼그 등 기본형, 출산/유아동 랭킹 7위.",
+      "ages": [
+        "toddler",
+        "kids"
+      ],
+      "cat": "키즈",
+      "emoji": "👟",
+      "image": "https://st.kakaocdn.net/shoppingstore/product/20261118143219_3c9f9faff62d4939bd84c80ed143cff2.jpg",
+      "addedAt": "2026-11-29T13:35:00+09:00"
+    },
+    {
+      "id": "kakaotalkdeal-05",
+      "name": "압소바 FW 유아동 외출복·실내복 특가 모음 (6,900원부터)",
+      "brand": "압소바",
+      "price": 6900,
+      "was": null,
+      "disc": null,
+      "unitLabel": "",
+      "unitValue": null,
+      "unitBase": null,
+      "unitWord": "",
+      "badges": [
+        "무료배송"
+      ],
+      "condition": "무료배송 · 최저 옵션 기준 · 최대 84% 할인 · 톡딜 11/30 16:59까지",
+      "source": "카카오톡딜",
+      "sourceNote": "최대 84% 할인·무료배송 · 리뷰 444",
+      "checked": "2026-11-29 13:35",
+      "url": "https://store.kakao.com/happyland/products/224127539",
+      "refUrl": "",
+      "note": "발열내의 6,900원부터 점퍼·우주복 79,900원까지 100가지. 누적구매 약 5.7만, 리뷰 444개.",
+      "ages": [
+        "infant",
+        "toddler",
+        "kids"
+      ],
+      "cat": "키즈",
+      "emoji": "🧥",
+      "image": "https://st.kakaocdn.net/shoppingstore/product/20261118103628_0cb5941335de4e1a84b90434c8ecfcb9.jpg",
+      "addedAt": "2026-11-29T13:35:00+09:00"
+    },
+    {
+      "id": "kakaotalkdeal-06",
+      "name": "로지오가닉 유기농 아기쌀과자 시작퍼프 7봉+1봉",
+      "brand": "로지오가닉",
+      "price": 14700,
+      "was": 23200,
+      "disc": 37,
+      "unitLabel": "1봉당",
+      "unitValue": 1838,
+      "unitBase": 8,
+      "unitWord": "봉",
+      "badges": [
+        "무료배송"
+      ],
+      "condition": "무료배송 · 7봉+1봉 · 톡딜 11/30 16:59까지",
+      "source": "카카오톡딜",
+      "sourceNote": "37% 할인·무료배송 · 리뷰 1,165",
+      "checked": "2026-11-29 13:35",
+      "url": "https://store.kakao.com/rosyorganic/products/177449806",
+      "refUrl": "",
+      "note": "퍼프 혼합 7봉+1봉 14,700원. 2세트 구매 시 쌀과자 3봉 추가 증정, 최대혜택가 13,210원.",
+      "ages": [
+        "infant",
+        "toddler"
+      ],
+      "cat": "간식",
+      "emoji": "🍘",
+      "image": "https://st.kakaocdn.net/shoppingstore/product/20261116112741_743775a9b7dc4dbabd4f2b91e9af10f7.jpg",
+      "addedAt": "2026-11-29T13:35:00+09:00"
+    },
+    {
+      "id": "kakaotalkdeal-07",
+      "name": "빼빼구마 리얼이구마 무농약 고구마말랭이 10봉 + 리얼이구마 10봉",
+      "brand": "빼빼구마",
+      "price": 37900,
+      "was": 71000,
+      "disc": 47,
+      "unitLabel": "1봉당",
+      "unitValue": 1895,
+      "unitBase": 20,
+      "unitWord": "봉",
+      "badges": [
+        "무료배송"
+      ],
+      "condition": "무료배송 · 20봉 구성 · 톡딜 11/30 16:59까지",
+      "source": "카카오톡딜",
+      "sourceNote": "47% 할인·무료배송 · 출산/유아동 BEST",
+      "checked": "2026-11-29 13:35",
+      "url": "https://store.kakao.com/lullumom/products/467554918",
+      "refUrl": "",
+      "note": "고구마·과일 말랭이 20봉 37,900원(봉당 약 1,895원). 최대혜택가 32,790원, 누적구매 2.3만.",
+      "ages": [
+        "toddler",
+        "kids",
+        "family"
+      ],
+      "cat": "간식",
+      "emoji": "🍠",
+      "image": "https://st.kakaocdn.net/shoppingstore/product/20261117111456_c02fe860188343afb8d4a450264bb14a.jpg",
+      "addedAt": "2026-11-29T13:35:00+09:00"
+    },
+    {
+      "id": "kakaotalkdeal-08",
+      "name": "뽀로로음료수 10종 골라담기 (235ml 15개입)",
+      "brand": "팔도",
+      "price": 22000,
+      "was": 29900,
+      "disc": 26,
+      "unitLabel": "100ml당",
+      "unitValue": 624,
+      "unitBase": 3525,
+      "unitWord": "ml",
+      "badges": [
+        "무료배송"
+      ],
+      "condition": "무료배송 · 235ml 15개 1세트 기준 · 톡딜 11/30 16:59까지",
+      "source": "카카오톡딜",
+      "sourceNote": "26% 할인·무료배송 · 누적구매 2.9만",
+      "checked": "2026-11-29 13:35",
+      "url": "https://store.kakao.com/paldostore/products/206146291",
+      "refUrl": "",
+      "note": "보리차·누룽지차·밀크·딸기 등 10종 중 선택, 1세트 15개 22,000원. 2세트 담으면 30개.",
+      "ages": [
+        "toddler",
+        "kids"
+      ],
+      "cat": "음료·유제품",
+      "emoji": "🧃",
+      "image": "https://st.kakaocdn.net/shoppingstore/product/20260811093200_ab80ee1a40324b9bb1c7c6e0d70212b7.jpg",
+      "addedAt": "2026-11-29T13:35:00+09:00"
+    },
+    {
+      "id": "kakaotalkdeal-09",
+      "name": "[깨비농원] 제주 고당도 조생감귤 3kg 소과",
+      "brand": "제주깨비농원",
+      "price": 12900,
+      "was": 16900,
+      "disc": 24,
+      "unitLabel": "100g당",
+      "unitValue": 430,
+      "unitBase": 3000,
+      "unitWord": "g",
+      "badges": [
+        "무료배송"
+      ],
+      "condition": "무료배송 · 3kg 소과 · 톡딜 12/4 23:59까지",
+      "source": "카카오톡딜",
+      "sourceNote": "24% 할인·무료배송 · 리뷰 5,399",
+      "checked": "2026-11-29 13:35",
+      "url": "https://store.kakao.com/ggeebbbii/products/38831708",
+      "refUrl": "",
+      "note": "제주 산지직송 조생감귤 3kg, 100g당 약 430원. 누적구매 4.9만, 리뷰 5,399개.",
+      "ages": [
+        "family",
+        "kids"
+      ],
+      "cat": "과일·채소",
+      "emoji": "🍊",
+      "image": "https://st.kakaocdn.net/shoppingstore/product/20261118103517_6299fe1d3615418ea698cad3eca699b9.png",
+      "addedAt": "2026-11-29T13:35:00+09:00"
+    },
+    {
+      "id": "kakaotalkdeal-10",
+      "name": "장순필 가마솥 육개장 600g × 5봉",
+      "brand": "장순필",
+      "price": 14900,
+      "was": 30900,
+      "disc": 52,
+      "unitLabel": "100g당",
+      "unitValue": 497,
+      "unitBase": 3000,
+      "unitWord": "g",
+      "badges": [
+        "무료배송"
+      ],
+      "condition": "무료배송 · 600g 5봉 · 톡딜 11/30 23:59까지",
+      "source": "카카오톡딜",
+      "sourceNote": "52% 할인·무료배송 · 리뷰 2.6만",
+      "checked": "2026-11-29 13:35",
+      "url": "https://store.kakao.com/soonfeel/products/75744620",
+      "refUrl": "",
+      "note": "600g 5봉 14,900원(100g당 약 497원). 누적구매 64.6만, 식품 BEST.",
+      "ages": [
+        "family"
+      ],
+      "cat": "냉동·간편식",
+      "emoji": "🍲",
+      "image": "https://st.kakaocdn.net/shoppingstore/product/20260804153411_4445ebb040434ee784341af6a40fdc0d.png",
+      "addedAt": "2026-11-29T13:35:00+09:00"
     }
   ],
   "lives": [
