@@ -641,7 +641,10 @@ const EMBEDDED = {"updatedAt":"2026-11-29T10:00:00+09:00","note":"가격은 확�
       var d = new Date(date+"T00:00:00+09:00");
       var label = date.slice(5).replace("-","/") + " ("+["일","월","화","수","목","금","토"][d.getDay()]+")";
       var isToday = date===today;
-      html += '<div class="daygroup"><div class="daylabel">'+(isToday?'<span class="pill">오늘</span>':'<span class="pill tom">'+(date>today?"내일":"지난")+'</span>')+label+'</div>';
+      var dayDiff = Math.round((new Date(date+"T00:00:00+09:00") - new Date(today+"T00:00:00+09:00"))/86400000);
+      var dayPill = isToday ? '<span class="pill">오늘</span>'
+        : (dayDiff>0 ? '<span class="pill tom">'+(dayDiff===1?"내일":(dayDiff===2?"모레":dayDiff+"일 뒤"))+'</span>' : '<span class="pill tom">지난</span>');
+      html += '<div class="daygroup"><div class="daylabel">'+dayPill+label+'</div>';
       groups[date].forEach(function(l){
         var mins = minutesUntil(l);
         var soon = (mins>=0 && mins<=180);
