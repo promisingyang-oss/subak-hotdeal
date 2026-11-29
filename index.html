@@ -1097,6 +1097,7 @@ const EMBEDDED = {"updatedAt":"2026-11-29T14:41:36+09:00","note":"가격은 확�
   var TABS = ["deals","live","weekend","trials","wish"];
   function switchTab(tab, fromHash){
     if(TABS.indexOf(tab)<0) tab = "deals";
+    if(!$("#sheet").hidden) closeSheet();
     state.tab = tab;
     $$(".tab").forEach(function(b){ b.setAttribute("aria-selected", b.dataset.tab===tab ? "true":"false"); });
     $("#view-deals").hidden = tab!=="deals";
