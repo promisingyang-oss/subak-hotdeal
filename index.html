@@ -466,11 +466,16 @@ const EMBEDDED = {"updatedAt":"2026-11-29T09:10:00+09:00","note":"가격은 확�
     if(b==="첫등장") return "b-new";
     return "b-hot";
   }
+  function syncHdrH(){
+    var h = document.querySelector(".hdr");
+    if(h) document.documentElement.style.setProperty("--hdrh", h.offsetHeight+"px");
+  }
   function fmtChecked(iso){
     var d = new Date(iso);
     if(!iso || isNaN(d.getTime())) return String(iso||"");
     try{
-      return new Intl.DateTimeFormat("ko-KR",{month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Seoul"}).format(d);
+      var p = new Intl.DateTimeFormat("en-CA",{month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Seoul"}).format(d);
+      return p.replace(",","").replace("-","/").replace(/\s+/g," ").trim();
     }catch(e){ return String(iso).slice(5,16).replace("T"," "); }
   }
 
@@ -918,6 +923,9 @@ const EMBEDDED = {"updatedAt":"2026-11-29T09:10:00+09:00","note":"가격은 확�
 
   /* ---------- boot ---------- */
   function boot(){
+    syncHdrH();
+    window.addEventListener("resize", syncHdrH);
+    window.addEventListener("load", syncHdrH);
     state.wish = store("subak_wish_v1") || [];
     state.custom = store("subak_custom_v1") || [];
     setData(EMBEDDED, "내장 데이터");
