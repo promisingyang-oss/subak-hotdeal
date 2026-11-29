@@ -46,7 +46,8 @@
   .live-pill{display:inline-flex;align-items:center;gap:5px;background:var(--coral-l);color:var(--coral-d);font-size:10.5px;font-weight:800;padding:5px 9px;border-radius:999px;letter-spacing:.4px}
   .live-pill.fresh{background:var(--mint-l);color:#0B8C80;letter-spacing:-.2px}
   .live-pill.fresh .dot{background:var(--mint)}
-  @media(max-width:380px){.live-pill.fresh{display:none}}
+  @media(max-width:520px){.live-pill.fresh{display:none}}
+  @media(max-width:520px){.brand h1{font-size:19px}.brand p{font-size:10px}}
   .dot{width:6px;height:6px;border-radius:50%;background:var(--coral);animation:pulse 1.6s infinite}
   @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.75)}}
   .icon-btn{width:34px;height:34px;border-radius:11px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-size:16px;color:var(--sub);box-shadow:var(--shadow)}
@@ -309,7 +310,7 @@
       <div class="livehead">
         <div>
           <h2>📅 라이브 일정</h2>
-          <p>방송 시작 전에 <b>캘린더 알림</b>로 저장해 두세요.</p>
+          <p>방송 시작 전에 <b>캘린더 알림</b>으로 저장해 두세요.</p>
         </div>
       </div>
       <div id="liveList"></div>
@@ -515,7 +516,7 @@ const EMBEDDED = {"updatedAt":"2026-11-29T09:10:00+09:00","note":"가격은 확�
       .then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
       .then(function(j){
         state.offline = false;
-        setData(j, "deals.json 실시간");
+        setData(j, "실시간 반영");
         done();
       })
       .catch(function(){
