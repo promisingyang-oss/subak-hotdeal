@@ -7,14 +7,18 @@ EMBEDDED 블록은 deals.json 을 못 읽는 환경(오프라인·파일 직접 
 
     cd subak-hotdeal && python3 build.py
 
-deals.json 의 형식(새 스키마):
+deals.json 의 형식(새 스키마). `tickets` 는 '저렴입장권' 탭에서 쓰는 배열이며
+키즈노트 스토어에서 확인한 입장권·체험권을 담습니다(없으면 빈 배열).
 {
   "updatedAt": "2026-11-29T09:10:00+09:00",
   "note": "가격 확인 기준 안내 문구",
   "deals": [ { id, name, brand, price, was, disc, unitLabel, unitValue, unitBase,
                unitWord, badges[], condition, source, sourceNote, checked, url,
                refUrl, note, ages[], cat, emoji, image, addedAt }, ... ],
-  "lives": [ { id, date, time, platform, title, tag, note, url }, ... ]
+  "lives": [ { id, date, time, platform, title, tag, note, url }, ... ],
+  "tickets": [ { id, kind:"ticket", name, brand, price, was, disc, cat(유형), region,
+                 venue, validity, badges[], condition, source, sourceNote, checked,
+                 url, image, emoji, note, addedAt }, ... ]
 }
 """
 import json
