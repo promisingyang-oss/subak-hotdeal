@@ -164,6 +164,13 @@
   .lthumb{position:relative;flex:0 0 52px;width:52px;height:52px;border-radius:10px;overflow:hidden;background:linear-gradient(145deg,#FFF3EC,#FFE6DB);display:grid;place-items:center}
   .lthumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block;background:#fff}
   .lthumb .lph{font-size:19px;line-height:1}
+  @media(max-width:430px){
+    .lrow{gap:9px;padding:10px}
+    .lthumb{flex:0 0 44px;width:44px;height:44px;border-radius:9px}
+    .ltime{flex:0 0 46px}
+    .ltime b{font-size:13px}
+    .icsbtn{font-size:10px;padding:6px 7px}
+  }
   .ltime{flex:0 0 52px;text-align:center;padding-top:1px}
   .ltime b{display:block;font-size:14px;font-weight:800;letter-spacing:-.5px}
   .ltime span{font-size:9px;color:var(--sub);font-weight:700}
