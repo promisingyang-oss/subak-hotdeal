@@ -660,7 +660,8 @@ const EMBEDDED = {"updatedAt":"2026-11-29T11:00:00+09:00","note":"가격은 확�
       +   '<button class="heart" data-wish="'+escapeHtml(d.id)+'" data-on="'+(wishOn?1:0)+'" aria-label="찜하기" aria-pressed="'+(wishOn?"true":"false")+'">'+(wishOn?"♥":"♡")+'</button>'
       + '</div>'
       + '<div class="cbody">'
-      +   '<div class="bline"><span class="bname">'+escapeHtml(d.brand||tagLabel||"")+'</span><span class="src src--'+srcClass(d.source)+'">'+escapeHtml(d.source||"")+'</span></div>'
+      +   '<div class="bline">'+(d.brand && d.brand!==d.source? '<span class="bname">'+escapeHtml(d.brand)+'</span>':'')
+      +     '<span class="src src--'+srcClass(d.source)+'">'+escapeHtml(d.source||d.brand||"")+'</span></div>'
       +   '<h3 class="pname">'+escapeHtml(d.name)+'</h3>'
       +   '<div class="prow"><span class="price">'+won(d.price)+'<small>원</small></span>'
       +     (d.was && d.was>d.price? '<span class="was">'+won(d.was)+'원</span>':'')
@@ -1081,6 +1082,9 @@ const EMBEDDED = {"updatedAt":"2026-11-29T11:00:00+09:00","note":"가격은 확�
     }, 60000);
 
     setInterval(function(){ renderLive(); }, 60000);
+
+    var h = (location.hash||"").replace("#","");
+    if(h==="tickets"||h==="live"||h==="wish"||h==="deals") switchTab(h);
 
     if(location.search.indexOf("admin=1")>=0) setTimeout(openAdmin, 300);
   }
