@@ -789,7 +789,7 @@ const EMBEDDED = {"updatedAt":"2026-11-29T14:41:36+09:00","note":"가격은 확�
   function feeBase(s){
     s = String(s||"").trim();
     if(!s) return "";
-    var b = s.split("(")[0].replace(/[·,].*$/,"").trim();
+    var b = s.split("(")[0].replace(/·.*$/,"").trim();
     return b || s;
   }
   function feeShort(s){
