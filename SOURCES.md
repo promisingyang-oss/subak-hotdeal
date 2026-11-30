@@ -1880,3 +1880,9 @@ deals.json : {
 - 이번 회차는 **`web_fetch`로 쿠팡·오늘의집·29CM·무신사·G마켓·카카오톡딜 상품 페이지가 대체로 그대로 통했습니다.** 카카오톡딜 페이지 1건(프레벨롱)은 본문이 비어 와서 `curl`로 받은 페이지의 JSON-LD offer 가격(28,500원)으로 확인했습니다.
 - 만료 톡딜 2건은 `web_fetch`로는 가격이 안 나와 **브라우저**로 열어 "톡딜할인이 종료되었어요" 문구와 정가 복귀를 확인했습니다.
 - 새로 넣은 딜의 대표 이미지는 각 상품 페이지의 `og:image`(카카오 `st.kakaocdn.net/shoppingstore/...`, 쿠팡 `thumbnail.coupangcdn.com/...640x640ex...`)를 그대로 사용했습니다.
+
+### 배포 확인 (2026-12-01 00:10~00:12 KST)
+- `python3 build.py` → `index.html` 내장 폴백도 `deals.json`과 동일(딜 100건 · `updatedAt` 2026-12-01T00:09:00+09:00 · 라이브 33건 · 주말 22건 · 오늘공구 50건)
+- 커밋: `cc1c0ec` "Update hot deals (2026-12-01 00:00) — 순환 21건 확인 … 교체 3건 …" → `main` 푸시 완료
+- 라이브 `deals.json`(`https://promisingyang-oss.github.io/subak-hotdeal/deals.json`): `updatedAt` 2026-12-01T00:09:00+09:00 · 딜 100건 · 라이브 33건 · 주말 22건 · 오늘공구 50건, 교체 3건(슈베스 27,900 / 호떡 쌀군만두 6,900 / 몽실이 패딩 27,500) 반영 확인
+- 새 딜 이미지 3개 URL 모두 HTTP 200 `image/jpeg` 응답 확인
