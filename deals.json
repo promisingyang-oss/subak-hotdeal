@@ -2906,158 +2906,367 @@
  ],
  "lives": [
   {
-   "id": "live-20261201-01",
-   "date": "2026-12-01",
-   "time": "10:00",
-   "platform": "네이버 쇼핑라이브",
-   "title": "[1부_연말감사제] 베베숲 세일페스타 물티슈 외 최대 80% 할인",
-   "tag": "최대 80%·N단독상품",
-   "note": "시그니처 블랙 헤리티지 66매 캡 20팩 47,990원 → 35,990원(최대할인가) · 무료배송",
-   "url": "https://shoppinglive.naver.com/livebridge/2113366",
-   "image": "https://g-selected.pstatic.net/MjAyNjExMjZfMjc4/MDAxNzk1Njc0NTA0MjYy.56N0Xqh4g8WgcT4HK5hdxql3WXlXqrNtkYUM3SFCbcUg.OMRmro43VZ62MEoHSVhQJYy3WSKzmiRhId8R5JXuewkg.PNG/image.png?type=w600_q90"
-  },
-  {
-   "id": "live-20261201-03",
+   "id": "lv-20261201-01",
    "date": "2026-12-01",
    "time": "10:00",
    "platform": "네이버 쇼핑라이브",
    "title": "🚨단 10분 특별 증정🚨마더케이 출산템🏆총 결산 특가",
-   "tag": "소통왕 3명 아이스 커피 증정🤩",
-   "note": "영유아 네일케어 4종+면봉 3종 세트 27,500원 → 26,120원(최대할인가) · 배송비 3,000원",
+   "tag": "단 10분 특별 증정",
+   "note": "마더케이 영유아 네일케어 4종+면봉 3종 세트 27,500원 → 26,120원(최대할인가) · 배송비 3,000원",
    "url": "https://shoppinglive.naver.com/livebridge/2085623",
    "image": "https://g-selected.pstatic.net/MjAyNjExMjVfMjg5/MDAxNzk1NTgwMjg2Njcx.oz7UjM8XVHiiRzbcpCLQC1ZDkeofvpPkColPHI1q9WYg.NhSHbQnrG19M5jlnsJlAS3z9zw7Yf_8DM2HRweACalcg.JPEG/image.jpg?type=w600_q90"
   },
   {
-   "id": "live-20261201-05",
-   "date": "2026-12-01",
-   "time": "10:00",
-   "platform": "네이버 쇼핑라이브",
-   "title": "❄️미리 준비하는 겨울 맞이 혜택! Winter Sale!❄️",
-   "tag": "전 제품 무료배송 🎉",
-   "note": "네이쳐러브메레 아기 세탁세제 리필 1300ml 8팩 등 겨울 세일 라인업",
-   "url": "https://shoppinglive.naver.com/livebridge/2110676",
-   "image": "https://g-selected.pstatic.net/MjAyNjExMjRfMjM2/MDAxNzk1NTAyMzM5NTI1.yMlfxRZ4ZtHNnXrKbXcn3zvajndIkL7gR3f0hxea0CIg.jSrZ4F75yIGcnzw0lJxTy-4K04SKfQEIHSVGdy7oaD4g.JPEG/image.jpg?type=w600_q90"
-  },
-  {
-   "id": "live-20261201-06",
+   "id": "lv-20261201-02",
    "date": "2026-12-01",
    "time": "10:00",
    "platform": "네이버 쇼핑라이브",
    "title": "[뉴발란스키즈] WINTER HOLIDAY FESTA❄ LIVE",
-   "tag": "💌라이브 소개상품 5%+5%",
-   "note": "NBgC 글로시 롱다운(구스) NK9PG4112G19 329,000원→296,920원(최대할인가)·무료배송",
+   "tag": "5% 할인·소통왕 사은품",
+   "note": "뉴발란스키즈 NBgC 글로시 롱다운(구스) 329,000원 → 296,920원(최대할인가) · 무료배송",
    "url": "https://shoppinglive.naver.com/livebridge/2092040",
-   "image": "https://g-selected.pstatic.net/MjAyNjExMjZfODg/MDAxNzk1NjUyMzM3ODkw.QpfFF00lQzjEruJeeV-KipLOdBs0o49lO2h7gs8WCu8g.XJXlgOPVyTVj7uE7-jXbajQSupqSs33MFVpWU509sAwg.JPEG/image.jpg?type=w600_q90"
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjZfMTUz/MDAxNzk1NjU1MTgyNjUy.W5QDR6P_qnhO8-HUqHdlF1c1NF32AvDmf2mNQanQxc0g.17OOgyCwddTx9vHu6KX9h03XRDWSp1A0gIppXk3INjEg.JPEG/image.jpg?type=w600_q90"
   },
   {
-   "id": "live-20261201-04",
+   "id": "lv-20261201-03",
+   "date": "2026-12-01",
+   "time": "10:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "[휠라키즈] 산리오캐릭터즈 신학기 가방 단독 선런칭",
+   "tag": "구매인증 이벤트",
+   "note": "휠라키즈 시나모롤 듀잇백팩 세트 12/1 선런칭 · 판매예정(가격 미표시)",
+   "url": "https://shoppinglive.naver.com/livebridge/2103695",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjVfOCAg/MDAxNzk1NTgxNjUwNzI0.7TjgX3UhlANawL57-cwQKcGk4nLp0K4inkxacMNl9DQg.Cm2V0_VtIeP6zT-bj8JKGgaEp75VcTioD6eezNMW3lAg.PNG/image.png?type=w600_q90"
+  },
+  {
+   "id": "lv-20261201-04",
+   "date": "2026-12-01",
+   "time": "10:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "❄️미리 준비하는 겨울 맞이 혜택! Winter Sale!❄️",
+   "tag": "겨울 세일·소통왕 이벤트",
+   "note": "네이쳐러브메레 아기 세탁세제 리필 1300ml 8팩 · 판매예정(가격 미표시)",
+   "url": "https://shoppinglive.naver.com/livebridge/2110676",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjRfMjk0/MDAxNzk1NTAzMjgyNDI0.U8p6WG_PnhuV47zHyutQygNeHYA0JcXttdG_Kk2saosg.o6C-U_GOHT7gc5J89AiqZJoncjL9bfUSvVLJH4s2CUgg.JPEG/image.jpg?type=w600_q90"
+  },
+  {
+   "id": "lv-20261201-05",
+   "date": "2026-12-01",
+   "time": "10:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "블랙프라이데이 작정했다! 최대 95% 할인 폭탄💥",
+   "tag": "최대 95% 할인",
+   "note": "아이코코 KF94 소형 어린이 마스크 새부리형 10매 4,100원 → 3,000원",
+   "url": "https://shoppinglive.naver.com/livebridge/2111612",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjVfNDUg/MDAxNzk1NTc0OTAwODYw.tZcjmGKaNSMly4BTH4eCQMUbnmpJ8rPYZS9RISgpgcEg.Za4u01AtbzaOHfNwXNMRSmS_JK1P8Eos5XDjinGbdccg.PNG/image.png?type=w600_q90"
+  },
+  {
+   "id": "lv-20261201-06",
    "date": "2026-12-01",
    "time": "10:30",
    "platform": "네이버 쇼핑라이브",
    "title": "[최대 50% 할인] 크리스마스 선물 세트 출시+장바구니 1만원 쿠폰🎁",
-   "tag": "라이브 최대 50% + 장바구니 1만원 쿠폰",
-   "note": "코코지 하우스 라이브 전용 퍼펙트 패키지 · 판매예정(가격 미표시) · 장바구니 1만원 쿠폰",
+   "tag": "최대 50%·1만원 쿠폰",
+   "note": "코코지하우스 '코코지 하우스와 퍼펙트 패키지' 라이브 전용 구성 · 판매예정",
    "url": "https://shoppinglive.naver.com/livebridge/2087303",
    "image": "https://g-selected.pstatic.net/MjAyNjExMjdfMTU4/MDAxNzk1NzQ0NTgwMzIz.SMNuEMJklPQEqXhlJi6jyBvOlwONtR772kVrtox2WaEg.JqRf8tG_qZteeu2kFrySlNFBQ3FKJ_vG718rE4SGvIAg.PNG/image.png?type=w600_q90"
   },
   {
-   "id": "live-20261201-02",
+   "id": "lv-20261201-07",
    "date": "2026-12-01",
    "time": "11:00",
    "platform": "네이버 쇼핑라이브",
-   "title": "일동후디스 베스트 유아식 연말 어워즈",
-   "tag": "상품별 쿠폰팩",
-   "note": "아이얌 동결건조 순과일칩 세트(순딸기·순배·순사과 각 3개씩 9개) 31,000원 → 30,000원(최대할인가) · 무료배송",
-   "url": "https://shoppinglive.naver.com/livebridge/2090201",
-   "image": "https://g-selected.pstatic.net/MjAyNjExMThfNDEg/MDAxNzk0OTgxNzYyMTA0.zbCQXe4mKEAvbijeDXouGyq9801RYHIb1ekFzJOrwdog.nlnWrhnGY5KkoNUzKdgVWFhSlk4MTHHsLB7EqpokQo8g.JPEG/image.jpg?type=w600_q90"
+   "title": "[블루밍]🏆PARKLON AWARD FESTA LIVE🏆",
+   "tag": "LIVE 구매인증 이벤트",
+   "note": "파크론 맘쏙 층간소음 TPU 퍼즐매트 60x60 30,000원 → 19,900원(33%) · 무료배송",
+   "url": "https://shoppinglive.naver.com/livebridge/2084400",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMTlfOTAg/MDAxNzk1MDc2OTA2MjUy.f28n1w1z5P3WsgFVHwapR-u-x894MyIQMCiWblFzZikg.G52me_A_X3in4SS5pEmPDgfYLLHdD0GcqUMiwlBtfBQg.JPEG/image.jpg?type=w600_q90"
   },
   {
-   "id": "live-20261201-07",
+   "id": "lv-20261201-08",
    "date": "2026-12-01",
    "time": "11:00",
    "platform": "네이버 쇼핑라이브",
    "title": "[블루밍]국민 육아템 퍼기 실리콘 이유식큐브 특가",
-   "tag": "키즈마일💛 라이브 전용 특가",
-   "note": "퍼기 이중밀폐 실리콘 이유식 큐브 보관용기 큐브틀 10구(30ml·50ml) 라이브 전용가 · 배송비 3,000원",
+   "tag": "라이브 시청 선물 증정",
+   "note": "퍼기 이중밀폐 실리콘 이유식 큐브 보관 용기 10구(30·50ml) 라이브전용 · 판매예정",
    "url": "https://shoppinglive.naver.com/livebridge/2088963",
-   "image": "https://g-selected.pstatic.net/MjAyNjExMjZfMTkx/MDAxNzk1Njc5OTI2MTI4.t8pWSJAkJ4Q8NL35VkhE2--rQzzeB18jrNVdMpoEsj4g.HzDKcttkTCaU1ra7RYGT7fb-Jmk-QD73gbLq087Sg9kg.JPEG/image.jpg?type=w600_q90"
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjZfMjg4/MDAxNzk1NjgxMTI2OTE0.-aGBNgG_oS7r2hqXJTHPDZEIn4vobGCEOdwY4qnaaGog.OC5fAe_m2a-rrtifK9Ax0Fljdmw_jOIWB4OWLtYB-aYg.JPEG/image.jpg?type=w600_q90"
   },
   {
-   "id": "live-20261202-01",
+   "id": "lv-20261201-09",
+   "date": "2026-12-01",
+   "time": "11:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "일동후디스 베스트 유아식 연말 어워즈 🏆",
+   "tag": "상품별 라이브 쿠폰팩",
+   "note": "아이얌 동결건조 순과일칩 세트(순딸기·순배·순사과 각 3개, 총 9개) 31,000원 → 30,000원 · 무료배송",
+   "url": "https://shoppinglive.naver.com/livebridge/2090201",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMThfNDEg/MDAxNzk0OTgxNzYyMTA0.zbCQXe4mKEAvbijeDXouGyq9801RYHIb1ekFzJOrwdog.nlnWrhnGY5KkoNUzKdgVWFhSlk4MTHHsLB7EqpokQo8g.JPEG/image.jpg?type=w600_q90"
+  },
+  {
+   "id": "lv-20261201-10",
+   "date": "2026-12-01",
+   "time": "11:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "[블루밍] 페이퍼플레인키즈 겨울 키즈 유아동 패딩 부츠 방한화 털슬리퍼",
+   "tag": "",
+   "note": "페이퍼플레인키즈 아동 패딩 부츠 PS7853 19,900원 → 19,800원 · 무료배송",
+   "url": "https://shoppinglive.naver.com/livebridge/2098945",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjRfMTE0/MDAxNzk1NDkwMDEzNDYy.YpGbGDVmUx2T7AhhA0-pP2jQraseTiFwdppOZVTVv_sg.EScQgK4JEk0YNnwIg0JW6r3nKj8ycyFB_Dvigx3ZmhUg.JPEG/image.jpg?type=w600_q90"
+  },
+  {
+   "id": "lv-20261201-11",
+   "date": "2026-12-01",
+   "time": "11:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "🩵[아비노베이비] 단독구성 + 최대혜택까지🩵",
+   "tag": "단독구성·20% 할인",
+   "note": "아비노베이비 데일리 모이스춰 로션 354mL 2개 + 워시&샴푸 532mL 1개 80,000원 → 64,000원 · 무료배송",
+   "url": "https://shoppinglive.naver.com/livebridge/2101783",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjZfMTY4/MDAxNzk1Njc2MDQ4MTQ1.J5xuHQ5WmcP0gPsWK7nEwFpBDNX44IfOmwXPUPVj2dYg.SdyYveV1zkBEzkcVugaIQbXMJbTSVZydQxNYL1N_CJkg.JPEG/image.jpg?type=w600_q90"
+  },
+  {
+   "id": "lv-20261202-12",
    "date": "2026-12-02",
    "time": "10:00",
    "platform": "네이버 쇼핑라이브",
-   "title": "[블루밍] 배마마 중기 야채 큐브 건강식",
-   "tag": "소통왕 3명 증정",
-   "note": "배마마 야채 큐브 중간입자 세트 59,900원 → 58,900원(최대할인가) · 무료배송",
+   "title": "[블루밍]배마마 중기 야채 큐브 건강식!🥬",
+   "tag": "구매인증 20명",
+   "note": "배마마 야채 큐브 중간입자 세트 99,000원 → 59,900원(39%) · 무료배송",
    "url": "https://shoppinglive.naver.com/livebridge/2094100",
    "image": "https://g-selected.pstatic.net/MjAyNjExMTJfMzcg/MDAxNzk0NDU4ODMzNDg5.ljESAgvWRi7rzUhOV6fYUHfmFPS14Vyd9VGiOLmoWRsg.i9w1EpYMIE7BupFcaZLxISjpNllHySLoK-S2rcPetk8g.JPEG/image.jpg?type=w600_q90"
   },
   {
-   "id": "live-20261202-02",
+   "id": "lv-20261202-13",
    "date": "2026-12-02",
    "time": "10:00",
    "platform": "네이버 쇼핑라이브",
    "title": "[가장 적립적 쇼핑 X 맘키즈클럽] 하기스 2027 신상혜택 한가득🌟",
-   "tag": "무료배송",
-   "note": "하기스 2027 NEW 네이처메이드 밤부 2박스(5단계 44매X4팩)+1박스(3단계 64매X2팩) 261,000원 → 240,000원(최대할인가) · 무료배송",
+   "tag": "맘키즈클럽 적립",
+   "note": "하기스 2027 네이처메이드 밤부 2박스(5단계)+1박스(3단계) 316,800원 → 261,000원(17%) · 무료배송",
    "url": "https://shoppinglive.naver.com/livebridge/2104437",
    "image": "https://g-selected.pstatic.net/MjAyNjExMjVfMjYg/MDAxNzk1NTk3NzIyMjg5.qIrXyhV8AXwny0-VNT7uz95L2dwh2NImTaF6GteN974g.pt27WHb_weeXkdxN4-Om1FEEWJeKGLDrj6aVuMS5LKYg.PNG/image.png?type=w600_q90"
   },
   {
-   "id": "live-20261202-03",
+   "id": "lv-20261202-14",
+   "date": "2026-12-02",
+   "time": "10:00",
+   "platform": "카카오 쇼핑라이브",
+   "title": "파파야나인 푸쉬카 기획전 (크리스마스 전 도착)",
+   "tag": "바퀴커버 100% 증정",
+   "note": "파파야나인 푸쉬카 기획전 · 크리스마스 전 도착 · 목록 카드에 가격 미표시",
+   "url": "https://shoppinglive.kakao.com/live/62115",
+   "image": "https://t1.kakaocdn.net/shoppinglive/live_page/content/image/20261117160539_3952a03ae17948018f7c6b99ec528d5a.jpg?type=thumb&opt=R1080x1080"
+  },
+  {
+   "id": "lv-20261202-15",
    "date": "2026-12-02",
    "time": "11:00",
    "platform": "네이버 쇼핑라이브",
    "title": "[보타니컬테라피] 겨울철 보습 꽉! 고보습 오일인 크림 런칭✨",
-   "tag": "방송 중 금액대별 증정 GIFT",
+   "tag": "오늘 하루 증정 GIFT",
    "note": "보타니컬테라피 고보습 오일 인 크림 200ml 2개 64,000원 → 36,900원(42%) · 무료배송",
    "url": "https://shoppinglive.naver.com/livebridge/2107308",
    "image": "https://g-selected.pstatic.net/MjAyNjExMjBfMzkg/MDAxNzk1MTQzOTM4NDMw.qXG5cYGOazGyzhxU4vbnodTPcjWURcUlzB5I-QXdyLwg.6DarDw41eHEj1_Sauv-d7kWT4ZAMUJiQ4CzSDJzZsnQg.JPEG/image.jpg?type=w600_q90"
   },
   {
-   "id": "live-20261203-01",
+   "id": "lv-20261202-16",
+   "date": "2026-12-02",
+   "time": "14:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "🔥26F/W 신상 유아내복 5%할인+무배🍂이월 최대37% 특가❄️",
+   "tag": "이월 최대 37%",
+   "note": "아기 내복 순면 양면 자가드 신생아 실내복 세트 15,900원 → 14,900원 · 배송비 3,000원",
+   "url": "https://shoppinglive.naver.com/livebridge/2114998",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjdfMTY5/MDAxNzk1NzYwOTQ0OTg2.ethyTmEvuZpQyXrSRneqHYCW83EdTgpcz-_a3_Xwcoog.2EsmDI6g8zjR_jLVs-iekCLh9hgAYQpPTREAlOK2mfEg.JPEG/image.jpg?type=w600_q90"
+  },
+  {
+   "id": "lv-20261203-17",
    "date": "2026-12-03",
    "time": "10:00",
    "platform": "네이버 쇼핑라이브",
    "title": "마더케이 후기보장 육아생필품 마지막 쟁여두기🔥N페이 증정🔥",
-   "tag": "소통왕 3명 아이스 커피 증정🤩",
-   "note": "디아 아기세제 리필 1.7L 2개+본품 1L+세탁비누(총 4.4L, 무향) 38,600원→36,670원(최대할인가) · 배송비 3,000원",
+   "tag": "N페이 증정",
+   "note": "디아 아기세제 리필 1.7L 2개+본품 1L+세탁비누(총 4.4L) 38,600원 → 36,670원 · 배송비 3,000원",
    "url": "https://shoppinglive.naver.com/livebridge/2085631",
    "image": "https://g-selected.pstatic.net/MjAyNjExMjVfMTYy/MDAxNzk1NTgwMzE1NjQz.unRZMinxJpr6gSoRkBbuFbYF1WEXTUOHS2Vxmuzc2mcg._TnSWpOhNBUFVo7Kdvds5R89O3q3n2VFzu4vASov9csg.JPEG/image.jpg?type=w600_q90"
   },
   {
-   "id": "live-20261203-03",
+   "id": "lv-20261203-18",
    "date": "2026-12-03",
    "time": "10:00",
    "platform": "네이버 쇼핑라이브",
    "title": "[헤이미니] 굿바이, 2026! 연말결산 특급 라이브!",
-   "tag": "라이브 중 다양한 쿠폰",
-   "note": "쁘띠프릴골지기모플레어티셔츠 24,900원 → 17,430원(최대할인가) · 무료배송",
+   "tag": "멤버십 베이비바우처",
+   "note": "헤이미니 쁘띠프릴 골지 기모 플레어 티셔츠 24,900원 → 17,430원 · 무료배송",
    "url": "https://shoppinglive.naver.com/livebridge/2085948",
    "image": "https://g-selected.pstatic.net/MjAyNjExMjNfMTM5/MDAxNzk1NDIyNjgwMjUy.HOiyKje79aL12KeHs3Z9Y7HtjFzMu6OkULUftSLE8dog.5SGKQhxvgvpq8MMrpRZEDOTUuoeHui4n_lVezklKxEIg.JPEG/image.jpg?type=w600_q90"
   },
   {
-   "id": "live-20261203-04",
+   "id": "lv-20261203-19",
    "date": "2026-12-03",
    "time": "10:00",
    "platform": "네이버 쇼핑라이브",
    "title": "네이버 신상위크✨NEW 베베그로우 자기주도 이유식기 첫런칭 라이브!",
-   "tag": "알림받기 쿠폰 증정",
-   "note": "그린핑거 베베그로우 자기주도 실리콘 흡착식판+스푼포크 세트 · 판매예정(가격 미표시)",
+   "tag": "라이브 쿠폰 혜택",
+   "note": "그린핑거 베베그로우 자기주도 실리콘 흡착식판+스푼포크 세트 첫런칭 · 판매예정(가격 미표시)",
    "url": "https://shoppinglive.naver.com/livebridge/2099348",
    "image": "https://g-selected.pstatic.net/MjAyNjExMjRfMjk5/MDAxNzk1NTA5NTA1Njky.EFamnmngEf4x0NCGNsdP-fLd5KsFjt-4w00S_SSPZGIg.PTMe_v04pzRbD4DbompOx8e5BdHtTTBSSzzDatQjw6Ug.JPEG/image.jpg?type=w600_q90"
   },
   {
-   "id": "live-20261203-02",
+   "id": "lv-20261203-20",
+   "date": "2026-12-03",
+   "time": "10:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "[블루밍데이즈] 단 하루, 브랜드데이! 베스트 어워즈~80%🏆",
+   "tag": "최대 80% 할인",
+   "note": "로엠걸즈 글로시 오로라 웰론 패딩 점퍼 85,400원 → 68,400원 · 배송비 2,500원",
+   "url": "https://shoppinglive.naver.com/livebridge/2101688",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMzBfMTY4/MDAxNzk1OTY3MjM5NzMz.ZLc8hgzDqw_Lt8ymY_30vZa80E0s-O6mrhZ1m-PvbIog.Qf0C-O5Qr5PNSZ1jcNk7pwk-mloFxPbJw6ddM1WXTNMg.JPEG/image.jpg?type=w600_q90"
+  },
+  {
+   "id": "lv-20261203-21",
+   "date": "2026-12-03",
+   "time": "11:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "🩵[블루밍] 초이락샵 12월 호빵맨 산타의 선물 특가 라이브 ~60%",
+   "tag": "최대 60%·소통왕 사은품",
+   "note": "호빵맨 카트놀이 장난감 48,000원 → 47,000원 · 무료배송",
+   "url": "https://shoppinglive.naver.com/livebridge/2079612",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMTdfOTAg/MDAxNzk0ODgzODg1NDcy.DfjKOzhkUmb6GrODdVhkNT5AMg5CTY_HFqknfjxupQUg.ZLsPqSBwfUSsBtPsgs9b7Lhke68HDjQJM6H8axdUk2Qg.JPEG/image.jpg?type=w600_q90"
+  },
+  {
+   "id": "lv-20261203-22",
+   "date": "2026-12-03",
+   "time": "11:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "[도노도노] 사계절 낮잠이불 핫딜 LIVE 오직 방송 중에만 가방 증정!",
+   "tag": "방송 중 가방 증정",
+   "note": "도노도노 사계절 모달·인견 양면 낮잠이불 풀세트 139,000원 → 137,000원 · 무료배송",
+   "url": "https://shoppinglive.naver.com/livebridge/2108619",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjRfNTAg/MDAxNzk1NTAwMzk1NTQz.X0MjYV-2Nt59evAEE8gNES_EshhJN08tlWmDBTsUZqUg.1JNsey6kA9P8cCEAAF-BWWTWzFS-To1YGcAnnRH4qd0g.JPEG/image.jpg?type=w600_q90"
+  },
+  {
+   "id": "lv-20261203-23",
+   "date": "2026-12-03",
+   "time": "11:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "[맘편한 육아] 팸퍼스 coming soon!",
+   "tag": "노금미 출연",
+   "note": "팸퍼스 2027 프리미엄 터치 오브 네이처 밴드형 1단계 6팩(348매) 125,600원 → 120,600원 · 무료배송",
+   "url": "https://shoppinglive.naver.com/livebridge/2110445",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMzBfMTUz/MDAxNzk2MDAzNzM2ODEx.qAuoXDPvwbz6Bq68uDrN_EqkPX6WYO9WF9yF38XMX8cg.F70ANQzd7F1OvyDWw6zwAeXFFGdnN3fIkalkDyu1wTQg.PNG/image.png?type=w600_q90"
+  },
+  {
+   "id": "lv-20261203-24",
+   "date": "2026-12-03",
+   "time": "11:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "[책육아맘원픽책]다중지능야물야물그림책X세이펜 초핫딜 / 사은품증정",
+   "tag": "구매자 전원 증정",
+   "note": "야물야물 그림책 20권+세이펜 호환 세트 110,000원 → 99,000원(10%) · 무료배송",
+   "url": "https://shoppinglive.naver.com/livebridge/2112494",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjVfMTQ5/MDAxNzk1NjEzNjgzNjMw.2_oXYERtT_Jk3wJ--2jKQXW5kskFCmpeMwkjjkTfViEg.uVHgN9KFNhWhYY0XNK0Pq4mB0VIY15w_HQfG7bQsyKcg.JPEG/image.jpg?type=w600_q90"
+  },
+  {
+   "id": "lv-20261203-25",
    "date": "2026-12-03",
    "time": "11:30",
    "platform": "네이버 쇼핑라이브",
    "title": "[앙블랑] 윈터 페스티벌",
    "tag": "",
-   "note": "앙블랑 아기 물티슈 2026 홀리데이 에디션 레드 캡형 82평량 68매 20개 43,300원 → 38,970원(최대할인가)·무료배송",
+   "note": "앙블랑 아기 물티슈 2026 홀리데이 에디션 82평량 68매 20개 43,300원 → 38,970원 · 무료배송",
    "url": "https://shoppinglive.naver.com/livebridge/2107205",
    "image": "https://g-selected.pstatic.net/MjAyNjExMjVfMTIw/MDAxNzk1NTkyOTQ2OTQ4.og3KySki-jYDvIbAHJoxIWMqVpxx5HlsRMsusQca5aEg.Ht6vCUJDwmePAMNZYfdZJ9MlcbHRrx6ALdB6ddV8t_Ig.JPEG/image.jpg?type=w600_q90"
+  },
+  {
+   "id": "lv-20261203-26",
+   "date": "2026-12-03",
+   "time": "13:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "[블루밍데이즈] 층간소음방지 유아매트 롤매트 티지오 12월 초특가전",
+   "tag": "구매리뷰 이벤트",
+   "note": "티지오 층간소음 롤매트 50x50 14T 10,900원 → 9,900원 · 무료배송",
+   "url": "https://shoppinglive.naver.com/livebridge/2099036",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjVfMjkx/MDAxNzk1NTc4NDI1MzYz.IURu1ABff582gAvThRPyv1rT9MO-9FvSTGFl4C35HlUg.P0FH0u4SZ1fidRX8g6PhFEYINVBWKAfwrBhqX6ym_Vog.JPEG/image.jpg?type=w600_q90"
+  },
+  {
+   "id": "lv-20261204-27",
+   "date": "2026-12-04",
+   "time": "10:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "[블루밍l밀리밤] 겨울 신상 시즌오프 시작!",
+   "tag": "구매인증 이벤트",
+   "note": "밀리밤 밀리 토글 점퍼 59,900원 → 48,410원 · 무료배송",
+   "url": "https://shoppinglive.naver.com/livebridge/2093977",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjdfMjM5/MDAxNzk1NzYyNzM2MzY1.qNkzroyFfBymDunl-jOzumeb6DvDDy1BodBNLb8xUdYg.i6TwM_ay4Wp7Y0Ha7INb0RqCmN1VzUuT6uDmW_c6C8Eg.JPEG/image.jpg?type=w600_q90"
+  },
+  {
+   "id": "lv-20261204-28",
+   "date": "2026-12-04",
+   "time": "10:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "[블루밍]베리네이처 설레는 12월 큐브데이 LIVE",
+   "tag": "",
+   "note": "베리네이처 유기농 단호박 야채 큐브 45g 외 46종 4,000원 → 2,600원",
+   "url": "https://shoppinglive.naver.com/livebridge/2094917",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjNfMTM2/MDAxNzk1NDE0OTAyNjY1.y6ofJ6ydDgTDt4InFOqj1ECGKHXtPcMKJ_HsHfRSb08g.b9SWWRzc-YnbJarxrfBGHiJKdJZHq0TKnLzn1hOWoYMg.PNG/image.png?type=w600_q90"
+  },
+  {
+   "id": "lv-20261204-29",
+   "date": "2026-12-04",
+   "time": "11:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "[블루밍데이즈] 피에스타 크리스마스 연말 특집 LIVE🎅🎁",
+   "tag": "구매인증 이벤트",
+   "note": "피에스타 우드 주방놀이 비스트로 2종 174,000원 · 무료배송",
+   "url": "https://shoppinglive.naver.com/livebridge/2100939",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjVfMjky/MDAxNzk1NTcyMzM1MjQ5.nRXLmZ5yEXrZPflzp9h6yjSSq4TH0cFgxZ8Jiu3vwU4g.pyuizZafHLdof6xV0zQ5LvOP11ZnJ3bur573VY1agDwg.JPEG/image.jpg?type=w600_q90"
+  },
+  {
+   "id": "lv-20261204-30",
+   "date": "2026-12-04",
+   "time": "14:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "🔥26F/W 신상 유아내복 5%할인+무배🍂이월 최대37% 특가❄️",
+   "tag": "이월 최대 37%",
+   "note": "아기 내복 순면 양면 자가드 신생아 실내복 세트 15,900원 → 14,900원 · 배송비 3,000원",
+   "url": "https://shoppinglive.naver.com/livebridge/2115000",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjdfMTU4/MDAxNzk1NzYwOTc2OTk5.-DxUKufT_V-NE_LoxKQ8wT8r_-wOF8bpMkN0rRNxdwIg.3Fl_-tEnmyUtstcmAwlu1WnwHBjwTXCjb4jgr2INXx8g.JPEG/image.jpg?type=w600_q90"
+  },
+  {
+   "id": "lv-20261204-31",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "[가장 적립적 쇼핑 X 맘키즈클럽] 디즈니 베이비❤️홀리데이 컬렉션",
+   "tag": "맘키즈클럽 적립",
+   "note": "디즈니베이비 미키마우스프렌즈 벨로아 상하 52,900원 → 51,900원 · 무료배송",
+   "url": "https://shoppinglive.naver.com/livebridge/2104052",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMjZfMTQ2/MDAxNzk1NjU5MzI1ODE1.3uKY5YlWpuZHmpmTjPcMwsFlkVaE1aooN1LihLNz8fUg.z9tom3XsnfDfPsp-mT3VZeuURV7XOtPlH0ZcoYm57aYg.PNG/image.png?type=w600_q90"
+  },
+  {
+   "id": "lv-20261205-32",
+   "date": "2026-12-05",
+   "time": "11:30",
+   "platform": "카카오 쇼핑라이브",
+   "title": "제페토하우스 메가맥타일즈 카쇼라 단독 특가 LIVE",
+   "tag": "카쇼라 단독 특가·라이브 특별혜택",
+   "note": "메가맥타일즈 레이싱 더 로드 세트 70p · 목록 카드에 가격 미표시",
+   "url": "https://shoppinglive.kakao.com/live/62459",
+   "image": "https://t1.kakaocdn.net/shoppinglive/live_page/content/image/20250414004403_66719ce4a7264badb8f33ca6a3be3482.jpg"
+  },
+  {
+   "id": "lv-20261206-33",
+   "date": "2026-12-06",
+   "time": "10:00",
+   "platform": "네이버 쇼핑라이브",
+   "title": "[스파오키즈] 브랜드데이🎉 오늘 단 하루! 겨울 인기템 총집합",
+   "tag": "라이브 단독 혜택",
+   "note": "스파오키즈 브라이트 후드 푸퍼(하이브리드 다운) 89,900원 → 84,900원 · 배송비 2,500원",
+   "url": "https://shoppinglive.naver.com/livebridge/2096168",
+   "image": "https://g-selected.pstatic.net/MjAyNjExMThfMTIy/MDAxNzk0OTg5Njk2ODc1.e28gj9Y4LHzcfO4Hy_U47I1AyeCR6VOVyUtrEqwmKYYg.S8irnNU5LdDB8rbUDQIxRaRoagmKx44LyoRgGuCi4gog.JPEG/image.jpg?type=w600_q90"
   }
  ],
  "weekend": [
@@ -3254,10 +3463,173 @@
    "url": "https://www.seoulchildrensmuseum.org/reservation/viewAdmission.do",
    "image": "https://www.seoulchildrensmuseum.org/m00_upfiles/m00_main_p/100713_pc.png",
    "checked": "2026-11-29 18:25"
+  },
+  {
+   "id": "wk-13",
+   "title": "경기도어린이박물관 12월 무료운영일 + 그림책 수상작 팝업전",
+   "place": "경기 용인 · 경기도어린이박물관(기흥구 상갈로 6, 수인분당선 상갈역)",
+   "period": "상설 운영 (12월 무료운영일 12.5·12.6·12.19·12.20)",
+   "weekendNote": "1회차 10:00~13:30 · 2회차 14:00~17:30 · 12.5(토)·12.6(일) 무료운영일(인터넷 사전예매 80%·현장 20%, 관람일 7일 전부터) · 3층 《우리는 지구별 친구들》은 11.10~12.7 전시 공사로 12.8 재개, 이번 주말은 1·2층만 운영 · 제1회 창작 그림책 공모전 수상작 팝업전 11.24~12.31 · 평상시 4,000원, 경기도민 50%·12개월 미만 무료",
+   "category": "전시·체험",
+   "ages": [
+    "infant",
+    "toddler",
+    "kids"
+   ],
+   "fee": "무료 (12.5·12.6 무료운영일, 평상시 4,000원·경기도민 2,000원)",
+   "url": "https://gcm.ggcf.kr/boards/news/articles/948",
+   "image": "https://gcm.ggcf.kr/storage/upload/2026/11/23/Zu9Zfv5dgzzvYJI7vreKzAdYlpfJuZebepURg2VK.jpg",
+   "checked": "2026-11-30 22:10"
+  },
+  {
+   "id": "wk-14",
+   "title": "국립농업박물관 — 기획전 '한지루트' + 어린이박물관 재개관",
+   "place": "경기 수원 · 국립농업박물관(권선구 수인로 154)",
+   "period": "상설 (어린이박물관 12.1 재개관, 기획전 11.24~2027.3.21)",
+   "weekendNote": "매일 10:00~18:00(입장 마감 17:00) · 관람료 무료 · 12월 휴관은 12.7·12.14·12.21·12.28(월)뿐 · 어린이박물관은 10:10~17:40 5회차, 회당 55명 온라인 사전예약(관람일 61일 전 마지막 수요일 17시 오픈)·10세 이하 어린이 동반 · 어린이관1 개편으로 11월 휴관했다가 12.1 재개관",
+   "category": "도서관·박물관",
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "fee": "무료",
+   "url": "https://www.namuk.or.kr/kr/index.do",
+   "image": "https://www.namuk.or.kr/sites/kr/atchmnfl_mngr/imageSlide/27/temp_1794537394718100.jpg",
+   "checked": "2026-11-30 22:10"
+  },
+  {
+   "id": "wk-15",
+   "title": "판교환경생태학습원 — 온실과 생태 체험 모두 무료",
+   "place": "경기 성남 · 판교환경생태학습원(분당구 대왕판교로645번길 21)",
+   "period": "상설 (화~일 운영, 매주 월·1.1·설·추석 휴관)",
+   "weekendNote": "토·일 10:00~17:00 · 입장료와 전시 관람 모두 무료 · 1층 초록마을·온실·영상실, 2층 파란마을·하얀마을·에코홀 · 단체(어린이·학생)는 홈페이지 사전예약제, 개인은 예약 없이 관람 · 자연관찰학교·에코공방·기후학교 등 12월 가족·단체 프로그램은 홈페이지 예약",
+   "category": "전시·체험",
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "fee": "무료",
+   "url": "http://ppark.seongnam.go.kr/",
+   "image": "images/wk-15.jpg",
+   "checked": "2026-11-30 22:10"
+  },
+  {
+   "id": "wk-16",
+   "title": "스타필드 고양 '별빛 소원숲' — 100그루 트리와 8m 크리스마스트리",
+   "place": "경기 고양 · 스타필드 고양 1층 센트럴 아트리움",
+   "period": "2026.11.13 ~ 12.27",
+   "weekendNote": "토·일 10:00~22:00 · 입장료 없음, 예약 없이 자유 관람 · 8m 대형 트리와 100그루 소원숲, 소원 적어 걸기·마법 지팡이 만들기 체험·크리스마스 마켓 · 주말 주차가 혼잡해 대중교통 권장",
+   "category": "팝업",
+   "ages": [
+    "infant",
+    "toddler",
+    "kids"
+   ],
+   "fee": "무료",
+   "url": "https://www.starfield.co.kr/goyang/eventBenefit/events/EV202610220936013038",
+   "image": "https://www.starfield.co.kr/cdn/starfield_03/evt/20261112/IM20261112090440762135.jpg",
+   "checked": "2026-11-30 22:10"
+  },
+  {
+   "id": "wk-17",
+   "title": "하남역사박물관 특별전 《하남 광주향교 — 명륜, 배움의 기록을 열다》",
+   "place": "경기 하남 · 하남역사박물관(덕풍동로 30, 5호선 하남시청역 도보 2분)",
+   "period": "2026.9.17 ~ 12.6 (특별전 마지막 주말)",
+   "weekendNote": "토·일 09:00~18:00(입장 17:00) · 관람료 무료, 개인은 예약 없이 입장(단체는 사전예약) · 1층 어린이체험실 '말랑말랑 놀이터', 3층 고대실 이성산성 실감관·2층 조선실·근현대실 · 특별전 연계 광주향교 퀴즈탐험 운영 · 월 휴관",
+   "category": "도서관·박물관",
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "fee": "무료",
+   "url": "https://www.hnart.or.kr/museum/contents.do?key=306",
+   "image": "https://www.hnart.or.kr/site/museum/images/contents/cts253_slide_7.jpg",
+   "checked": "2026-11-30 22:10"
+  },
+  {
+   "id": "wk-18",
+   "title": "국립과천과학관 — 상설전시관 + 새 단장한 첨단기술관",
+   "place": "경기 과천 · 국립과천과학관(상하벌로 110, 4호선 대공원역)",
+   "period": "상설 (첨단기술관 11.24 재개관, 12.7~12.21 임시 휴관)",
+   "weekendNote": "토·일 09:30~17:30(발권 마감 16:30) · 상설전시관 성인 4,000원·7~19세 2,000원·7세 미만 무료, 예약 없이 현장 발권 · 월 휴관 · 첨단기술관은 12.6까지 v1.0 운영 후 12.7~12.21 휴관, 이번 주말이 새 전시를 보는 마지막 주말 · 유아체험관(미취학 동반)은 이용 3일 전 21시 온라인 선착순 예약",
+   "category": "도서관·박물관",
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "fee": "4,000원 (7세 미만 무료·7~19세 2,000원)",
+   "url": "https://www.sciencecenter.go.kr/gnsm/",
+   "image": "https://www.sciencecenter.go.kr/gnsm-api/api/v1/files/image/a76481cb9bf84f24bd8157ee112ab7b1.png",
+   "checked": "2026-11-30 22:10"
+  },
+  {
+   "id": "wk-19",
+   "title": "2026 안산 겨울 빛의 나라 — 42인승 회전목마와 빛 정원",
+   "place": "경기 안산 · 안산문화광장(단원구 화랑로, 4호선 고잔역 도보 5분)",
+   "period": "2026.11.21 ~ 12.31 (일부 조형물·포토존 2027.1.17까지)",
+   "weekendNote": "매일 17:00~23:00 점등, 입장 무료 · 42인승 회전목마는 12.27까지 금·토·일 운영(토·일 14:00~20:00), 1인 2,000원·안산시내 당일 영수증 지참 시 1,000원 · 크리스마스 에어돔 10:00~21:00, 어린이 빅블록 놀이·금·토 버스킹 · 별빛쉼터 빈백·거리공연",
+   "category": "공원·자연",
+   "ages": [
+    "toddler",
+    "kids",
+    "family"
+   ],
+   "fee": "무료 (회전목마 2,000원·영수증 지참 1,000원)",
+   "url": "https://ansan.go.kr/www/common/bbs/selectBbsDetail.do?bbs_code=B0214&bbs_seq=1687774",
+   "image": "https://ansan.go.kr/cmsdata/web_upload/bbs/B0238/20261118/1794958433362EQ1HLO8D30IPIHNJQLK1TY94R.jpg",
+   "checked": "2026-11-30 22:10"
+  },
+  {
+   "id": "wk-20",
+   "title": "국립민속박물관 파주 — 어린이박물관 《반짝반짝 폴짝콩짝》",
+   "place": "경기 파주 · 국립민속박물관 파주(탄현면 헤이리로 30)",
+   "period": "2026.5.5 ~ 2028.12.31 (화~일 운영)",
+   "weekendNote": "토·일 10:00~18:00(입장 17:30) · 관람료 무료 · 어린이박물관은 10:10~17:10 4회차(회당 70분·60명), 관람일 30일 전~전날 홈페이지 예약, 잔여분 당일 현장 발권 · 대상 36개월~7세(2023년생~2019년생) · 개방형 수장고·민속아카이브도 무료, 월 휴관",
+   "category": "도서관·박물관",
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "fee": "무료",
+   "url": "https://www.nfm.go.kr/home/subIndex/1241.do",
+   "image": "https://www.nfm.go.kr/img/sub/facility01_02.jpg",
+   "checked": "2026-11-30 22:10"
+  },
+  {
+   "id": "wk-21",
+   "title": "광명업사이클아트센터 기획전 '비닐 리;뷰' + 업사이클 브릭 체험존",
+   "place": "경기 광명 · 광명업사이클아트센터(오리로 703)",
+   "period": "2026.11.6 ~ 2027.2.28",
+   "weekendNote": "토·일 10:00~18:00 · 관람료 무료, 월 휴관(일요일을 제외한 공휴일도 휴관) · 지하 1층 '업사이클 브릭 체험존'은 시민 기증 블록으로 자유 놀이(10:00~17:50) · 전시 해설은 11:00·14:00·15:00·16:00 현장 요청 · 단체관람만 홈페이지 신청",
+   "category": "전시·체험",
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "fee": "무료",
+   "url": "https://upcycle.gm.go.kr/ko/index.do",
+   "image": "https://upcycle.gm.go.kr/atch/getImg.do?atchFileSn=3337",
+   "checked": "2026-11-30 22:10"
+  },
+  {
+   "id": "wk-22",
+   "title": "안성맞춤 선물공장 — 무료 크리스마스 공예전 & 과자집 체험",
+   "place": "경기 안성 · 안성문화로74번길(장기로74번길 36)",
+   "period": "2026.12.2 ~ 12.27",
+   "weekendNote": "화~일 10:00~19:00 · 전시와 체험 모두 무료 · 상설체험(스탬프 크리스마스 카드·종이트리·소원트리)은 예약 없이 현장 참여 · 과자집 만들기는 12.5·12.6·12.26·12.27, 회차 13:00·14:30·16:00, 보호자+어린이 2인 1팀 네이버 예약 선착순(11.26 12:00 오픈, 조기 마감 가능) · 캔들 12.12·12.13, 생화 미니트리 12.19·12.20, 케이크 12.24·12.25",
+   "category": "전시·체험",
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "fee": "무료",
+   "url": "https://www.anseong.go.kr/csc/anseong1/bbs/view.do?bIdx=203041&mId=0500000000&ptIdx=16",
+   "image": "https://www.anseong.go.kr/common/imgView.do?attachId=add50907962e37fda0bb3d477f82f4abd0bfb5de4b5019c80f404d0fa285c278&fileSn=f9a1967c526603d17ab488b9d2747cda&mode=origin",
+   "checked": "2026-11-30 22:10"
   }
  ],
- "weekendNote": "수도권 아이 동반 무료·소액 주말 나들이 12건. 2026-11-29 14:20~14:35에 각 공식 페이지를 직접 열어 기간·운영시간·요금·예약 방식을 확인했고, 2026-11-30 07:07에 서울식물원 겨울축제(12.3~12.13, 인문학 살롱 12.5·12.6)와 서울숲 가족생태나들이(12월 매주 일 11:00)를 다시 열어 12/5~12/6 주말 진행을 확인했습니다. 요금·예약 조건은 주최 측 사정으로 바뀔 수 있습니다.",
- "weekendUpdatedAt": "2026-11-30T07:07:00+09:00",
+ "weekendNote": "서울·경기 무료·소액 주말 나들이 22건 · 2026-11-30 공식 페이지 확인",
+ "weekendUpdatedAt": "2026-11-30T22:17:01+09:00",
  "gonggu": [
   {
    "id": "gg-01",
