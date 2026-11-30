@@ -2022,3 +2022,10 @@ deals.json : {
 - 20:22 구간 잔여는 `ggomayongpum-03` 1건, 21:07 구간 11건이 남았습니다 → 09:00 회차에서 이어서 확인.
 - 페이퍼플레인 부츠는 쿠팡 쿠폰(와우) 가격이라 23,810~23,820원 사이로 표시됩니다. 카드에 넣은 23,820원은 일반 표시가 기준입니다.
 - 무신사·29CM·오늘의집·G마켓은 이번 회차 `web_fetch`로 정상 확인됐고, 11번가·카카오톡딜·쿠팡 검색목록은 타임아웃이 잦았습니다(쿠팡 상품 페이지는 정상).
+
+### 배포 확인 (2026-12-01 08:10~08:14 KST)
+- `python3 build.py` → `index.html` 내장 폴백이 `deals.json`과 완전히 동일(딜 100건 · 라이브 39건 · 주말 24건 · 오늘공구 50건 · `updatedAt` 2026-12-01T08:09:00+09:00). `index.html` 변경은 EMBEDDED 블록 1줄뿐(디자인·문구 무변경). `weekendNote`·`weekendUpdatedAt`·`gonggu`·`gongguNote`·`gongguUpdatedAt`·`gongguLinkCheckedAt` 필드 모두 보존.
+- 커밋: `dcf1f67` "Update hot deals (2026-12-01 08:00) …" → `main` 푸시 완료(`2efd2d7..dcf1f67`).
+- 라이브 `deals.json`(`https://promisingyang-oss.github.io/subak-hotdeal/deals.json`): `updatedAt` 2026-12-01T08:09:00+09:00 · 딜 100건 · 라이브 39건 · 주말 24건 · 오늘공구 50건 확인. Pages 캐시(`max-age=600`)로 08:10까지 이전 값(07:16)이 내려오고 08:11:4x에 새 값으로 바뀌었습니다.
+- 교체 2건 반영 확인(`new-20261201-01` 베베앙 로얄 플러스 17,900 / `new-20261201-02` 에뜨람 우주복 10,540), 제거 2건(`ggomayongpum-05`·`cm29-09`) 라이브에서 사라진 것 확인. 부츠 23,820원 반영 확인.
+- 새 딜 이미지 2개 HTTP 200(`gdimg.gmarket.co.kr/.../still/600`, `image/jpeg`) 확인.
