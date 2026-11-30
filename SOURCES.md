@@ -915,3 +915,10 @@ deals.json : {
 
 ### 배포 확인
 - `cd subak-hotdeal && python3 build.py` → `index.html` 내장 폴백(EMBEDDED)까지 `deals.json`과 동일하게 갱신(딜 100건 · 오늘공구 19건).
+- 커밋: `a34efb3` "Link 오늘공구 items directly to actual gonggu pages" → `main` 푸시 완료
+- 커밋: `3dc421c` "Fix invisible closed sheet blocking taps on cards" → `main` 푸시 완료
+  · 닫힌 상세 시트(`#sheet[hidden]`)가 `.sheet{display:flex}`에 눌려 데스크톱 가운데 431×59px 영역의 탭을 가로채던 문제(카드의 '공구 보러가기'가 그 영역에 걸리면 클릭이 먹히지 않음)를 CSS 한 줄 `.sheet[hidden]{display:none}`로 고쳤습니다. 보이는 화면·레이아웃 변화는 없습니다.
+- 라이브 확인(2026-11-30 10:44~10:52 KST)
+  · `https://promisingyang-oss.github.io/subak-hotdeal/deals.json` 200 · `gonggu` 19건 · `url`에 `09now.com` 0건 · `refUrl` 19/19가 `https://www.09now.com/dp/…`
+  · 라이브 화면 '오늘공구' 탭: 카드 19건의 `공구 보러가기 →` href가 모두 실제 판매처 주소(점검: `#ggGrid a.ggo` 19개 전부). 카드 상세 시트의 '공구 보러가기 →'도 같은 주소(`picksell.co.kr/55NTkMqz`)를 `target="_blank"`로 엽니다.
+  · 각 직링크는 별도로 직접 열어 상품명 일치 확인(스마트스토어 6·브랜드스토어 1·자사몰 6·카카오스토어 1·픽셀 2·큐닷 1·인스타 2)
