@@ -254,6 +254,7 @@
   .sheet{position:fixed;left:0;right:0;bottom:0;z-index:70;background:#fff;border-radius:22px 22px 0 0;box-shadow:0 -8px 40px rgba(40,20,10,.2);transform:translateY(102%);transition:transform .26s cubic-bezier(.2,.8,.2,1);max-height:90vh;display:flex;flex-direction:column}
   .sheetx{position:absolute;top:12px;right:12px;width:32px;height:32px;border-radius:50%;background:#F6F1EF;color:#8C817B;font-size:13px;display:grid;place-items:center;z-index:2}
   .sheet.on{transform:translateY(0)}
+  .sheet[hidden]{display:none}
   @media(min-width:700px){.sheet{left:50%;right:auto;bottom:auto;top:50%;transform:translate(-50%,-46%) scale(.98);width:440px;border-radius:20px;opacity:0;transition:transform .22s,opacity .22s}.sheet.on{transform:translate(-50%,-50%) scale(1);opacity:1;max-height:86vh}}
   .grab{width:40px;height:4px;border-radius:99px;background:#EDE4DF;margin:9px auto 0;flex:0 0 auto}
   .sbody{overflow-y:auto;padding:30px 18px calc(18px + env(safe-area-inset-bottom))}
