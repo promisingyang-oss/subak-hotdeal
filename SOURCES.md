@@ -1,4 +1,4 @@
-# 수박 수집 근거 (2026-11-30 10:15 갱신 · 핫딜 100건 · 라이브 13건 · 주말에뭐하지 12건 · 오늘공구 19건)
+# 수박 수집 근거 (2026-11-30 10:50 갱신 · 핫딜 100건 · 라이브 13건 · 주말에뭐하지 12건 · 오늘공구 19건)
 
 이 문서는 `deals.json` 하나에 들어 있는 모든 항목의 수집 근거입니다. 핫딜 100건(기존 60건 + 추가 40건), 라이브 일정 14건, `weekend`(주말에뭐하지) 12건, `gonggu`(오늘공구) 19건 모두 아래 표의 페이지를 직접 열어 확인한 값입니다.
 
@@ -8,6 +8,7 @@
 - 핫딜 추가 40건: 부록 A (2026-11-29 14:25~14:38 확인)
 - 주말에뭐하지 12건 · 체험단 9건(당시): 부록 B (2026-11-29 14:20~14:35 확인) — 체험단은 2026-11-30 09:35 오늘공구로 교체
 - 오늘공구 19건: 아래 '## 09:35 탭 교체 메모 — 체험단 → 오늘공구(09now.com)' (2026-11-30 09:14~09:28 확인)
+- 오늘공구 직링크 19건: 아래 '## 10:50 오늘공구 직링크 교체 (2026-11-30)' (2026-11-30 10:30~10:50 확인)
 
 `deals`의 기존 60개 항목은 모두 아래 페이지를 직접 열어 가격·할인율·상품명·대표 이미지를 확인한 값입니다.
 가격은 확인 시점 기준이며, 쿠폰·카드·멤버십 조건에 따라 결제가가 달라질 수 있습니다.
@@ -745,7 +746,7 @@ deals.json : {
 - **지운 것**: `#view-trials` 섹션, `체험단` 탭 버튼, `trCardHTML`·`renderTrials`·`openTrials` 함수, `state.trials`·`trNote`·`trUpdatedAt`, `trials`·`trialsNote`·`trialsUpdatedAt` 필드, `TR_GRAD` 스타일, 관련 이벤트 핸들러
 - **넣은 것**: `#view-gonggu` 섹션(카테고리 필터 · 정렬 · 카드 그리드 · 안내 박스), `gCardHTML`·`renderGonggu`·`openGonggu`·`toggleGwish`, `state.gonggu`·`ggNote`·`ggUpdatedAt`·`ggCat`·`ggSort`·`gwish`
 - **찜하기**: 오늘공구 카드 하트는 `localStorage`의 `subak_gonggu_wish_v1`에 따로 저장하고, '내 찜목록' 탭 아래 **'🛍️ 찜한 오늘공구'** 묶음으로 함께 보여 줍니다(핫딜 찜 `subak_wish_v1`과 분리).
-- **카드에 보이는 값**: 대표 이미지 · 마감 배지(`오늘마감!` 빨강 / `마감 1일전` 주황 / 그 외 진회색) · 카테고리 배지 · 진행자(핸들+이름) · 상품명 · 공구가·할인율·정가 · 진행 기간 · 1줄 요약 · '공구 보러가기 →'(상세 `/dp/` 링크) · 확인 시각. `note`가 있는 3건(gg-06·gg-16·gg-19)은 카드에 ⓘ 안내 박스로 함께 표시합니다.
+- **카드에 보이는 값**: 대표 이미지 · 마감 배지(`오늘마감!` 빨강 / `마감 1일전` 주황 / 그 외 진회색) · 카테고리 배지 · 진행자(핸들+이름) · 상품명 · 공구가·할인율·정가 · 진행 기간 · 1줄 요약 · '공구 보러가기 →'(2026-11-30 10:50부터 각 공구의 실제 판매 페이지 — 자세한 것은 아래 '## 10:50 오늘공구 직링크 교체' 참고) · 확인 시각. `note`가 있는 3건(gg-06·gg-16·gg-19)은 카드에 ⓘ 안내 박스로 함께 표시합니다.
 - **정렬 기본값**: 마감임박(마감까지 남은 일수 → 할인율). 카테고리 칩은 `전체`·`유아동`·`식품`·`생활용품`.
 
 ### `gonggu` 19건 확인 페이지 (2026-11-30 09:14~09:28, 로그인 없이 상세페이지 직접 확인)
@@ -862,3 +863,55 @@ deals.json : {
 - 라이브 `deals.json` 200 · `updatedAt` 2026-11-30T10:15:00+09:00 · 딜 100건 · 라이브 13건 · `new-20261130-06`·`new-20261130-07` 포함 · `new-20261129-14`·`new-20261129-09` 제거 확인
 - 라이브 화면: 상단에 새 딜 2건(아워홈 25%·뽀로로 23%) 노출, 프레벨롱 카드 13% 표기, 라이브 탭 13·오늘공구 탭 19 표시
 - 새 딜 이미지 2건 모두 실제 로드 확인(11번가 600×600 · G마켓 600×600)
+
+---
+
+## 10:50 오늘공구 직링크 교체 (2026-11-30)
+
+'오늘공구' 카드·상세 시트의 **'공구 보러가기 →'** 가 이제 09now 상세페이지(`/dp/...`)가 아니라 **각 공구의 실제 판매 페이지**로 바로 연결됩니다.
+기존 09now 주소는 `gonggu` 각 항목의 `refUrl`에 그대로 남겼고, `url`만 직링크로 바꿨습니다(`buyUrl`의 09now `/go/` 링크도 기록용으로 유지).
+`linkType` 필드에 연결 유형, 2건(gg-04·gg-17)에는 `linkNote`에 예외 사유를 적었습니다. `index.html`은 손대지 않았습니다(카드 `gCardHTML`과 상세 시트 `openGonggu` 모두 `item.url`을 그대로 엽니다 — 디자인·레이아웃 변경 없음).
+
+### 확인 방법
+1. 09now 상세페이지의 구매 버튼이 가리키는 `https://www.09now.com/go/<게시물ID>` (`buyUrl`)를 하나씩 호출해, 09now가 안내하는 '판매처로 이동' 목적지 주소를 읽었습니다.
+2. 그 목적지를 실제로 열어 **상품명·가격이 해당 공구와 일치하는지** 확인하고, 추적 파라미터(`NaPm=...`, `utm_*`, `#none` 등)만 떼어낸 주소를 `url`로 넣었습니다.
+3. 확인 시각 2026-11-30 10:30~10:50 (KST). 가격은 판매처 페이지 표시값이며, 공구 기간이 끝나면 판매처가 공구 상품을 내리거나 정가로 되돌릴 수 있습니다.
+
+### 직링크 19건
+| id | 상품 | 연결 유형 | 새 `url` (직링크) | `refUrl` (09now 상세) |
+|---|---|---|---|---|
+| gg-01 | 파파야나인 모네 블리스 척추보호 트라이크 | 네이버 브랜드스토어 | https://brand.naver.com/papayanine/products/10169971657 | https://www.09now.com/dp/DWl6qyPDYf0 |
+| gg-02 | 뉴오리진a2 우유, 떡뻥 대핫딜💛 | 큐닷 공동구매 | https://www.quedot.co.kr/product/6684dd3d-f2d0-45b2-b58b-479ddda655e2 | https://www.09now.com/dp/DXIjpK8EB1J |
+| gg-03 | 몬테소리 비지북 마이베이비북 1+1+1 | 픽셀 공동구매 | https://picksell.co.kr/55NTkMqz | https://www.09now.com/dp/DX_Xf0bk_5v |
+| gg-04 | 로지오가닉 시작퍼프 소문내기 이벤트 | 인스타그램 게시물(예외) | https://www.instagram.com/p/DXbZn24EZM3/ | https://www.09now.com/dp/DXD_kkBmRJU |
+| gg-05 | 봄달 블랭킷(패딩/극세사/사계절) | 스마트스토어 | https://smartstore.naver.com/hellomymoon/products/13845103931 | https://www.09now.com/dp/DXa4RNHgVZp |
+| gg-06 | 소미노 밤콩두유 + 무밈 발효식 | 스마트스토어 | https://smartstore.naver.com/arutine/products/11555901834 | https://www.09now.com/dp/DX2Dv3HjS2E |
+| gg-07 | 불란서 우유찐빵 | 진행자 자사몰(하유네) | https://www.haune.co.kr/good/product_view?goodNum=205570620 | https://www.09now.com/dp/DWBghp2m5An |
+| gg-08 | 루솔 이유식 & 유아식 | 카카오스토어 | https://store.kakao.com/honeyplant/products/817894135 | https://www.09now.com/dp/DXIm99ykOM4 |
+| gg-09 | 마일드워시 4in1 캡슐 세탁세제 리필형 50개입 | 픽셀 공동구매 | https://picksell.co.kr/567Y71BG | https://www.09now.com/dp/DXYo387E-Y2 |
+| gg-10 | 허니스틱 아기 크레용 | 스마트스토어 | https://smartstore.naver.com/beaubebe/products/9930948377 | https://www.09now.com/dp/DXnu2JtEZfW |
+| gg-11 | 튤립사운드북 & 아이스크림봉봉 | 스마트스토어 | https://smartstore.naver.com/qoolsystem/products/13427601852 | https://www.09now.com/dp/DWe8gSUEVak |
+| gg-12 | 포포라보 로션·샴푸·컨디셔너 | 진행자 자사몰(라미마켓) | https://ramimkss.cafe24.com/product/포포라보…/2615/category/46/display/1/ (인코딩 주소는 `deals.json` 원문) | https://www.09now.com/dp/DXDcBhjjgLp |
+| gg-13 | 생딸기 수제 모찌 | 진행자 자사몰(하유네) | https://www.haune.co.kr/good/product_view?goodNum=205336995 | https://www.09now.com/dp/DXwMlhLEX4Y |
+| gg-14 | 경자국밥 4+1 | 스마트스토어(쿨시스템) | https://smartstore.naver.com/qoolsystem/products/13669319170 | https://www.09now.com/dp/DXEkfoMEWPB |
+| gg-15 | 데코아르 자동센서 휴지통 | 스마트스토어(생활의 모든걸 담다) | https://smartstore.naver.com/barkeepersfriend/products/11570484129 | https://www.09now.com/dp/DWYVMP7AfyB |
+| gg-16 | 실리콘 투약병 | 진행자 자사몰(하유네) | https://www.haune.co.kr/good/product_view?goodNum=203268068 | https://www.09now.com/dp/DX3UjTcEh5N |
+| gg-17 | 아기경량패딩 컬러감이쁨🩷 | 인스타그램 게시물(예외) | https://www.instagram.com/p/DXdj6FlE-u5/ | https://www.09now.com/dp/DWEYn07k1vh |
+| gg-18 | 위케어 가습마스크 10매 | 진행자 자사몰(라미마켓) | https://ramimk.co.kr/product/특가-위케어-수분촉촉-가습마스크/7200/category/46/display/1/ (인코딩 주소는 `deals.json` 원문) | https://www.09now.com/dp/DXElpgii22S |
+| gg-19 | 4만원대 사계절 모달 이불 & 3만원대 패드 | 브랜드 자사몰(코즈코즈) | https://cozcoz.kr/product/detail.html?product_no=419 | https://www.09now.com/dp/DXP7aPki_MT |
+
+### 유형별 집계
+- 네이버(스마트스토어 6 + 브랜드스토어 1): **7건** (gg-01·05·06·10·11·14·15)
+- 진행자·브랜드 자사몰(고도몰 `haune.co.kr` 3 · 카페24 `ramimkss`/`ramimk` 2 · `cozcoz.kr` 1): **6건** (gg-07·12·13·16·18·19)
+- 픽셀(`picksell.co.kr`) 공동구매 페이지: **2건** (gg-03·09)
+- 카카오스토어: **1건** (gg-08)
+- 큐닷(`quedot.co.kr`) 공동구매 페이지: **1건** (gg-02)
+- 외부 판매 링크 없음 → 진행자 인스타그램 게시물로 연결: **2건** (gg-04·17)
+
+### 직링크가 없어 예외 처리한 2건
+- **gg-04 로지오가닉 시작퍼프 소문내기 이벤트**: 09now `/go/DXD_kkBmRJU`가 상세페이지로 되돌아오고(판매처 링크 미등록), 상세페이지에도 구매 버튼이 없습니다. 게시물 본문도 "23일 자정 바로 링크 보내드릴게요 / 댓글·DM" 안내라 외부 판매 페이지가 존재하지 않아, 진행자 게시물(`instagram.com/p/DXbZn24EZM3/`)로 연결했습니다.
+- **gg-17 아기경량패딩 컬러감이쁨🩷**: 같은 방식으로 판매처 링크가 없고, 본문에 "구매 링크 필요시 팔로우 후 디엠 또는 댓글 주세요"라고만 적혀 있어 진행자 게시물(`instagram.com/p/DXdj6FlE-u5/`)로 연결했습니다.
+- gg-19는 09now 목적지가 인포크링크(`inpk.link/joohea8`, 진행자 링크 모음)라 그 안의 '사계절 러플모달 이불 패드🩷' 링크를 따라가 코즈코즈 공구 상품 페이지(`product_no=419`)를 찾아 넣었습니다.
+
+### 배포 확인
+- `cd subak-hotdeal && python3 build.py` → `index.html` 내장 폴백(EMBEDDED)까지 `deals.json`과 동일하게 갱신(딜 100건 · 오늘공구 19건).
