@@ -883,6 +883,10 @@ const EMBEDDED = {"updatedAt":"2026-11-30T09:10:00+09:00","note":"가격은 확�
     var m = s.match(/(\d+)\s*일/);
     return m? Number(m[1]) : 9;
   }
+  function ggCatText(g){
+    var p = g.parentCategory||"", c = g.category||"";
+    return (p && c && p!==c) ? p+" · "+c : (c || p);
+  }
   function ggDeadClass(g){
     var d = ggDays(g);
     return d<=0? "today" : (d<=1? "soon" : "");
@@ -1008,7 +1012,7 @@ const EMBEDDED = {"updatedAt":"2026-11-30T09:10:00+09:00","note":"가격은 확�
       +   '<div class="box" style="background:linear-gradient(145deg,#FFF3EC,#FFE6DB)">🛍️'
       +     (g.image? '<img class="simg" src="'+escapeHtml(g.image)+'" alt="" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">':'')+'</div>'
       +   '<div style="min-width:0">'
-      +     '<div class="sbrand">🛍️ 오늘공구 · '+escapeHtml(g.parentCategory||"")+(g.category? ' · '+escapeHtml(g.category):'')+'</div>'
+      +     '<div class="sbrand">🛍️ 오늘공구 · '+escapeHtml(ggCatText(g))+'</div>'
       +     '<h2 class="sname">'+escapeHtml(g.title)+'</h2>'
       +     '<div class="sprice"><b>'+won(g.price)+'원</b>'
       +       (g.discount!=null? '<span class="d">'+g.discount+'%</span>':'')
@@ -1021,7 +1025,7 @@ const EMBEDDED = {"updatedAt":"2026-11-30T09:10:00+09:00","note":"가격은 확�
       + (g.note? '<div class="snote" style="background:#FFF6E5;color:#8A5A08;font-weight:700">ⓘ '+escapeHtml(g.note)+'</div>':'')
       + '<div class="srows">'
       +   srowLine("진행자", host)
-      +   srowLine("카테고리", (g.parentCategory||"")+(g.category? " · "+g.category : ""))
+      +   srowLine("카테고리", ggCatText(g))
       +   srowLine("공구가", won(g.price)+"원"+(g.originalPrice? " (정가 "+won(g.originalPrice)+"원)" : ""))
       +   srowLine("진행 기간", g.period)
       +   srowLine("마감", g.deadline)
