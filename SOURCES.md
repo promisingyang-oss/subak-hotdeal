@@ -1560,3 +1560,13 @@ deals.json : {
 | @myo_yaksa | 1 | gg-46 |
 
 합계 21명 · 50건. `url` 형식: `https://www.instagram.com/{host에서 @ 제거}/` (예: gg-01 → `https://www.instagram.com/yegam_mom/`).
+
+### 배포 확인 (2026-11-30 18:15~18:18 KST)
+- `python3 build.py` → `index.html` 내장 폴백(EMBEDDED)도 `deals.json`과 동일(딜 100건 · 오늘공구 50건 전부 인스타그램 URL)
+- 커밋: `d84454d` "Link gonggu items to host Instagram profiles" → `main` 푸시
+- 커밋: `89c8ca8` "Fix gonggu notes that described the old direct-product links" → `main` 푸시 (gg-02·gg-31·gg-45의 항목 `note`가 "링크모음/게시물로 연결합니다"라고 안내하던 것을 "카드 링크는 진행자 인스타그램으로 연결됩니다"로 정정)
+- 라이브 `https://promisingyang-oss.github.io/subak-hotdeal/deals.json` 200 · `gonggu` 50건 · `url`이 `https://www.instagram.com/…`인 항목 **50/50** · `refUrl` 50/50 `09now.com/dp/…` 유지 · `productUrl` 50/50 보존
+- 라이브 화면 `?v=1820#gonggu`: 탭 "🛍️ 오늘공구 50", 카드 50건의 버튼이 모두 `공구자 인스타 가기 →`(구 문구 0건)
+- 파파야나인(gg-01) 상세 시트: 버튼 `공구자 인스타 가기 →` · href `https://www.instagram.com/yegam_mom/` · `target="_blank"` · 클릭 시 새 탭이 인스타그램으로 열리고 로그인 안내(`/accounts/login/?next=/yegam_mom/`)로 이동(비로그인 상태의 정상 동작)
+- 스크린샷: `browser/subak-gonggu-instagram-sheet-1830-2026-11-30-181745.png`, `browser/subak-gonggu-instagram-list-1832-2026-11-30-181749.png`
+- 참고: 인스타그램은 비로그인 요청을 모두 로그인 페이지로 302 하므로, 21개 계정의 **프로필 존재 여부**는 이 환경에서 확인할 수 없습니다(존재하지 않는 아이디도 같은 302). 아이디는 09now 목록에 표시된 `host` 값을 그대로 썼습니다.
