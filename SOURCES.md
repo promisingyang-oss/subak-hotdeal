@@ -1,6 +1,6 @@
-# 수박 수집 근거 (2026-11-30 10:50 갱신 · 핫딜 100건 · 라이브 13건 · 주말에뭐하지 12건 · 오늘공구 19건)
+# 수박 수집 근거 (2026-11-30 11:35 갱신 · 핫딜 100건 · 라이브 13건 · 주말에뭐하지 12건 · 오늘공구 50건)
 
-이 문서는 `deals.json` 하나에 들어 있는 모든 항목의 수집 근거입니다. 핫딜 100건(기존 60건 + 추가 40건), 라이브 일정 14건, `weekend`(주말에뭐하지) 12건, `gonggu`(오늘공구) 19건 모두 아래 표의 페이지를 직접 열어 확인한 값입니다.
+이 문서는 `deals.json` 하나에 들어 있는 모든 항목의 수집 근거입니다. 핫딜 100건(기존 60건 + 추가 40건), 라이브 일정 14건, `weekend`(주말에뭐하지) 12건, `gonggu`(오늘공구) 50건 모두 아래 표의 페이지를 직접 열어 확인한 값입니다.
 
 > 2026-11-30 09:35 탭 교체: '체험단' 탭을 없애고 '오늘공구'(지금하는공구 · 09now.com) 탭으로 바꿨습니다. `deals.json`의 `trials`·`trialsNote`·`trialsUpdatedAt`은 삭제하고 `gonggu`(19건)·`gongguNote`·`gongguUpdatedAt`을 넣었습니다. 아래 부록 B의 체험단 표는 지난 수집 기록으로만 남겨 둡니다(현재 사이트에는 쓰지 않음).
 
@@ -922,3 +922,108 @@ deals.json : {
   · `https://promisingyang-oss.github.io/subak-hotdeal/deals.json` 200 · `gonggu` 19건 · `url`에 `09now.com` 0건 · `refUrl` 19/19가 `https://www.09now.com/dp/…`
   · 라이브 화면 '오늘공구' 탭: 카드 19건의 `공구 보러가기 →` href가 모두 실제 판매처 주소(점검: `#ggGrid a.ggo` 19개 전부). 카드 상세 시트의 '공구 보러가기 →'도 같은 주소(`picksell.co.kr/55NTkMqz`)를 `target="_blank"`로 엽니다.
   · 각 직링크는 별도로 직접 열어 상품명 일치 확인(스마트스토어 6·브랜드스토어 1·자사몰 6·카카오스토어 1·픽셀 2·큐닷 1·인스타 2)
+
+## 오늘공구 인기순 50건 수집 근거 (2026-11-30 10:50~11:35 확인)
+
+지금하는공구(`09now.com`)의 **인기순**(`sort=popular`) 목록에서 육아·살림 카테고리(유아동·식품·생활용품·주방용품·홈인테리어) 진행 중 공구 50건을 인기순으로 50건 채웠습니다.
+
+### 수집 방법
+
+- **인기순 피드**: `https://www.09now.com/?sort=popular`(전체 '지금 뜨는 공구')와 `?category=kids|food|living|kitchen|interior&sort=popular` 5개 카테고리 인기순 목록을 브라우저로 열어 확인했습니다. 웹 목록은 한 번에 최대 40건까지만 노출되어(그 뒤는 앱 안내), 전체 인기순 40건을 먼저 순서대로 잡고 남은 자리는 카테고리 인기순 목록에서 채웠습니다.
+
+- **후보 169건** 중 종료·오픈 예정(‘오픈 N일전·N시간뒤 오픈’)을 빼고, 같은 상품이 같은 링크로 중복된 항목은 1건만 남긴 뒤 인기순 상위 50건을 확정했습니다. (대표 제외: `DX2UjrYCaNt` 오픈 예정, `DX7iEL-m_6t` 11:00 마감, `DXWdJlJFZbp` 상품명·판매페이지 없음, `DWI3AGxku_j`/`DXcwrfBgFjf`/`DXOYzTPDLqp` 중복)
+
+- **⚠ 09now의 봇 응답**: 이 사이트는 브라우저가 아닌 요청(스크립트·curl)에 상품명·진행자 아이디를 다른 상품 것으로 바꿔 내려줍니다(응답 쿠키에 `v:"bot"` 표시). 그래서 상품명은 **브라우저로 연 인기순 목록의 실제 표기**와 `/dp/…` 페이지의 canonical slug(실제 상품명이 남아 있음)로 확인했고, 스크립트로 받은 제목·아이디는 쓰지 않았습니다. 이 때문에 앞으로 이 탭을 갱신할 때도 상품명은 브라우저 화면이나 slug로 확인해야 합니다.
+
+- **가격·할인율·기간·마감**: 09now 목록 카드와 `/dp/…` 상세페이지 표시값 그대로입니다(옵션·수량에 따라 결제가 변동).
+
+- **진행자**: `/profiles/…` 프로필 slug로 확인한 인스타그램 아이디(`host`)와 브라우저 목록에 보이는 표시 이름(`hostName`)을 넣었습니다.
+
+- **직링크**: 각 상품의 `https://www.09now.com/go/{코드}`가 안내하는 판매처 주소를 따라가 최종 목적지로 넣고(추적 파라미터 제거), 09now 상세페이지는 `refUrl`에 남겼습니다. 50건 모두 목적지 응답 200을 확인했습니다(네이버 브랜드스토어·스마트스토어 2건은 봇 차단으로 429지만 브라우저에서는 정상).
+
+- **대표 이미지**: 09now 인스타그램 미디어(`hit.09now.com/instagram/{코드}/poster|carousel/…`) 50건 모두 HTTP 200 확인.
+
+
+### 항목별 확인 표 (인기순)
+
+| id | 상품명 | 판매처 유형 | 직링크(url) | 09now 상세(refUrl) |
+|---|---|---|---|---|
+| gg-01 | 파파야나인 모네 블리스 척추보호 트라이크 | 네이버 브랜드스토어 | https://brand.naver.com/papayanine/products/10169971657 | https://www.09now.com/dp/DWl6qyPDYf0 |
+| gg-02 | 폴프랜즈 블랙프라이데이 최대 70%할인 | 인포크 링크(진행자 링크모음) | https://link.inpock.co.kr/yunu_uno | https://www.09now.com/dp/DWDieZBEXzg |
+| gg-03 | 실리콘 투약병 공구오픈🔛 | 진행자 자사몰(하유네) | https://www.haune.co.kr/good/product_view?goodNum=203268068 | https://www.09now.com/dp/DX3UjTcEh5N |
+| gg-04 | 몬테소리 비지북 마이베이비북 1+1+1 | 픽셀 공동구매(블로그페이) | https://brannew.shop.blogpay.co.kr/picxell/good/dQfdIF/2D79/03 | https://www.09now.com/dp/DX_Xf0bk_5v |
+| gg-05 | 튤립사운드북 & 아이스크림봉봉 | 네이버 쇼핑 공구링크 | https://mkt.shopping.naver.com/link/69e61719b0ec2e391025e0e0 | https://www.09now.com/dp/DWe8gSUEVak |
+| gg-06 | 뉴오리진a2 우유, 떡뻥 대핫딜💛 | 큐닷 공동구매 | https://www.quedot.co.kr/product/6684dd3d-f2d0-45b2-b58b-479ddda655e2 | https://www.09now.com/dp/DXIjpK8EB1J |
+| gg-07 | 포포라보, 로션 샴푸 컨디셔너 | 진행자 자사몰(라미마켓) | https://ramimkss.cafe24.com/product/%ED%8F%AC%ED%8F%AC%EB%9D%BC%EB%B3%B4-%EC%98%AC%EC%9D%B8%EC%9B%90-%EC%83%B4%ED%91%B8%EB%A1%9C%EC%85%98%EC%BB%A8%EB%94%94%EC%85%94%EB%84%88-%EC%95%84%EB%8D%B8%EB%A1%9C%EC%A6%88/2615/category/46/display/1/ | https://www.09now.com/dp/DXDcBhjjgLp |
+| gg-08 | 루솔 이유식 & 유아식 | 카카오스토어 | https://store.kakao.com/honeyplant/products/817894135 | https://www.09now.com/dp/DXIm99ykOM4 |
+| gg-09 | 국내생산! 자수네임장갑 (벙어리/손가락) 아기장갑 | 픽셀 공동구매(블로그페이) | https://sssadago.shop.blogpay.co.kr/picxell/good/fsLC6/2d3E/03 | https://www.09now.com/dp/DXCDPNAEOKv |
+| gg-10 | 봄달 블랭킷(패딩/극세사/사계절) | 스마트스토어 | https://smartstore.naver.com/hellomymoon/products/13845103931 | https://www.09now.com/dp/DXa4RNHgVZp |
+| gg-11 | 4세대 세이펜 & 5세대 세이톡] 실리콘케이스+충전잭+노래하는 가방(스티커북) 랜덤 2종+플레이도우 아트 앤 액티비티 | 네이버 쇼핑 공구링크 | https://mkt.shopping.naver.com/link/6a9cd1db7c3acb4dfa6f3384 | https://www.09now.com/dp/DWIoc-pEbI2 |
+| gg-12 | 미니 깜찍 팝업북 세트 | 네이버 쇼핑 공구링크 | https://mkt.shopping.naver.com/link/6adee7e8bb270c6ca63116d6 | https://www.09now.com/dp/DXIlY_yTztv |
+| gg-13 | 리틀홈 주방놀이(마트놀이,청소놀이)소꿉놀이,역할놀이 | 블로그페이 공동구매 | https://twinel2.shop.blogpay.co.kr/good/product_view?goodNum=3792519 | https://www.09now.com/dp/DXlENn3zy7N |
+| gg-14 | 슈슈 기모 조거팬츠 바지,바로배송❤️ | 진행자 자사몰(라미마켓) | https://ramimk.co.kr/product/%EC%8A%88%EC%8A%88-%EA%B8%B0%EB%AA%A8-%EC%A1%B0%EA%B1%B0%ED%8C%AC%EC%B8%A0/537/category/1/display/2/?icid=MAIN.product_listmain_1 | https://www.09now.com/dp/DXTUM2IAKVw |
+| gg-15 | 뮐러 클래식 아기 피아노 (몬테소리) | 브랜드 자사몰(뮐러) | https://mollermusic.co.kr/product/detail.html?product_no=519 | https://www.09now.com/dp/DW8dBL_ErvA |
+| gg-16 | 주니 빨대컵 & 자기주도컵 모음전 OPEN! 🥤 | 진행자 자사몰(가을이네) | https://joonie.kr/surl/P/2168 | https://www.09now.com/dp/DWIIjObz1eh |
+| gg-17 | 몽쿨 유모차 방풍커버 | 네이버 쇼핑 공구링크 | https://mkt.shopping.naver.com/link/6af3dc9cbfb9f87200193daa | https://www.09now.com/dp/DXgYY4Tkabn |
+| gg-18 | 추피 한글 & 영어 전집 | 네이버 쇼핑 공구링크 | https://mkt.shopping.naver.com/link/6949f5b88f200d106e1d7ccf | https://www.09now.com/dp/DXYfV-dkg7z |
+| gg-19 | 떡뻥 2봉증정🌟외출 필수 파우치 아넬라 과일퓨레 | 네이버 브랜드커넥트 | https://brandconnect.naver.com/redirect/co-purchase-contracts/1008019313593420?channelProductNo=13828347166 | https://www.09now.com/dp/DWJhj6jTF7l |
+| gg-20 | 베베추피 돌잡이 전집 | 네이버 쇼핑 공구링크 | https://mkt.shopping.naver.com/link/6960ea6c768e6d2ef4b3718d | https://www.09now.com/dp/DXdqaPekrq_ |
+| gg-21 | 옴모크레용 | 네이버 쇼핑 공구링크 | https://mkt.shopping.naver.com/link/692f7ccb5d310c686377444b | https://www.09now.com/dp/DWJ1zNcSZi_ |
+| gg-22 | 허니스틱 아기 크레용 | 네이버 쇼핑 공구링크 | https://mkt.shopping.naver.com/link/68f819168ee6b770b83c3958 | https://www.09now.com/dp/DXnu2JtEZfW |
+| gg-23 | 라꽁비에뜨버터450g 가염/무염 | 스타일셀러 공동구매 | https://styleseller.snscommerce.com/goods?index_no=12806 | https://www.09now.com/dp/DX8MVo0y6sA |
+| gg-24 | 명란톡톡 2.5 저염명란젓 | 스타일셀러 공동구매 | https://styleseller.snscommerce.com/goods?index_no=37672 | https://www.09now.com/dp/DXboSc4Fa0t |
+| gg-25 | 품절대란 화덕피자❤️이탈리아 밀가루 100％ 사용❤️ | 진행자 자사몰(하유네) | https://www.haune.co.kr/good/product_view?goodNum=205501605 | https://www.09now.com/dp/DWLkWbCkMm1 |
+| gg-26 | 우리별피자 특별가 공구 | 네이버 쇼핑 공구링크 | https://mkt.shopping.naver.com/link/69904d857581c2424e6a1c6c | https://www.09now.com/dp/DX0iqhwE5re |
+| gg-27 | 경자국밥 4+1 (순대국밥, 돼지국밥) | 네이버 쇼핑 공구링크 | https://mkt.shopping.naver.com/link/6a59fccc00cc0d59ae193b66 | https://www.09now.com/dp/DXEkfoMEWPB |
+| gg-28 | 카니보어 트루푸드 비프칩 | 네이버 쇼핑 공구링크 | https://mkt.shopping.naver.com/link/6965b7f233b099011469f5e4 | https://www.09now.com/dp/DWqS2f6JpO2 |
+| gg-29 | 워셔블 사계절 온감 러그 | 진행자 자사몰(하유네) | https://www.haune.co.kr/good/product_view?goodNum=205582247 | https://www.09now.com/dp/DXYdRk5E6fP |
+| gg-30 | 보국 탄소매트 | 블로그페이 공동구매 | https://declasse.shop.blogpay.co.kr/good/product_view?goodNum=205777571 | https://www.09now.com/dp/DX3AsHcG8LI |
+| gg-31 | 100만원대 모션쇼파 퀄리티! 사은품 크게 갑니다💕 | 인포크 링크(진행자 링크모음) | https://inpk.link/joohea8 | https://www.09now.com/dp/DXUVSZ3E2cX |
+| gg-32 | 요즘 제일 핫한 가위죠!!❤️ 1개만 구매해도 6,900원에 무료배송‼️ | 진행자 자사몰(하유네) | https://haune.co.kr/good/product_view?goodNum=205768436 | https://www.09now.com/dp/DWEz6n7k3Wp |
+| gg-33 | 레몬테라피 주방세제 젖병세정 4L×2개 + 공병 | 진행자 자사몰(라미마켓) | https://ramimk.co.kr/product/레몬테라피-주방세제-4l-x-2개-공병/3926/category/1/display/2/ | https://www.09now.com/dp/DWbZpaDkviQ |
+| gg-34 | 바이탈플랜트 회전냄비 롤팬 무료배송 | 스룩 공동구매 | https://shop.srookpay.com/vitalplant00/Detail/SVI28232086 | https://www.09now.com/dp/DXiG32fEZCZ |
+| gg-35 | 델키 가마솥 튀김기 | 네이버 쇼핑 공구링크 | https://mkt.shopping.naver.com/link/683ffebe6e038273ac2da841 | https://www.09now.com/dp/DXE5s9pgeNw |
+| gg-36 | 롤키친⭐스탠딩 더블 지퍼백 (총230매) | 진행자 자사몰(하유네) | https://www.haune.co.kr/good/product_view?goodNum=204994219 | https://www.09now.com/dp/DX7-1XPkI_w |
+| gg-37 | 롤팬 (6차) | 스룩 공동구매 | https://shop.srookpay.com/vitalplant00/Detail/SVI10188012 | https://www.09now.com/dp/DWn4eLuF9iU |
+| gg-38 | 위티미티 유청분리기 | 공구 페이지(이고다) | https://igoda.kr/product/detail.html?product_no=741 | https://www.09now.com/dp/DWgfT2rmtkE |
+| gg-39 | 도무스 에어글라스오븐 에어프라이어 DAG-GS4025B | 네이버 쇼핑 공구링크 | https://mkt.shopping.naver.com/link/6b08228427c4f51178abab84 | https://www.09now.com/dp/DXHtQyvAeGk |
+| gg-40 | 락앤락 포터블 인덕션 | 스타일셀러 공동구매 | https://styleseller.snscommerce.com/goods?index_no=39893 | https://www.09now.com/dp/DXTthbwkiUa |
+| gg-41 | 레몬테라피 주방세제&세탁세제 (3차) | 픽셀 공동구매(블로그페이) | https://dnapick.shop.blogpay.co.kr/picxell/good/cTSR4/2IpA/03 | https://www.09now.com/dp/DW6iA26iQMl |
+| gg-42 | 풀세트 트리가 만원대 ❤️❤️ | 진행자 자사몰(하유네) | https://www.haune.co.kr/good/product_view?goodNum=204610542 | https://www.09now.com/dp/DWo0VeMC4KB |
+| gg-43 | 코즈코즈 이불 압축파우치 | 브랜드 자사몰(코즈코즈) | https://cozcoz.kr/product/detail.html?product_no=410 | https://www.09now.com/dp/DXvhW4VGZxK |
+| gg-44 | 루돌프 미니 회전 트리 | 블로그페이 공동구매 | https://roseeshome.shop.blogpay.co.kr/picxell/good/fpAbF/4r31/03 | https://www.09now.com/dp/DXliSLTk9Kw |
+| gg-45 | 루틴랩 머쉬룸 조명 | 인스타그램 게시물 | https://www.instagram.com/p/DgVNmOeH5y5/ | https://www.09now.com/dp/DXYeZ5OB35t |
+| gg-46 | [묘약사, ~15%] 소미노 밤콩두유 190mlx16개, 식사대용 무밈 발효식 플러스 38gx7개 | 네이버 쇼핑 공구링크 | https://mkt.shopping.naver.com/link/683804b0d20fbf73c9d50fee | https://www.09now.com/dp/DX2Dv3HjS2E |
+| gg-47 | 쫀득한 찹쌀떡이 품은 팥앙금과 딸기의 설레임❤️생딸기 수제 모찌 | 진행자 자사몰(하유네) | https://www.haune.co.kr/good/product_view?goodNum=205336995 | https://www.09now.com/dp/DXwMlhLEX4Y |
+| gg-48 | 데코아르 자동센서 휴지통 | 네이버 쇼핑 공구링크 | https://mkt.shopping.naver.com/link/683ffebe8dd273404b72ff3e | https://www.09now.com/dp/DWYVMP7AfyB |
+| gg-49 | 위케어 가습마스크 10매 | 진행자 자사몰(라미마켓) | https://ramimk.co.kr/product/%ED%8A%B9%EA%B0%80-%EC%9C%84%EC%BC%80%EC%96%B4-%EC%88%98%EB%B6%84%EC%B4%89%EC%B4%89-%EA%B0%80%EC%8A%B5%EB%A7%88%EC%8A%A4%ED%81%AC/7200/category/46/display/1/ | https://www.09now.com/dp/DXElpgii22S |
+| gg-50 | 호빵과 찐빵의 장점만 모아~모아~❤️불란서 우유찐빵 | 진행자 자사몰(하유네) | https://www.haune.co.kr/good/product_view?goodNum=205570620 | https://www.09now.com/dp/DWBghp2m5An |
+
+### 유형별 집계
+- 네이버 쇼핑 공구링크: **15건**
+- 진행자 자사몰(하유네): **8건**
+- 진행자 자사몰(라미마켓): **4건**
+- 픽셀 공동구매(블로그페이): **3건**
+- 블로그페이 공동구매: **3건**
+- 스타일셀러 공동구매: **3건**
+- 인포크 링크(진행자 링크모음): **2건**
+- 스룩 공동구매: **2건**
+- 네이버 브랜드스토어: **1건**
+- 큐닷 공동구매: **1건**
+- 카카오스토어: **1건**
+- 스마트스토어: **1건**
+- 브랜드 자사몰(뮐러): **1건**
+- 진행자 자사몰(가을이네): **1건**
+- 네이버 브랜드커넥트: **1건**
+- 공구 페이지(이고다): **1건**
+- 브랜드 자사몰(코즈코즈): **1건**
+- 인스타그램 게시물: **1건**
+
+### 판매 페이지가 없어 진행자 페이지로 연결한 3건
+- **gg-02 폴프랜즈 블랙프라이데이**: 09now `/go/DWDieZBEXzg`가 진행자 링크모음(`link.inpock.co.kr/yunu_uno`)으로 연결됩니다.
+- **gg-31 100만원대 모션쇼파**: `/go/DXUVSZ3E2cX`가 진행자 링크모음(`inpk.link/joohea8`)으로 연결됩니다.
+- **gg-45 루틴랩 머쉬룸 조명**: `/go/DXYeZ5OB35t`가 진행자 인스타그램 게시물(`instagram.com/p/DgVNmOeH5y5/`)로 연결됩니다.
+
+### 배포 확인
+- `cd subak-hotdeal && python3 build.py` → `index.html` 내장 폴백도 오늘공구 50건으로 갱신(디자인·문구 변경 없음)
+- 라이브 `https://promisingyang-oss.github.io/subak-hotdeal/` '오늘공구' 탭에서 50건 노출·이미지 로드·직링크 이동 확인
