@@ -2161,3 +2161,10 @@ deals.json : {
 - 23:06 구간 10건은 이번 회차에 전부 소진했습니다.
 - 00:09 구간 23건 중 19건을 이번에 확인·정리했고, 남은 3건은 `ggomaggokka-04`(몽실이 퍼안감 패딩)·`ggomaggokka-05`(오스틴니 겨울 패딩 상하복)·`ggomaggokka-06`(11번가 26FW 유아내복 모음전)입니다 → 11:00 회차 1순위.
 - 07:16 구간 21건, 08:09 구간 22건도 11:00~12:00 회차에서 이어서 확인합니다.
+
+### 배포 확인 (2026-12-01 10:14~10:17 KST)
+- `python3 build.py` → `index.html` 내장 폴백이 `deals.json`과 완전히 동일(딜 100건 · 라이브 35건 · 주말 24건 · 오늘공구 50건 · `updatedAt` 2026-12-01T10:14:00+09:00). `index.html` 변경은 EMBEDDED 블록 1줄뿐(디자인·문구 무변경). `weekendNote`·`weekendUpdatedAt`·`gonggu`·`gongguNote`·`gongguUpdatedAt`·`gongguLinkCheckedAt` 모두 보존.
+- 커밋: `ad41a45` "Update hot deals & live schedule (2026-12-01 10:00) …" → `main` 푸시 완료(`323a344..ad41a45`).
+- 라이브 `deals.json`(`https://promisingyang-oss.github.io/subak-hotdeal/deals.json`): 10:15~10:16까지 이전 값(09:12)이 내려오고 **10:16:5x에 새 값**(`updatedAt` 2026-12-01T10:14:00+09:00 · 딜 100건 · 라이브 35건 · 주말 24건 · 오늘공구 50건)으로 바뀐 것 확인.
+- 신규 3건 반영 확인(`new-20261201-06` 19,900 / `-07` 9,520 / `-08` 12,900), 제거 3건(`cm29-01`·`musinsa-01`·`ggomaggokka-03`) 라이브에서 사라진 것 확인. 12/1 10:00 라이브 5건 사라지고 `lv-20261202-40` 추가된 것 확인.
+- 신규 이미지 4개 HTTP 200(`image.msscdn.net` 3개 `image/jpg`, `g-selected.pstatic.net` 1개 `image/jpeg`).
