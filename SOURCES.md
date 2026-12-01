@@ -2851,3 +2851,10 @@ deals.json : {
 
 ### 4) 다음 회차(22:00) 우선 대상 — 18:10 구간 25건
 `checked` 2026-12-01 18:10 25건(18시 회차 확인분)을 다음 순환 대상으로 남깁니다.
+
+### 배포 확인 (2026-12-01 21:20~21:35 KST)
+- `python3 build.py` → `index.html` 내장 폴백이 `deals.json`과 동일(딜 100건 · 라이브 29건 · 주말 24건 · 오늘공구 50건 · `updatedAt` 2026-12-01T21:10:00+09:00). `index.html` 변경은 EMBEDDED 블록 1줄뿐(`git diff --numstat` 1/1, 디자인·문구 무변경). `weekend`·`weekendUpdatedAt`(07:16)·`gonggu`(50건)·`gongguUpdatedAt`(12:17)·`gongguLinkCheckedAt`(12:17) 모두 보존.
+- 커밋: `ed534c1` "Update hot deals & live schedule (2026-12-01 21:00) — 순환 25건 확인(17:10 전량) · 맛있는우유 24개 10원 인하 · 문구 정정 14건 · 라이브 12/1 20:30 비비고 시작으로 제거 → 29건" → `main` 푸시 완료(`6af02c3..ed534c1`).
+- 라이브 `deals.json`(`https://promisingyang-oss.github.io/subak-hotdeal/deals.json`): `updatedAt` 2026-12-01T21:10:00+09:00 · 딜 100건 · **라이브 29건** · `checked` 21:10 = 25건 · `new-20261129-26` 15,440원 반영 · `lv-20261201-41`(비비고) 없음 · `weekend` 24건·`gonggu` 50건 유지 확인.
+- 라이브 `index.html` 내장 폴백도 21:10 값(딜 100건·라이브 29건)이며 비비고 항목이 없는 것을 확인했습니다. Pages 캐시(`max-age=600`) 때문에 화면에 늦게 보이면 `?v=...`로 확인하면 됩니다.
+
