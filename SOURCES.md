@@ -2969,3 +2969,10 @@ deals.json : {
 ### 보존 확인
 - `weekend`(24건, `weekendUpdatedAt` 2026-12-01T07:16:00+09:00)·`gonggu`(50건, `gongguUpdatedAt` 2026-12-01T12:17:00+09:00, `gongguLinkCheckedAt` 2026-12-01 12:17) 모두 손대지 않았습니다.
 - `index.html`은 `python3 build.py`가 갱신한 EMBEDDED 블록 1줄만 변경됐습니다(디자인·문구 무변경).
+
+### 배포 확인 (2026-12-01 23:20~23:26 KST)
+- `python3 build.py` → `index.html` 내장 폴백이 `deals.json`과 동일(딜 100건 · 라이브 29건 · 주말 24건 · 오늘공구 50건 · `updatedAt` 2026-12-01T23:10:00+09:00). `index.html` 변경은 EMBEDDED 블록 1줄뿐(`git diff --numstat` 1/1, 디자인·문구 무변경). `weekend`·`weekendUpdatedAt`(07:16)·`gonggu`(50건)·`gongguUpdatedAt`(12:17)·`gongguLinkCheckedAt`(12:17) 모두 보존.
+- 커밋: `6e4a2ff` "Update hot deals & live schedule (2026-12-01 23:00) — 순환 24건 확인(19:10 전량) · 승빈맘 이유식 가위 세트 판매정지→델리 파스텔 세라믹 이유식 가위 교체 · 퍼기 티딩러스크 와우가 15,850원 인하 · 문구 정정 10건 · 라이브 변동 없음(29건)" → `main` 푸시 완료(`dddadab..6e4a2ff`).
+- 새로 넣은 대표 이미지 1건 HTTP 200 확인: `https://gdimg.gmarket.co.kr/4522060131/still/600`(15.6KB, image/jpeg).
+- 저장소 원본(`raw.githubusercontent.com/promisingyang-oss/subak-hotdeal/main/deals.json`): `updatedAt` 2026-12-01T23:10:00+09:00 · 딜 100건 · 라이브 29건 · `checked` 23:10 = 24건 · `new-20261201-20` 포함 · `ohou-new-11` 제외 확인.
+- 라이브 `deals.json`(`https://promisingyang-oss.github.io/subak-hotdeal/deals.json`): Pages 빌드 반영 후 같은 값(딜 100건 · 라이브 29건 · `checked` 23:10 = 24건 · `weekend` 24건·`gonggu` 50건 유지) 확인. 라이브 `index.html` 내장 폴백도 `updatedAt` 2026-12-01T23:10:00+09:00으로 갱신 확인. Pages 캐시(`max-age=600`) 때문에 화면에 늦게 보이면 `?v=...`로 확인하면 됩니다.
