@@ -2520,7 +2520,7 @@ deals.json : {
 ### 4) 다음 회차(16:00) 우선 대상 — 11:08 구간 잔여 10건
 `new-20261201-10`(베이비 극세사 잠옷) · `ohou-new-08`(승빈맘 에코젠 식판+국그릇) · `ohou-new-07`(매일두유 48팩) · `ohou-new-06`(일동후디스 그릭요거트) · `ohou-new-03`(아띠래빗 이유식용기) · `ohou-new-01`(남양 임페리얼XO 6개입) · `meokkaebi-06`(아넬라 롱떡뻥) · `meokkaebi-05`(퍼기 티딩러스크 홀더 세트) · `meokkaebi-03`(요미요미 쌀떡뻥) · `ggomaggokka-06`(11번가 그림아이 모음전) — 여기에 12:06 구간 22건 중 10~15건을 더해 20~25건이 적당합니다.
 
-### 배포 확인 (2026-12-01 15:15~15:22 KST)
+### 배포 확인 (2026-12-01 15:12~15:14 KST)
 - `python3 build.py` → `index.html` 내장 폴백이 `deals.json`과 동일(딜 100건 · 라이브 31건 · 주말 24건 · 오늘공구 50건 · `updatedAt` 2026-12-01T15:10:00+09:00). `index.html` 변경은 EMBEDDED 블록 1줄뿐(디자인·문구 무변경, `git diff --numstat`로 1/1 확인). `weekendNote`·`weekendUpdatedAt`·`gonggu`·`gongguNote`·`gongguUpdatedAt`·`gongguLinkCheckedAt` 필드 모두 보존.
 - 커밋: `e06f10b` "Update hot deals & live schedule (2026-12-01 15:00) …" → `main` 푸시 완료(`9fb04e6..e06f10b`).
-- 라이브 `deals.json`(`https://promisingyang-oss.github.io/subak-hotdeal/deals.json`): `updatedAt` 2026-12-01T15:10:00+09:00 · 딜 100건 · 라이브 31건 · `checked` 15:10 = 27건, 건국우유 14,050원·퍼기 17,620원·12/1 20:00·20:30 라이브 2건 반영 확인. Pages 캐시(`max-age=600`)로 15:15까지 이전 값(14:10)이 내려왔고 15:20 이후 새 값으로 바뀌었습니다.
+- 라이브 `deals.json`(`https://promisingyang-oss.github.io/subak-hotdeal/deals.json`): `updatedAt` 2026-12-01T15:10:00+09:00 · 딜 100건 · 라이브 31건 · `checked` 15:10 = 27건, 건국우유 14,050원·퍼기 17,620원·12/1 20:00·20:30 라이브 2건 반영 확인. Pages 캐시(`max-age=600`)로 15:12까지 이전 값(14:10)이 내려왔고 15:13 재확인에 새 값으로 바뀐 것을 확인했습니다.
