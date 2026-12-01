@@ -2909,3 +2909,9 @@ deals.json : {
 ### 4) 다음 회차(23:00) 우선 대상 — 19:10 구간 24건
 `checked` 2026-12-01 19:10 24건(19시 회차 확인분)을 다음 순환 대상으로 남깁니다.
 
+### 배포 확인 (2026-12-01 22:15~22:25 KST)
+- `python3 build.py` → `index.html` 내장 폴백이 `deals.json`과 동일(딜 100건 · 라이브 29건 · 주말 24건 · 오늘공구 50건 · `updatedAt` 2026-12-01T22:14:05+09:00). `index.html` 변경은 EMBEDDED 블록 1줄뿐(`git diff --numstat` 1/1, 디자인·문구 무변경). `weekend`·`weekendUpdatedAt`(07:16)·`gonggu`(50건)·`gongguUpdatedAt`(12:17)·`gongguLinkCheckedAt`(12:17) 모두 보존.
+- 커밋: `0a3bf90` "Update hot deals & live schedule (2026-12-01 22:00) — 순환 25건 확인(18:10 전량) · 탑텐 키즈 베스트 품절→폴햄키즈 경량 패딩 점퍼 교체 · 아이꼬야 아기밥 일시품절→짱죽 실온이유식 8팩 교체 · 문구 정정 10건 · 라이브 제거/추가 없음(29건)" → `main` 푸시 완료(`7cef894..0a3bf90`).
+- 새로 넣은 대표 이미지 2건 HTTP 200 확인: `https://gdimg.gmarket.co.kr/4871296632/still/600`(62.7KB, image/jpeg) · `https://gdimg.gmarket.co.kr/4754696210/still/600`(67.8KB, image/jpeg).
+- 저장소 원본(`raw.githubusercontent.com/.../main/deals.json`)에서 `updatedAt` 2026-12-01T22:14:05+09:00 · 딜 100건 · `new-20261201-18`·`new-20261201-19` 포함 · 기존 `new-20261201-06`·`new-20261129-07` 제외 확인.
+- 라이브 `deals.json`(`https://promisingyang-oss.github.io/subak-hotdeal/deals.json`): 같은 값으로 갱신 반영 확인(딜 100건 · 라이브 29건 · `checked` 22:10 = 25건 · `weekend` 24건·`gonggu` 50건 유지). 라이브 `index.html` 내장 폴백에도 `new-20261201-18` 포함·`2026-12-01T22:14:05+09:00` 확인. Pages 캐시(`max-age=600`) 때문에 화면에 늦게 보이면 `?v=...`로 확인하면 됩니다.
