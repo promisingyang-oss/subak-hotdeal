@@ -2365,3 +2365,12 @@ deals.json : {
 
 - 이미지: 새 8건 `hit.09now.com` 포스터 HTTP 200 확인. 나머지는 기존 확인 이미지 유지.
 - 뺀 공구: 슈슈아띠(DWEUZg_Ev29) · 아기스트링치즈(DXMJbiLAkn2) · 불란서 우유찐빵(DWBghp2m5An) · 데일리 텀블러(DXGGIGTgTDZ) · 위케어 가습마스크(DXElpgii22S) · 마일드워시(DXYo387E-Y2) · 위티미티(DWgfT2rmtkE) · 도무스 에어프라이어(DXHtQyvAeGk) — 새 인기순 40건·카테고리 상위 10건에 들지 않아 빠졌습니다.
+
+### 배포 확인 (2026-12-01 12:19~12:22 KST)
+- `python3 build.py` → `index.html` 내장 폴백이 `deals.json`과 동일(딜 100건 · 라이브 29건 · 주말 24건 · 오늘공구 50건 · `gongguUpdatedAt` 2026-12-01T12:17:00+09:00 · `productUrl` 0건).
+- 커밋 `3e3f72f` "Fix gonggu popular order & 09now links" → `main` 푸시 완료(`3be898e..3e3f72f`).
+- 라이브 `deals.json`: `gongguUpdatedAt` 2026-12-01T12:17:00+09:00 · gonggu 50건 · 1위 `DXNrHw7DfzY`(UGG) 확인.
+- 라이브 화면 `?v=1220b#gonggu`: 탭 "🛍️ 오늘공구 50", 정렬 기본 **인기순**(aria-pressed) · 문구 "50건 · 인기순", 첫 카드 UGG → 루솔 → 호주어그 → 가위 … → 40위 몽쿨 → 41위 우리별피자 … → 50위 롤키친. 50장 카드의 링크가 모두 `https://www.09now.com/dp/{코드}`(다른 도메인 0건)이고 버튼 문구는 "지금하는공구에서 보기 →". 상세 시트 링크도 같은 09now 주소. '마감임박'으로 바꾸면 오늘마감(티니핑·스토피아·봄달)이 위로 오고, '인기순'으로 되돌리면 1위 UGG로 복귀하는 것 확인.
+- 카드 이미지 50건 중 화면에 걸린 43건 모두 로드(깨진 이미지 0건).
+- 확인 스크린샷: `downloads/subak-gonggu-popular-fixed.png`
+- Pages 캐시(`max-age=600`) 때문에 12:19까지 이전 화면이 내려왔고, `?v=` 주소로 새 화면을 확인했습니다. 사용자에게는 12:30쯤 자동 반영됩니다.
