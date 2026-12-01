@@ -2573,3 +2573,6 @@ deals.json : {
 - 13:25 구간 17건: 홈브라운 롱패딩 · 마더케이 흡착식판 · 3초떡볶이 · 곰곰 얇은피 만두 · 지구로운 롱스틱 · 다롱스틱 혼합 · 서귀포 감귤 10kg · 바나나 1.4kg · 샤인머스캣 4kg · 맛있는우유GT · 해태 고향만두 · 슈퍼대디 물티슈 · 제주 감귤 3kg · 세아랑 모달 실내복 · 드타미프로젝트 벌스데이T · 보솜이 메가드라이 · 민트스쿨 롱패딩 — 여기에 10~15건을 더해 20~25건이 적당합니다.
 
 ### 배포 확인 (2026-12-01 16:12~16:15 KST)
+- `python3 build.py` → `index.html` 내장 폴백이 `deals.json`과 동일(딜 100건 · 라이브 31건 · 주말 24건 · 오늘공구 50건 · `updatedAt` 2026-12-01T16:10:00+09:00). `index.html` 변경은 EMBEDDED 블록 1줄뿐(`git diff --numstat` 1/1, 디자인·문구 무변경). `weekend`·`gonggu`·`gongguUpdatedAt`·`gongguLinkCheckedAt` 필드 모두 보존.
+- 커밋: `248b270` "Update hot deals (2026-12-01 16:00) — 순환 26건 확인 …" → `main` 푸시 완료(`3d1ec2d..248b270`).
+- 라이브 `deals.json`(`https://promisingyang-oss.github.io/subak-hotdeal/deals.json`): `updatedAt` 2026-12-01T16:10:00+09:00 · 딜 100건 · 라이브 31건 · 주말 24건 · 오늘공구 50건, `checked` 16:10 = 26건 확인. Pages 캐시(`max-age=600`)는 캐시 우회 요청(`?ts=`)으로 바로 새 값(16:10)을 확인했습니다.
