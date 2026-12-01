@@ -2463,3 +2463,8 @@ deals.json : {
 ### 4) 다음 회차(15:00) 우선 대상 — 10:14로 남은 10건 + 11:08 구간 25건
 - 10:14 잔여 10건: `kakaotalkdeal-10`(호떡 쌀군만두 1kg) · `kakaotalkdeal-09`(제주 감귤 3kg) · `ohou-new-09`·`ohou-new-02`(유아 식판) · `musinsa-02`(갭 키즈 메리제인) · `gmarket-new-01`(식판 세트) · `coupang-new-02`(퍼기 티딩러스크) · `cm29-03`·`cm29-02`(29CM 아동복) · `meokkaebi-01`(상하치즈 아기치즈)
 - 이후 11:08 구간 25건(물티슈·우유·학습기·과일 등)이 다음 순환 대상입니다.
+
+### 배포 확인 (2026-12-01 14:13~14:16 KST)
+- `python3 build.py` → `index.html` 내장 폴백이 `deals.json`과 동일(딜 100건 · 라이브 29건 · 주말 24건 · 오늘공구 50건 · `updatedAt` 2026-12-01T14:10:00+09:00). `index.html` 변경은 EMBEDDED 블록 1줄뿐(디자인·문구 무변경).
+- 커밋: `43ed0a0` "Update hot deals (2026-12-01 14:00) — 순환 24건 확인 · 아이꼬야 찜닭아기밥 1,640원 인하 · 아기사랑수 인상(4%)→압타밀 1단계 6통 교체 · 압타밀 2단계 6통 83,600원 정정" → `main` 푸시 완료(`38a0149..43ed0a0`).
+- 라이브 `deals.json`(`https://promisingyang-oss.github.io/subak-hotdeal/deals.json`): `updatedAt` 2026-12-01T14:10:00+09:00 · 딜 100건 · 라이브 29건 · 주말 24건 · 오늘공구 50건, `checked` 14:10 = 24건 확인. 신규 `new-20261201-12`(압타밀 1단계 6통 75,900원) 대표 이미지 `thumbnail.coupangcdn.com/...8adf/...jpg` 200 OK(102KB, 640×640).
