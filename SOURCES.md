@@ -2792,3 +2792,9 @@ deals.json : {
 
 ### 4) 다음 회차(21:00) 우선 대상 — 17:10 구간 25건
 `checked` 2026-12-01 17:10 25건(17시 회차 확인분)을 다음 순환 대상으로 남깁니다.
+
+### 배포 확인 (2026-12-01 20:25~20:40 KST)
+- `python3 build.py` → `index.html` 내장 폴백이 `deals.json`과 동일(딜 100건 · 라이브 30건 · 주말 24건 · 오늘공구 50건 · `updatedAt` 2026-12-01T20:10:00+09:00). `index.html` 변경은 EMBEDDED 블록 1줄뿐(`git diff --numstat` 1/1, 디자인·문구 무변경). `weekend`·`weekendUpdatedAt`(07:16)·`gonggu`(50건)·`gongguUpdatedAt`(12:17)·`gongguLinkCheckedAt`(12:17) 모두 보존.
+- 커밋: `097f8ac` "Update hot deals & live schedule (2026-12-01 20:00) — 순환 26건 확인(16:10 전량) · 승빈맘 식판 판매정지→네이쳐러브메레 흡착식판 교체 · 문구 정정 7건 · 라이브 12/1 20:00 베베숲 시작으로 제거 → 30건" → `main` 푸시 완료(`792f7a2..097f8ac`).
+- 라이브 `deals.json`(`https://promisingyang-oss.github.io/subak-hotdeal/deals.json`): 20:30경 1차 요청에서 아직 19:10 값(Pages 빌드 전, 라이브 31건)이 내려왔고, 20:35경 재요청에서 `updatedAt` 2026-12-01T20:10:00+09:00 · 딜 100건 · **라이브 30건** · `checked` 20:10 = 26건 · `new-20261201-14`(21,200원) 반영 · `lv-20261201-40`(베베숲) 없음 확인.
+- 라이브 `index.html` 내장 폴백도 20:10 값이며 `new-20261201-14`가 들어 있고 베베숲 항목이 없는 것을 확인했습니다. Pages 캐시(`max-age=600`) 때문에 화면에 늦게 보이면 `?v=...`로 확인하면 됩니다.
