@@ -3030,3 +3030,9 @@ deals.json : {
 ### 보존 확인
 - `weekend`(24건, `weekendUpdatedAt` 2026-12-01T07:16:00+09:00)·`gonggu`(50건, `gongguUpdatedAt` 2026-12-01T12:17:00+09:00, `gongguLinkCheckedAt` 2026-12-01 12:17) 모두 손대지 않았습니다.
 - `index.html`은 `python3 build.py`가 갱신한 EMBEDDED 블록 1줄만 변경됐습니다(`git diff --numstat` 1/1, 디자인·문구 무변경).
+
+### 배포 확인 (2026-12-02 00:25~00:35 KST)
+- `python3 build.py` → `index.html` 내장 폴백이 `deals.json`과 동일(딜 100건 · 라이브 34건 · 주말 24건 · 오늘공구 50건 · `updatedAt` 2026-12-02T00:10:00+09:00). `index.html` 변경은 EMBEDDED 블록 1줄뿐(`git diff --numstat` 1/1, 디자인·문구 무변경).
+- 커밋: `8e2ae6b` "Update hot deals & live schedule (2026-12-02 00:00) — 순환 26건 확인(20:10 전량) · 톡딜 종료 2건 교체 · 문구 정정 10건 · 라이브 12/8 네이버 키즈 5건 추가(34건)" → `main` 푸시 완료(`25a30f3..8e2ae6b`).
+- 저장소 원본(`raw.githubusercontent.com/promisingyang-oss/subak-hotdeal/main/deals.json`): `updatedAt` 2026-12-02T00:10:00+09:00 · 딜 100건 · 라이브 34건 · `checked` 00:10 = 26건 · `new-20261202-01`·`-02` 포함 · `kakaotalkdeal-02`·`new-20261130-17` 제외 · `weekend` 24건·`gonggu` 50건 유지 확인.
+- 라이브 `deals.json`(`https://promisingyang-oss.github.io/subak-hotdeal/deals.json`): 같은 값으로 갱신 반영 확인(딜 100건 · 라이브 34건 · `checked` 00:10 = 26건 · 12/8 방송 5건 포함). 라이브 `index.html` 내장 폴백도 `updatedAt` 2026-12-02T00:10:00+09:00으로 갱신 확인. Pages 캐시(`max-age=600`) 때문에 화면에 늦게 보이면 `?v=...`로 확인하면 됩니다.
