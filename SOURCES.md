@@ -3188,3 +3188,9 @@ deals.json : {
 
 ### 6) 다음 회차(10:00) 우선 대상
 `checked` 2026-12-02 00:10 구간 26건을 다음 순환 대상으로 남깁니다.
+
+### 7) 빌드·배포
+- `python3 build.py` → `index.html` 내장 폴백이 `deals.json`과 동일(딜 100건 · 라이브 40건 · 주말 24건 · 오늘공구 50건 · `updatedAt` 2026-12-02T09:10:00+09:00). `index.html` 변경은 EMBEDDED 블록 1줄뿐(`git diff --numstat` 1/1, 디자인·문구 무변경).
+- 커밋: `85453bf` "Update hot deals & live schedule (2026-12-02 09:00) — 순환 24건 확인(23:10 전량) · 29CM 드타미 카디건 할인종료(81,900원) → 키즈꼬모 기모 세트 12,650원 교체 · 덴마크 락토프리 17,480→17,800원 · 표시·배송 문구 정정 10건 · 라이브 변동 없음(40건)" → `main` 푸시 완료(`8f455ea..85453bf`).
+- 저장소 원본(`raw.githubusercontent.com/promisingyang-oss/subak-hotdeal/main/deals.json`): `updatedAt` 2026-12-02T09:10:00+09:00 · 딜 100건 · 라이브 40건 · `checked` 09:10 = 24건 · `new-20261202-06` price 12,650 포함 · `cm29-03` 제외 · `weekend` 24건·`gonggu` 50건 유지 확인.
+- 라이브 `deals.json`(`https://promisingyang-oss.github.io/subak-hotdeal/deals.json`): 같은 값으로 갱신 반영 확인(딜 100건 · 라이브 40건 · `checked` 09:10 = 24건 · `new-20261202-06` 포함). 라이브 `index.html` 내장 폴백도 `updatedAt` 2026-12-02T09:10:00+09:00으로 갱신 확인. Pages 캐시(`max-age=600`) 때문에 화면에 늦게 보이면 `?v=...`로 확인하면 됩니다.
