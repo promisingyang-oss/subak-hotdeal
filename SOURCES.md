@@ -3320,3 +3320,6 @@ deals.json : {
 
 ### 6) 다음 회차(12:00) 우선 대상
 `checked` 2026-12-02 08:10 구간 25건이 가장 오래된 구간입니다(그다음 09:10 24건, 10:10 25건).
+- 커밋: `96d8361` → `main` 푸시 완료(`04e65b8..96d8361`).
+- 저장소 원본(`raw.githubusercontent.com/promisingyang-oss/subak-hotdeal/main/deals.json`): `updatedAt` 2026-12-02T11:10:00+09:00 · 딜 100건 · 라이브 35건 · `checked` 11:10 = 26건 · 베베앙 17,490원(18%·1매당 12원) · 멸균우유 15,400원(100ml당 321원) · `weekend` 24건·`gonggu` 50건 유지 확인.
+- 라이브 `deals.json`(`https://promisingyang-oss.github.io/subak-hotdeal/deals.json?z=...`): 같은 값 반영 확인(딜 100건 · 라이브 35건 · `checked` 11:10 = 26건 · 12/2 라이브는 14:00 한 건). 라이브 `index.html` 내장 폴백도 `updatedAt` 2026-12-02T11:10:00+09:00으로 갱신 확인. Pages 캐시(`max-age=600`) 때문에 화면에 늦게 보이면 `?v=...`로 확인하면 됩니다.
