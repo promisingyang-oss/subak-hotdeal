@@ -3441,3 +3441,9 @@ deals.json : {
 ### 6) 다음 회차(14:00) 우선 대상
 
 `checked` 2026-12-02 **10:10 구간 24건**이 가장 오래된 구간입니다(그다음 11:10 26건, 12:10 27건, 13:10 23건).
+
+### 7) 배포 확인 (13:26)
+
+- 커밋: `1f7dec9` (데이터·화면·기록) — `git push origin main` (`50cb299..1f7dec9`) 완료.
+- 저장소 원본(GitHub API `contents/deals.json`): `updatedAt` 2026-12-02T13:10:00+09:00 · 딜 100건 · 라이브 35건 · `checked` 13:10 = 23건 · 상위 2건 `new-20261202-08`·`new-20261202-09` · 건국우유 15,640원 · `new-20261129-22`·`coupang-new-04` 제거 확인.
+- 라이브 사이트 `https://promisingyang-oss.github.io/subak-hotdeal/deals.json`: 같은 값 반영 확인(딜 100건 · 라이브 35건 · `checked` 13:10 = 23건). `index.html` 내장 폴백도 `updatedAt` 2026-12-02T13:10:00+09:00으로 갱신 확인. Pages 캐시(`max-age=600`) 때문에 화면이 늦게 바뀌면 `?v=...`로 확인하면 됩니다.
