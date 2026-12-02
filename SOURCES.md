@@ -3493,3 +3493,9 @@ deals.json : {
 ### 5) 다음 회차(15:00) 우선 대상
 
 `checked` **2026-12-02 10:10이 9건**(위 쿠팡 8건 + G마켓 1건)으로 가장 오래된 구간입니다. 그다음 11:10 26건, 12:10 27건, 13:10 23건, 14:30 15건.
+
+### 6) 배포 확인 (14:52)
+
+- 커밋: `4d57dce` — `git push origin main` (`cbf94fd..4d57dce`) 완료.
+- 저장소 원본(GitHub API `contents/deals.json`): `updatedAt` 2026-12-02T14:30:00+09:00 · 딜 100건 · 라이브 34건 · `checked` 14:30 = 15건 · `lv-20261202-16` 제거 확인 · 12/2 라이브 0건.
+- 라이브 사이트 `https://promisingyang-oss.github.io/subak-hotdeal/deals.json`(캐시 우회 `?v=1431`): 같은 값 반영 확인(딜 100건 · 라이브 34건 · `checked` 14:30 = 15건). `index.html` 내장 폴백도 `updatedAt` 2026-12-02T14:30:00+09:00 반영 확인.
