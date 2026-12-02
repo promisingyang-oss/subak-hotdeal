@@ -3378,3 +3378,8 @@ deals.json : {
 
 ### 6) 다음 회차(13:00) 우선 대상
 `checked` 2026-12-02 09:10 구간 24건이 가장 오래된 구간입니다(그다음 10:10 25건, 11:10 26건).
+
+### 7) 배포 확인 (12:20)
+- 커밋: `b250c41` (데이터·화면·기록) — `git push origin main` (`ae96bac..b250c41`) 완료.
+- 저장소 원본(`raw.githubusercontent.com/promisingyang-oss/subak-hotdeal/main/deals.json`): `updatedAt` 2026-12-02T12:10:00+09:00 · 딜 100건 · 라이브 35건 · 주말 24건 · 오늘공구 50건 · `checked` 12:10 = 27건 확인.
+- 라이브 사이트 `https://promisingyang-oss.github.io/subak-hotdeal/deals.json`: 같은 값 반영 확인(캐시 10분 후). `index.html` 내장 폴백도 `updatedAt` 2026-12-02T12:10:00+09:00으로 갱신 확인.
