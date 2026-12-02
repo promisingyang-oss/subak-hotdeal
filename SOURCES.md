@@ -3252,3 +3252,10 @@ deals.json : {
 - `weekend` 24건·`gonggu` 50건은 07:00 회차 값을 그대로 보존했습니다.
 
 ### 6) 빌드·배포
+- `python3 build.py` → `index.html` 내장 폴백이 `deals.json`과 동일(딜 100건 · 라이브 36건 · 주말 24건 · 오늘공구 50건 · `updatedAt` 2026-12-02T10:10:00+09:00). `index.html` 변경은 EMBEDDED 블록뿐(디자인·문구 무변경).
+- 커밋: `a314edb` "Update hot deals & live schedule (2026-12-02 10:00) — 순환 26건 점검(25건 확인·G마켓 1건 봇차단 미확인) · 11번가 그림아이 이미지 451·옵션 품절 → 유니프랜드 히트웜 내의 11,300원 교체 · 퍼기 빨대컵 18,910→18,050원 인하 · 라이브 12/2 10:00 4건 제거(36건)" → `main` 푸시 완료(`c95f673..a314edb`).
+- 저장소 원본(`raw.githubusercontent.com/promisingyang-oss/subak-hotdeal/main/deals.json`): `updatedAt` 2026-12-02T10:10:00+09:00 · 딜 100건 · 라이브 36건 · `checked` 10:10 = 25건 · `new-20261202-07` 포함 · `ggomaggokka-06` 제외 · `weekend` 24건·`gonggu` 50건 유지 확인.
+- 라이브 `deals.json`(`https://promisingyang-oss.github.io/subak-hotdeal/deals.json?x=...`): 같은 값 반영 확인(딜 100건 · 라이브 36건 · `checked` 10:10 = 25건 · 12/2 라이브는 11:00·14:00 두 건). 라이브 `index.html` 내장 폴백도 `updatedAt` 2026-12-02T10:10:00+09:00으로 갱신 확인. Pages 캐시(`max-age=600`) 때문에 화면에 늦게 보이면 `?v=...`로 확인하면 됩니다.
+
+### 7) 다음 회차(11:00) 우선 대상
+`checked` 2026-12-02 00:10으로 남은 1건(new-20261201-14, G마켓 봇 차단)과 07:10 구간 25건을 다음 순환 대상으로 남깁니다. 11:00 방송(보타니컬테라피)이 시작되면 제거 대상입니다.
