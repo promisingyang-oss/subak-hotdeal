@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:13:00+09:00",
+  "updatedAt": "2026-12-03T10:45:00+09:00",
   "note": "가격은 확인 시점에 판매처 페이지에서 직접 확인한 값입니다. 쿠폰·멤버십·카드 조건에 따라 결제가가 달라질 수 있습니다. 주말 나들이·오늘공구 정보도 확인 시점 기준이며, 주최 측·진행자 사정으로 기간·요금·구성이 바뀔 수 있습니다.",
   "deals": [
     {
@@ -810,13 +810,13 @@
       "unitBase": 4800,
       "unitWord": "g",
       "badges": [],
-      "condition": "800g × 6통 · 배송비 포함",
+      "condition": "무료배송(로켓직구) · 800g × 6통 · 배송비 포함",
       "source": "쿠팡",
       "sourceNote": "100g당 1,458원 · 6개 묶음가(배송비 2,500원 포함) · 리뷰 3,450 · 토요일 12/5 도착 예정",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://www.coupang.com/vp/products/7463499802",
       "refUrl": "",
-      "note": "로켓직구(판매자 COUPANG TRADING LIMITED) · 소비기한 2027-01-20 이후 · 6통 70,000원(개당 11,667원·배송비 포함) · 토요일 12/5 도착 예정. 직전 확인가 83,600원에서 13,600원 인하.",
+      "note": "로켓직구(판매자 COUPANG TRADING LIMITED) · 소비기한 2027-01-20 이후 · 6통 70,000원(개당 11,667원·배송비 포함) · 월요일 12/7 도착 예정(직전 12/5 표기 정정) · 상품평 3,450·1,000명 이상 만족.",
       "ages": [
         "infant"
       ],
@@ -872,10 +872,10 @@
       "condition": "무료배송 · 800g × 6통 · 관부가세 포함",
       "source": "쿠팡",
       "sourceNote": "100g당 1,581원 · 로켓직구(관부가세 포함) · 리뷰 1,882",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://www.coupang.com/vp/products/6714277792",
       "refUrl": "",
-      "note": "로켓직구(판매자 COUPANG TRADING LIMITED) · 소비기한 2027-04-23 이후 · 6통 75,900원(개당 12,650원·배송비 포함) · 토요일 12/5 도착 예정. 1단계(0~6개월) 6통 묶음이 100g당 1,581원으로 분유 중 최저 단가.",
+      "note": "로켓직구(판매자 COUPANG TRADING LIMITED) · 소비기한 2027-04-23 이후 · 6통 75,900원(개당 12,650원·배송비 포함) · 월요일 12/7 도착 예정(직전 12/5 표기 정정) · 상품평 1,883·1,000명 이상 만족. 100g당 1,581원으로 분유 중 최저 단가.",
       "ages": [
         "infant"
       ],
@@ -1077,10 +1077,10 @@
       "condition": "무료배송 · 350ml 20개",
       "source": "오늘의집",
       "sourceNote": "40% 할인·무료배송 · 리뷰 1,661 · 12/4(금) 이내 84% 도착 예정",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://store.ohou.se/goods/4054654",
       "refUrl": "",
-      "note": "제로 스파클링 350ml 20개 11,900원. 유·무라벨 랜덤 발송.",
+      "note": "제로 스파클링 350ml 20개 11,900원(40%). 유·무라벨 랜덤 발송.",
       "ages": [
         "family",
         "kids"
@@ -1206,62 +1206,6 @@
       "addedAt": "2026-11-29T14:25:00+09:00"
     },
     {
-      "id": "new-20261129-24",
-      "name": "블랙야크 키즈 S아틱무브 구스롱다운자켓 2종 택1",
-      "brand": "블랙야크 키즈",
-      "price": 127680,
-      "was": 399000,
-      "disc": 68,
-      "unitLabel": "",
-      "unitValue": null,
-      "unitBase": null,
-      "unitWord": "",
-      "badges": [],
-      "condition": "무신사 무진장 아울렛 · 쿠폰적용가",
-      "source": "무신사",
-      "sourceNote": "68% 할인(쿠폰가) · 399,000원 → 127,680원 · 후기 3개 4.7 · 17:10 재확인",
-      "checked": "2026-12-02 17:10",
-      "url": "https://www.musinsa.com/products/7462486",
-      "refUrl": "",
-      "note": "구스 롱다운 2종 택1. 39.9만원 정가가 12.7만원.",
-      "ages": [
-        "kids"
-      ],
-      "cat": "키즈",
-      "emoji": "🧥",
-      "image": "https://image.msscdn.net/images/goods_img/20261006/7462486/7462486_17953985735933_500.png",
-      "addedAt": "2026-11-29T14:25:00+09:00"
-    },
-    {
-      "id": "new-20261129-23",
-      "name": "컬럼비아 키즈 심플 숏 패딩 자켓_아이보리 (C54-YKD303)",
-      "brand": "컬럼비아 키즈",
-      "price": 55250,
-      "was": 170000,
-      "disc": 68,
-      "unitLabel": "",
-      "unitValue": null,
-      "unitBase": null,
-      "unitWord": "",
-      "badges": [
-        "무료배송"
-      ],
-      "condition": "무신사 무진장 · 무료배송",
-      "source": "무신사",
-      "sourceNote": "68% 할인 · 내일 0시까지 결제 시 12/7(월) 도착보장 · 후기 39개 4.8",
-      "checked": "2026-12-02 17:10",
-      "url": "https://www.musinsa.com/products/7467511",
-      "refUrl": "",
-      "note": "17만원 정가 숏 패딩이 5.5만원. 주 7일 당일발송·전상품 무료배송. 내일 0시까지 결제 시 12/7(월) 도착보장.",
-      "ages": [
-        "kids"
-      ],
-      "cat": "키즈",
-      "emoji": "🧥",
-      "image": "https://image.msscdn.net/images/goods_img/20261007/7467511/7467511_17913378317977_500.jpg",
-      "addedAt": "2026-11-29T14:25:00+09:00"
-    },
-    {
       "id": "new-20261201-10",
       "name": "베이비 아동 주니어 수면 잠옷 파자마 극세사 실내복 세트",
       "brand": "베이비",
@@ -1334,13 +1278,13 @@
       "badges": [
         "무료배송"
       ],
-      "condition": "무료배송 · KC 인증 R-R-HU1-HWN-100",
+      "condition": "무료배송 · KC 인증 R-R-HU1-HWN-100 · 특가",
       "source": "오늘의집",
       "sourceNote": "49% 할인·무료배송 · 12/4(금) 이내 89% 도착 예정",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://store.ohou.se/goods/3035734",
       "refUrl": "",
-      "note": "신생아 백색소음기 겸 수유등. 4.9만원에서 반값 아래로.",
+      "note": "신생아 백색소음기 겸 수유등. 4.9만원에서 반값 아래로. 14:00까지 결제 시 오늘출발 · 12/7(월) 이내 도착 90%.",
       "ages": [
         "infant"
       ],
@@ -1366,10 +1310,10 @@
       "condition": "무료배송 · 필터 21개 포함",
       "source": "오늘의집",
       "sourceNote": "24% 할인·무료배송 · 리뷰 5,037 · 12/4(금) 이내 93% 도착 예정",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://store.ohou.se/goods/3618992",
       "refUrl": "",
-      "note": "모델 3종 중 선택, 필터 21개 포함. 리뷰 5,034개.",
+      "note": "모델 3종 중 선택, 필터 21개 포함. 리뷰 5,041개. 12/7(월) 이내 도착 예정 93%.",
       "ages": [
         "infant",
         "toddler"
@@ -1543,10 +1487,10 @@
       "condition": "무료배송 · 12종 400g",
       "source": "쿠팡",
       "sourceNote": "34% 할인·무료배송 · 리뷰 2,429 · 내일(목) 12/3 도착 예정",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://www.coupang.com/vp/products/8391373911",
       "refUrl": "",
-      "note": "스틱·롱스틱·소프트링 12종 400g. 10g당 약 488원.",
+      "note": "스틱·롱스틱·소프트링 12종 400g. 10g당 약 488원. 상품평 2,434·2,000명 이상 만족. 내일(금) 12/4 도착 예정.",
       "ages": [
         "infant",
         "toddler"
@@ -1571,10 +1515,10 @@
       "condition": "로켓배송 · 19,800원 이상 무료배송 · 100g 10개",
       "source": "쿠팡",
       "sourceNote": "37% 할인 · 내일(목) 12/3 도착 · 리뷰 1,937 · 소비기한 2027-07-01 이후",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://www.coupang.com/vp/products/8384504681",
       "refUrl": "",
-      "note": "후기 이유식 100g 10개 16,000원(100g당 1,600원). 정가 25,600원 기준 37%.",
+      "note": "후기 이유식 100g 10개 16,000원(100g당 1,600원). 정가 25,600원 기준 37%. 상품평 1,941 · 유통기한 2027-07-01 이후 · 내일(금) 12/4 도착 예정.",
       "ages": [
         "infant",
         "toddler"
@@ -1629,10 +1573,10 @@
       "condition": "배송비 3,000원 · 30,000원 이상 구매 시 무료",
       "source": "오늘의집",
       "sourceNote": "20% 할인 · 배송비 3,000원(3만원 이상 무료) · 리뷰 35 · 12/4(금) 이내 99% 도착 예정",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://store.ohou.se/goods/3477564",
       "refUrl": "",
-      "note": "주문 생산 냉장 이유식·어린이 반찬 19종 중 선택. 6,500원 → 5,200원.",
+      "note": "주문 생산 냉장 이유식·어린이 반찬 19종 중 선택. 6,500원 → 5,200원. 리뷰 35개 · 12/7(월) 이내 도착 99%.",
       "ages": [
         "infant",
         "toddler"
@@ -1659,10 +1603,10 @@
       "condition": "무료배송 · 800g 3캔",
       "source": "오늘의집",
       "sourceNote": "12% 할인·무료배송",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://store.ohou.se/goods/3795247",
       "refUrl": "",
-      "note": "캔당 36,300원. 12/4(금) 이내 도착 예정(직전 12/3 표기 정정), 무이자 할부 가능.",
+      "note": "캔당 36,300원. 내일(금) 이내 도착 예정, 무이자 할부 가능. 12:00까지 결제 시 오늘출발.",
       "ages": [
         "infant"
       ],
@@ -1718,10 +1662,10 @@
       "condition": "무료배송 · 82gsm 70매 20팩",
       "source": "오늘의집",
       "sourceNote": "47% 특가·무료배송 · 물티슈 랭킹 2위 · 리뷰 4,676 · 12/4(금) 이내 86% 도착 예정",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://store.ohou.se/goods/3827559",
       "refUrl": "",
-      "note": "82gsm 프리미엄 엠보싱, 리뷰 4,658개. 매당 약 30원.",
+      "note": "82gsm 프리미엄 엠보싱, 리뷰 4,693개. 매당 약 30원. 오늘의딜 진행 중 · 12/7(월) 이내 도착 86%.",
       "ages": [
         "infant",
         "toddler"
@@ -1775,13 +1719,13 @@
       "badges": [
         "무료배송"
       ],
-      "condition": "무료배송 · 3kg 소과 · 톡딜 12/4 23:59까지",
+      "condition": "무료배송 · 3kg 소과 · 톡딜 12/4 23:59까지 한정",
       "source": "카카오톡딜",
       "sourceNote": "24% 할인·무료배송 · 리뷰 5,419 · 최대혜택가 12,780원(120원 쿠폰) · 톡딜 11/21 17:00~12/4 23:59",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://store.kakao.com/ggeebbbii/products/38831708",
       "refUrl": "",
-      "note": "제주 산지직송 조생감귤 3kg 소과, 100g당 약 430원. 최대혜택가 12,780원(120원 쿠폰). 누적구매 4.9만, 리뷰 5,412개.",
+      "note": "제주 산지직송 조생감귤 3kg 소과, 100g당 약 430원. 최대혜택가 12,780원(120원 쿠폰). 톡딜 기간 11/21 17:00~12/4 23:59 한정 · 오늘출발 · 리뷰 5,424개 · 누적구매 49,816.",
       "ages": [
         "family",
         "kids"
@@ -1808,10 +1752,10 @@
       "condition": "무료배송 · 900g 2개(4개 중 택1)",
       "source": "오늘의집",
       "sourceNote": "19% 할인·무료배송 · 요거트 판매 4위 · 리뷰 16 · 12/8(화) 이내 92% 도착 예정",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://store.ohou.se/goods/3390577",
       "refUrl": "",
-      "note": "요거트 판매 4위. 900g 2개 13,000원, 아이 간식용 대용량.",
+      "note": "요거트 판매 4위. 900g 2개 13,000원, 아이 간식용 대용량. 리뷰 16개 · 12/9(수) 이내 도착 92%.",
       "ages": [
         "family",
         "kids"
@@ -1920,10 +1864,10 @@
       "condition": "배송비 3,000원 · 7만원 이상 무료배송",
       "source": "오늘의집",
       "sourceNote": "39% 할인 · 배송비 3,000원(7만원 이상 무료)·제주/도서산간 배송 불가 · 리뷰 1(5.0) · 아동식판 6위 · 12/4(금) 이내 87% 도착",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://store.ohou.se/goods/4153054",
       "refUrl": "",
-      "note": "국내생산 4구 자기주도 식판. 2.8만원 → 1.7만원.",
+      "note": "국내생산 4구 자기주도 식판. 2.8만원 → 1.7만원. 14:00까지 결제 시 오늘출발 · 12/7(월) 이내 도착 87%.",
       "ages": [
         "infant",
         "toddler"
@@ -2040,10 +1984,10 @@
       "condition": "무료배송 · 3팩 1BOX",
       "source": "오늘의집",
       "sourceNote": "35% 특가·일회용·수영장기저귀 1위 · 리뷰 1,614 · 12/4(금) 이내 94% 도착 예정",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://store.ohou.se/goods/4137121",
       "refUrl": "",
-      "note": "일회용·수영장기저귀 1위. 9.8만원 박스가 6.3만원, 리뷰 1,607개.",
+      "note": "일회용·수영장기저귀 1위. 9.8만원 박스가 6.3만원, 리뷰 1,622개. 12/7(월) 이내 도착 94%.",
       "ages": [
         "toddler"
       ],
@@ -2126,10 +2070,10 @@
       "condition": "배송비 2,500원 · 20,000원 이상 무료배송",
       "source": "오늘의집",
       "sourceNote": "42% 할인 · 리뷰 56(4.8) · 이유식기 1위 · 배송비 2,500원(2만원 이상 무료)·제주 3,000원 · 12/7(월) 이내 99% 도착 예정",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://store.ohou.se/goods/3490248",
       "refUrl": "",
-      "note": "노티드 콜라보 스테인리스 5구 흡착 식판. 3.4만원 → 1.95만원.",
+      "note": "노티드 콜라보 스테인리스 5구 흡착 식판. 3.4만원 → 1.95만원. 리뷰 56개 · 12/8(화) 이내 도착 99%.",
       "ages": [
         "infant",
         "toddler"
@@ -2191,36 +2135,6 @@
       "cat": "키즈",
       "emoji": "🥾",
       "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261020/7564007/7564007_17924769555508_500.jpg?w=780",
-      "addedAt": "2026-11-29T11:00:00+09:00"
-    },
-    {
-      "id": "musinsa-02",
-      "name": "갭 키즈 코이 퍼 메리제인",
-      "brand": "갭 키즈",
-      "price": 26790,
-      "was": 49900,
-      "disc": 46,
-      "unitLabel": "",
-      "unitValue": null,
-      "unitBase": null,
-      "unitWord": "",
-      "badges": [
-        "무료배송"
-      ],
-      "condition": "쿠폰적용가 49,900원 → 26,790원 · 내일 0시까지 결제 시 12/7(월) 도착보장",
-      "source": "무신사",
-      "sourceNote": "46% 할인(쿠폰적용가) · 후기 39개 4.8 · 2026년 11월 4주차 키즈 3위 · 무진장 타임특가 · 내일 0시까지 결제 시 12/7(월) 도착보장",
-      "checked": "2026-12-02 17:10",
-      "url": "https://www.musinsa.com/products/7518830",
-      "refUrl": "",
-      "note": "11월 4주차 키즈 3위. 주 7일 당일발송, 전 상품 무료배송.",
-      "ages": [
-        "toddler",
-        "kids"
-      ],
-      "cat": "키즈",
-      "emoji": "👟",
-      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261014/7518830/7518830_17947609171124_500.jpg?w=780",
       "addedAt": "2026-11-29T11:00:00+09:00"
     },
     {
@@ -2293,13 +2207,13 @@
       "badges": [
         "무료배송"
       ],
-      "condition": "무료배송 · 로얄과 12brix · 3kg 산지직송 · 12/8(화) 도착",
+      "condition": "무료배송 · 로얄과 12brix · 3kg 산지직송 · 12/9(수) 도착",
       "source": "쿠팡",
       "sourceNote": "60% 할인·무료배송 · 상품평 410 · 로얄과 12brix · 100g당 330원 · 12/8(화) 도착 예정",
-      "checked": "2026-12-02 16:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://www.coupang.com/vp/products/9772735196",
       "refUrl": "",
-      "note": "서귀포산 로얄과 12brix 3kg. 100g당 330원, 상품평 409개. 12/8(화) 도착 예정(한진택배), 5kg는 14,800원.",
+      "note": "서귀포산 로얄과 12brix 3kg. 100g당 330원, 상품평 430개·한 달간 600명 이상 구매. 12/9(수) 도착 예정, 5kg는 14,800원.",
       "ages": [
         "family",
         "kids"
@@ -2524,10 +2438,10 @@
       "condition": "조건부 무료배송(7만원 이상) · KC인증",
       "source": "29CM",
       "sourceNote": "18% 할인 · KC인증 CB014A653-3006 · 리뷰 9 · 배송비 3,000원(7만원 이상 무료) · 12/2 17:10 재확인",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://www.29cm.co.kr/products/4369343",
       "refUrl": "",
-      "note": "도톰한 플리스 조거팬츠, 리뷰 9개. KC 인증번호 CB014A653-3006.",
+      "note": "도톰한 플리스 조거팬츠, 리뷰 10개. KC 인증번호 CB014A653-3006.",
       "ages": [
         "toddler",
         "kids"
@@ -2644,10 +2558,10 @@
       "condition": "무료배송 · 200ml 24팩 · 100ml당 404원",
       "source": "오늘의집",
       "sourceNote": "30% 할인·무료배송 · 100ml당 404원 · 리뷰 321(4.8) · 우유·두유 7위 · 12/7(월) 이내 92% 도착 예정",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://store.ohou.se/goods/3858894",
       "refUrl": "",
-      "note": "팩당 약 808원. 아이 간식·이유식용으로 쟁여두기 좋은 멸균우유 24팩.",
+      "note": "팩당 약 808원. 아이 간식·이유식용으로 쟁여두기 좋은 멸균우유 24팩. 리뷰 321개 · 12/8(화) 이내 도착 92%.",
       "ages": [
         "family",
         "kids"
@@ -2674,10 +2588,10 @@
       "condition": "무료배송 · 정가 41,160원",
       "source": "오늘의집",
       "sourceNote": "37% 특가·무료배송 · 리뷰 136 · 치즈·버터 1위 · 12/4(금) 이내 94% 도착 예정",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://store.ohou.se/goods/4101909",
       "refUrl": "",
-      "note": "치즈·버터 판매 1위. 60매 25,900원으로 매당 약 432원, 상하공장 유기농 아기치즈(13~24개월).",
+      "note": "치즈·버터 판매 1위. 60매 25,900원으로 매당 약 432원, 상하공장 유기농 아기치즈(13~24개월). 리뷰 138개 · 12/7(월) 이내 도착 94%.",
       "ages": [
         "infant"
       ],
@@ -2850,10 +2764,10 @@
       "condition": "무료배송 · 정가 32,900원",
       "source": "오늘의집",
       "sourceNote": "49% 특가 · 무료배송(제주/도서산간 3,000원) · 12/4(금) 이내 도착(직전 12/3 표기 정정) · 리뷰 0 · 한국 제조(㈜호현)",
-      "checked": "2026-12-02 17:10",
+      "checked": "2026-12-03 10:45",
       "url": "https://store.ohou.se/goods/1512647",
       "refUrl": "",
-      "note": "유아동~주니어 남아 파자마 실내복 세트(한국 제조). 32,900원 → 16,490원(49%). 교체사유: 기존 몽실이 패딩점퍼가 27,500원→28,900원으로 인상.",
+      "note": "유아동~주니어 남아 파자마 실내복 세트(한국 제조). 32,900원 → 16,490원(49%). 내일(금) 이내 도착 예정.",
       "ages": [
         "toddler",
         "kids"
@@ -2920,53 +2834,95 @@
       "emoji": "🧥",
       "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/3118/424d71ff9f8dd774f90cffe1926e98b93dc82f10918dbff72f7ab4f6ff97.jpg",
       "addedAt": "2026-11-29T09:10:00+09:00"
+    },
+    {
+      "id": "new-20261203-03",
+      "name": "오실롯 주니어 E77 기모 사이드벌룬 팬츠 (그레이)",
+      "brand": "오실롯 주니어",
+      "price": 28320,
+      "was": 59000,
+      "disc": 52,
+      "unitLabel": "",
+      "unitValue": null,
+      "unitBase": null,
+      "unitWord": "",
+      "badges": [
+        "무료배송"
+      ],
+      "condition": "쿠폰적용가 59,000원 → 28,320원 · 무료배송",
+      "source": "무신사",
+      "sourceNote": "52% 할인(쿠폰적용가) · 평점 4.7(리뷰 38)",
+      "checked": "2026-12-03 10:45",
+      "url": "https://www.musinsa.com/products/5734675",
+      "refUrl": "",
+      "note": "기모 안감 사이드벌룬 팬츠. 리뷰 38개 평점 4.7. 주 7일 당일발송·전상품 무료배송.",
+      "ages": [
+        "kids"
+      ],
+      "cat": "키즈",
+      "emoji": "👖",
+      "image": "https://image.msscdn.net/images/goods_img/20251114/5734675/5734675_17630896787473_500.jpg",
+      "addedAt": "2026-12-03T10:45:00+09:00"
+    },
+    {
+      "id": "new-20261203-04",
+      "name": "오즈키즈 헨젤체크 롱코트 (넥워머 세트)",
+      "brand": "오즈키즈",
+      "price": 59900,
+      "was": 86000,
+      "disc": 30,
+      "unitLabel": "",
+      "unitValue": null,
+      "unitBase": null,
+      "unitWord": "",
+      "badges": [],
+      "condition": "무신사 · 정가 86,000원 → 59,900원",
+      "source": "무신사",
+      "sourceNote": "30% 할인 · 평점 5.0(리뷰 5)",
+      "checked": "2026-12-03 10:45",
+      "url": "https://www.musinsa.com/products/5589717",
+      "refUrl": "",
+      "note": "헨젤체크 롱코트 + 넥워머 세트. 리뷰 5개 평점 5.0. 2026-12-03 확인가.",
+      "ages": [
+        "toddler",
+        "kids"
+      ],
+      "cat": "키즈",
+      "emoji": "🧥",
+      "image": "https://image.msscdn.net/images/goods_img/20251014/5589717/5589717_17604280560054_500.jpg",
+      "addedAt": "2026-12-03T10:45:00+09:00"
+    },
+    {
+      "id": "new-20261203-05",
+      "name": "베어파우 CLEVER KIDS 양털슬리퍼 히커리 (K2733002SD-K)",
+      "brand": "베어파우",
+      "price": 38250,
+      "was": 79000,
+      "disc": 52,
+      "unitLabel": "",
+      "unitValue": null,
+      "unitBase": null,
+      "unitWord": "",
+      "badges": [
+        "무료배송"
+      ],
+      "condition": "쿠폰적용가 79,000원 → 38,250원 · 무료배송",
+      "source": "무신사",
+      "sourceNote": "52% 할인(쿠폰적용가) · 평점 5.0(리뷰 3)",
+      "checked": "2026-12-03 10:45",
+      "url": "https://www.musinsa.com/products/7523650",
+      "refUrl": "",
+      "note": "CLEVER KIDS 양털슬리퍼 히커리. 리뷰 3개 평점 5.0. 주 7일 당일발송·전상품 무료배송.",
+      "ages": [
+        "kids"
+      ],
+      "cat": "키즈",
+      "emoji": "🥿",
+      "image": "https://image.msscdn.net/images/goods_img/20261015/7523650/7523650_17920319251580_500.jpg",
+      "addedAt": "2026-12-03T10:45:00+09:00"
     }
   ],
   "lives": [
-    {
-      "id": "lv-20261203-20",
-      "date": "2026-12-03",
-      "time": "09:30",
-      "platform": "네이버 쇼핑라이브",
-      "title": "[블루밍데이즈] 단 하루, 브랜드데이! 베스트 어워즈~80%🏆",
-      "tag": "최대 80% 할인",
-      "note": "로엠걸즈 글로시 허리 벨트 롱코트 다운 159,000원 → 최대할인가 131,000원 · 무료배송",
-      "url": "https://shoppinglive.naver.com/livebridge/2101688",
-      "image": "https://g-selected.pstatic.net/MjAyNjExMzBfMTY4/MDAxNzk1OTY3MjM5NzMz.ZLc8hgzDqw_Lt8ymY_30vZa80E0s-O6mrhZ1m-PvbIog.Qf0C-O5Qr5PNSZ1jcNk7pwk-mloFxPbJw6ddM1WXTNMg.JPEG/image.jpg?type=w600_q90"
-    },
-    {
-      "id": "lv-20261203-17",
-      "date": "2026-12-03",
-      "time": "10:00",
-      "platform": "네이버 쇼핑라이브",
-      "title": "마더케이 후기보장 육아생필품 마지막 쟁여두기🔥N페이 증정🔥",
-      "tag": "N페이 증정",
-      "note": "디아 아기세제 리필 1.7L 2개+본품 1L+세탁비누(총 4.4L) 38,600원 → 36,670원 · 배송비 3,000원",
-      "url": "https://shoppinglive.naver.com/livebridge/2085631",
-      "image": "https://g-selected.pstatic.net/MjAyNjExMjVfMTYy/MDAxNzk1NTgwMzE1NjQz.unRZMinxJpr6gSoRkBbuFbYF1WEXTUOHS2Vxmuzc2mcg._TnSWpOhNBUFVo7Kdvds5R89O3q3n2VFzu4vASov9csg.JPEG/image.jpg?type=w600_q90"
-    },
-    {
-      "id": "lv-20261203-18",
-      "date": "2026-12-03",
-      "time": "10:00",
-      "platform": "네이버 쇼핑라이브",
-      "title": "[헤이미니] 굿바이, 2026! 연말결산 특급 라이브!",
-      "tag": "멤버십 베이비바우처",
-      "note": "헤이미니 쁘띠프릴 골지 기모 플레어 티셔츠 19,900원 → 최대할인가 12,930원 · 무료배송",
-      "url": "https://shoppinglive.naver.com/livebridge/2085948",
-      "image": "https://g-selected.pstatic.net/MjAyNjExMjNfMTM5/MDAxNzk1NDIyNjgwMjUy.HOiyKje79aL12KeHs3Z9Y7HtjFzMu6OkULUftSLE8dog.5SGKQhxvgvpq8MMrpRZEDOTUuoeHui4n_lVezklKxEIg.JPEG/image.jpg?type=w600_q90"
-    },
-    {
-      "id": "lv-20261203-19",
-      "date": "2026-12-03",
-      "time": "10:00",
-      "platform": "네이버 쇼핑라이브",
-      "title": "네이버 신상위크✨NEW 베베그로우 자기주도 이유식기 첫런칭 라이브!",
-      "tag": "라이브 쿠폰 혜택",
-      "note": "그린핑거 베베그로우 자기주도 실리콘 흡착식판+스푼포크 세트 43,900원 → 최대할인가 43,700원 · 무료배송",
-      "url": "https://shoppinglive.naver.com/livebridge/2099348",
-      "image": "https://g-selected.pstatic.net/MjAyNjExMjRfMjk5/MDAxNzk1NTA5NTA1Njky.EFamnmngEf4x0NCGNsdP-fLd5KsFjt-4w00S_SSPZGIg.PTMe_v04pzRbD4DbompOx8e5BdHtTTBSSzzDatQjw6Ug.JPEG/image.jpg?type=w600_q90"
-    },
     {
       "id": "lv-20261203-21",
       "date": "2026-12-03",
