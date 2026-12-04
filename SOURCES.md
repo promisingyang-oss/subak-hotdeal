@@ -5574,3 +5574,4 @@ deals.json : {
 
 ### 3) 빌드·배포
 `python3 build.py` → `index.html` 내장 폴백 일치(딜 100 · 라이브 73 · 주말 24 · 오늘공구 50 · `updatedAt` 2026-12-04T23:07:00+09:00). `index.html` 변경은 EMBEDDED 블록 1줄뿐(디자인·문구 무변경). `weekend`·`gonggu`·`lives`는 직전 커밋과 완전히 동일하게 보존했습니다(각 24건·50건·73건). 커밋 `8a0ac36` → `main` 푸시 완료(`raw.githubusercontent.com/.../main/deals.json`에서 `updatedAt` 2026-12-04T23:07:00+09:00·딜 100건·라이브 73건·23:07 확인 25건·중복 id 0건 확인). 라이브 Pages 주소는 `cache-control: max-age=600`이라 반영 확인은 푸시 후 10분 이내에 이뤄집니다.
+- 후속 커밋 `90f9eb2`(SOURCES.md)·`082f80e`(`sourceNote` 날짜 표기를 `12/4 23:07 재확인` 형식으로 통일)까지 푸시. 라이브 반영 재확인: `deals.json`·`index.html` 내장 폴백 모두 `updatedAt` 2026-12-04T23:07:00+09:00 · 딜 100건 · 라이브 73건 · 주말 24건 · 오늘공구 50건 · 중복 id 0건 · 23:07 확인 25건.
