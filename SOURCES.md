@@ -5631,3 +5631,8 @@ deals.json : {
 - `weekend`(24건)·`gonggu`(50건)와 `gongguUpdatedAt`은 이번 회차에서 손대지 않고 그대로 보존했습니다.
 
 ### 3) 빌드·배포
+`python3 build.py` → `index.html` 내장 폴백 일치(딜 100 · 라이브 79 · 주말 24 · 오늘공구 50 · `updatedAt` 2026-12-05T00:09:00+09:00). `index.html` 변경은 EMBEDDED 블록 1줄뿐(디자인·문구 무변경). `weekend` 24건·`gonggu` 50건은 직전 커밋과 동일하게 보존했습니다.
+
+커밋 `cc255f9` → `main` 푸시 완료. 라이브 반영 확인: GitHub Pages 빌드 `built`(커밋 `cc255f9`), `https://promisingyang-oss.github.io/subak-hotdeal/deals.json`과 `index.html` 내장 폴백 모두 `updatedAt` 2026-12-05T00:09:00+09:00 · 딜 100건(중복 id 0) · 라이브 79건 · 주말 24건 · 오늘공구 50건 · 00:09 확인 26건. 새로 넣은 상품 이미지 3개 URL은 모두 HTTP 200(image/jpeg)으로 뜨는 것을 확인했습니다.
+
+> 후속 커밋(SOURCES.md·`sourceNote` 표기 정리)은 이 커밋 뒤에 별도로 올립니다.
