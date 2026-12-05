@@ -5940,3 +5940,4 @@ deals.json : {
 
 ### 3) 빌드·배포
 `python3 build.py` → `index.html` 내장 폴백 일치(딜 100 · 라이브 79 · 주말 24 · 오늘공구 50 · `updatedAt` 2026-12-05T12:06:00+09:00). `index.html` 변경은 EMBEDDED 블록 1줄뿐(디자인·문구 무변경).
+커밋 `e76ab07` → `main` 푸시 완료. 라이브 반영 확인(12:09): GitHub Pages 빌드 `built`(커밋 `e76ab07`), `https://promisingyang-oss.github.io/subak-hotdeal/deals.json`과 `index.html` 내장 폴백 모두 `updatedAt` 2026-12-05T12:06:00+09:00 · 딜 100건(중복 id 0) · 라이브 79건 · 주말 24건 · 오늘공구 50건 · 12:06 확인 25건, 12/5 라이브는 18:00 부르르·20:30 롯데웰푸드만 남음. 이번 회차는 교체·신규 이미지가 없어 이미지 URL 검증은 해당 없음.
