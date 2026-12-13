@@ -1,0 +1,170 @@
+{
+ "new-20261205-01": {
+  "status": 200,
+  "gid": "2431516",
+  "regular": "28800",
+  "selling": "8900",
+  "flags": null,
+  "review": "12003"
+ },
+ "new-20261205-02": {
+  "status": 200,
+  "gid": "4008496",
+  "regular": "34900",
+  "selling": "16400",
+  "flags": null,
+  "review": "175"
+ },
+ "new-20261205-03": {
+  "status": 200,
+  "gid": "4018472",
+  "regular": "29900",
+  "selling": "11490",
+  "flags": null,
+  "review": "5618"
+ },
+ "new-20261204-02": {
+  "status": 200,
+  "gid": "4230690",
+  "regular": "15000",
+  "selling": "10900",
+  "flags": null,
+  "review": "0"
+ },
+ "new-20261201-10": {
+  "status": 200,
+  "gid": "3797088",
+  "regular": "45000",
+  "selling": "23900",
+  "flags": null,
+  "review": "3"
+ },
+ "new-20261201-09": {
+  "status": 200,
+  "gid": "1512647",
+  "regular": "32900",
+  "selling": "16490",
+  "flags": null,
+  "review": "0"
+ },
+ "new-20261130-12": {
+  "status": 200,
+  "gid": "4233225",
+  "regular": "76000",
+  "selling": "47900",
+  "flags": null,
+  "review": "0"
+ },
+ "new-20261129-20": {
+  "status": 200,
+  "gid": "491729",
+  "regular": "27900",
+  "selling": "21900",
+  "flags": null,
+  "review": "727"
+ },
+ "new-20261129-06": {
+  "status": 200,
+  "gid": "3477564",
+  "regular": "6500",
+  "selling": "5200",
+  "flags": null,
+  "review": "35"
+ },
+ "new-20261129-05": {
+  "status": 200,
+  "gid": "3795247",
+  "regular": "125000",
+  "selling": "108900",
+  "flags": null,
+  "review": "0"
+ },
+ "new-20261129-02": {
+  "status": 200,
+  "gid": "3827559",
+  "regular": "79800",
+  "selling": "41800",
+  "flags": null,
+  "review": "4932"
+ },
+ "ohou-new-13": {
+  "status": 200,
+  "gid": "3390577",
+  "regular": "16200",
+  "selling": "13000",
+  "flags": null,
+  "review": "16"
+ },
+ "ohou-new-12": {
+  "status": 200,
+  "gid": "3218279",
+  "regular": "16500",
+  "selling": "11900",
+  "flags": null,
+  "review": "2"
+ },
+ "ohou-new-07": {
+  "status": 200,
+  "gid": "4101730",
+  "regular": "79200",
+  "selling": "33900",
+  "flags": null,
+  "review": "294"
+ },
+ "ohou-new-05": {
+  "status": 200,
+  "gid": "4137121",
+  "regular": "98000",
+  "selling": "63000",
+  "flags": null,
+  "review": "1744"
+ },
+ "ohou-new-04": {
+  "status": 200,
+  "gid": "2180249",
+  "regular": "77960",
+  "selling": "36700",
+  "flags": null,
+  "review": "20304"
+ },
+ "ohou-new-03": {
+  "status": 200,
+  "gid": "4169247",
+  "regular": "37800",
+  "selling": "24900",
+  "flags": null,
+  "review": "2"
+ },
+ "ohou-new-02": {
+  "status": 200,
+  "gid": "3490248",
+  "regular": "34000",
+  "selling": "16900",
+  "flags": null,
+  "review": "57"
+ },
+ "ohou-new-01": {
+  "status": 200,
+  "gid": "4227549",
+  "regular": "174000",
+  "selling": "123440",
+  "flags": null,
+  "review": "95"
+ },
+ "meokkaebi-02": {
+  "status": 200,
+  "gid": "3858894",
+  "regular": "27900",
+  "selling": "19390",
+  "flags": null,
+  "review": "323"
+ },
+ "meokkaebi-01": {
+  "status": 200,
+  "gid": "4101909",
+  "regular": "41160",
+  "selling": "25900",
+  "flags": null,
+  "review": "159"
+ }
+}
