@@ -1,0 +1,1329 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!doctype html>
+<html lang="ko">
+<HEAD>
+<script src="/z40_js/crossCookie.js"></script>
+<meta charset="utf-8" />
+<title>서울상상나라</title>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" id="viewPort" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.seoulchildrensmuseum.org/">
+<meta property="og:title" content="서울상상나라 | Seoul Children's Museum">
+<meta property="og:description" content="어린이 중심의 복합체험놀이공간, 운영안내, 전시소개, 교육안내 홈페이지">
+<meta property="og:image" content="/z00_images/common/sns_sImg.png">
+
+<link rel="stylesheet" href="/z30_css/css.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.0/jquery.min.js" integrity="sha384-o9KO9jVK1Q4ybtHgJCCHfgQrTRNlkT6SL3j/qMuBMlDw3MmFrgrOHCOaIMJWGgK5" crossorigin="anonymous"></script>
+<script src="/z40_js/common.js"></script>
+<script src="/z40_js/comsubmit.js"></script>
+<script src="/z40_js/date-jquery.js"></script>
+<script src="/z40_js/date-jquery-ui.js"></script>
+<script src="/z40_js/jquery.easing.1.3.js"></script>
+<script src="/z40_js/blockUI.js"></script>
+<script src="/z40_js/imMenu.js"></script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3EB7K8LJ8T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-3EB7K8LJ8T');
+  gtag('config', 'UA-44539038-1');
+</script>
+
+<script type="application/ld+json">
+	{
+	 "@context": "http://schema.org",
+	 "@type": "Person",
+	 "name": "서울상상나라",
+	 "url": "https://www.seoulchildrensmuseum.org/",
+	 "sameAs": [
+	   "https://www.instagram.com/seoulchildrensmuseum/",
+	   "https://www.facebook.com/seoulchildrensmuseum/",
+	   "https://www.youtube.com/channel/UCJQeP_W09lUYNFPU1TlXSng",
+	   "https://blog.naver.com/seoulsangsangnara",
+	   "https://pf.kakao.com/_KEtMxb"
+	 ]
+	}
+</script>
+<script>
+	//gnb
+$(function(){
+	$(".S_gnb").mouseenter(function(){
+		$(".SCM_gnb_box").css({"height":"auto"})
+		$(".SCM_gnb_box").css({"box-shadow": "-1px 4px 2px 0px rgba(105, 94, 94, 0.1)"})
+	})
+	$(".S_gnb").mouseleave(function(){
+		$(".SCM_gnb_box").css({"height":"68"})
+		$(".SCM_gnb_box").css({"box-shadow":"0 0 0 0"})
+	})
+	$(".S_gnb li a").hover(function(){
+		$(this).addClass("active");
+	},function(){
+		$(this).removeClass("active")
+		
+	});
+	
+	
+	
+});
+
+$(document).ready(function() {
+	  $(".depth2_2 > a").on("click", function() {
+	    if ($(this).hasClass("open")) {
+	      $(this).removeClass("open");
+	      $(this)
+	        .siblings(".depth2_ul")
+	        .slideUp(200);
+	      $(".depth2_2 > a i")
+	        .removeClass("sB_down")
+	        .addClass("sB_up")
+	        .html('<span class="blind">하위메뉴 열기</span>'); // [웹접근성] 1-6. 대체 텍스트 동적 수정
+	    } else {
+	      $(".depth2_2 > a i")
+	        .removeClass("sB_down")
+	        .addClass("sB_up")
+	        .html('<span class="blind">하위메뉴 열기</span>'); // [웹접근성] 1-6. 대체 텍스트 동적 수정
+	      $(this)
+	        .find("i")
+	        .removeClass("sB_up")
+	        .addClass("sB_down")
+	        .html('<span class="blind">하위메뉴 닫기</span>'); // [웹접근성] 1-6. 대체 텍스트 동적 수정
+	      $(".depth2_2 > a").removeClass("open");
+	      $(this).addClass("open");
+	      $(".depth2_ul").slideUp(200);
+	      $(this)
+	        .siblings(".depth2_ul")
+	        .slideDown(200);
+	    }
+	  });
+
+	  if($("#container").hasClass("main")){
+		$("#skip_navigation ul li a").attr("href","#main_visual_slideBox");
+	}
+	});
+
+	// 메뉴 데이터 로드 및 캐싱
+	$(document).ready(function() {
+		var cachedMenu = sessionStorage.getItem('menuData');
+
+		if (cachedMenu) {
+			renderMenu(JSON.parse(cachedMenu));
+		} else {
+			$.ajax({
+				url: '/education/menu.do', // 메뉴 API 주소
+				type: 'GET',
+				dataType: 'json',
+				success: function(data) {
+					sessionStorage.setItem('menuData', JSON.stringify(data));
+					renderMenu(data);
+				},
+				error: function() {
+					console.error('Failed to load menu data.');
+					// 에러 처리 (예: 기본 메뉴 표시 등)
+				}
+			});
+		}
+	});
+
+	function renderMenu(menuData) {
+		var html = '';
+		html += '<li><a href="/education/educationList.do">교육 전체보기</a></li>';
+		$.each(menuData, function(index, item) {
+			html += '<li><a href="/education/educationList.do?Classification=' + encodeURIComponent(item) + '">' + item + '</a></li>';
+		});
+		$('.nav03 .depth2').html(html);
+        $('.S_gnb > li').eq(2).find('.depth2').html(html);
+		$('.edu_ul').html(html);
+
+	}
+
+    function goIndividual() {
+        $.ajax({
+            url: '/api/loginEnc.do'
+            ,type:'POST'
+            ,success: function(encResult){
+                $.ajax({
+                    url: 'https://www.kguide.kr/sangsang_api/login'
+                    ,type:'POST'
+                    ,credentials: 'include'
+                    ,dataType:'json'
+                    ,data: {
+                        data: encResult
+                    } ,success: function(loginResult){
+                        console.log(loginResult);
+                        $.ajax({
+                            url: '/api/loginDec.do'
+                            ,type:'POST'
+                            ,dataType:'json'
+                            ,data: {
+                                data: loginResult.data
+                            }
+                            ,success: function(decResult){
+                                if(decResult.result === "Y") {
+                                    const form = document.createElement('form');
+                                    form.method = "POST";
+                                    form.target = "_blank";
+                                    form.action = 'https://www.kguide.kr/seoulchildrensmuseum/index.jsp';
+                                    const hiddenField = document.createElement('input');
+                                    hiddenField.type = 'hidden';
+                                    hiddenField.name = "uuid";
+                                    hiddenField.value = decResult.uuid;
+                                    form.appendChild(hiddenField);
+                                    document.body.appendChild(form);
+                                    form.submit();
+
+                                    setTimeout(function() {
+                                        location.href = "/main.do";
+                                    }, 100);
+                                } else {
+                                    location.href = "/member/login.do";
+                                }
+                            },  error: function(request,status,error){
+                                console.log(error);
+                            }
+                        });
+                    }, error: function(request,status,error){
+                        console.log(error);
+                    }
+                });
+            }, error: function(request,status,error){
+                console.log(error);
+            }
+        });
+    }
+
+
+    function goGroup() {
+        $.ajax({
+            url: '/api/loginEnc.do'
+            ,type:'POST'
+            ,success: function(encResult){
+                $.ajax({
+                    url: 'https://www.kguide.kr/sangsang_api/login'
+                    ,type:'POST'
+                    ,credentials: 'include'
+                    ,dataType:'json'
+                    ,data: {
+                        data: encResult
+                    } ,success: function(loginResult){
+                        console.log(loginResult);
+                        $.ajax({
+                            url: '/api/loginDec.do'
+                            ,type:'POST'
+                            ,dataType:'json'
+                            ,data: {
+                                data: loginResult.data
+                            }
+                            ,success: function(decResult){
+                                if(decResult.result === "Y") {
+                                    const form = document.createElement('form');
+                                    form.method = "POST";
+                                    form.target = "_blank";
+                                    form.action = 'https://www.kguide.kr/seoulchildrensmuseum/index.jsp';
+                                    const hiddenField = document.createElement('input');
+                                    hiddenField.type = 'hidden';
+                                    hiddenField.name = "uuid";
+                                    hiddenField.value = decResult.uuid;
+                                    form.appendChild(hiddenField);
+                                    document.body.appendChild(form);
+                                    form.submit();
+
+
+                                } else {
+									location.href = "/member/login.do";
+								}
+                            },  error: function(request,status,error){
+                                console.log(error);
+                            }
+                        });
+                    }, error: function(request,status,error){
+                        console.log(error);
+                    }
+                });
+            }, error: function(request,status,error){
+                console.log(error);
+            }
+        });
+    }
+
+    function goEducation(groupCode) {
+        $.ajax({
+            url: '/api/loginEnc.do'
+            ,type:'POST'
+            ,success: function(encResult){
+                $.ajax({
+                    url: 'https://www.kguide.kr/sangsang_api/login'
+                    ,type:'POST'
+                    ,credentials: 'include'
+                    ,dataType:'json'
+                    ,data: {
+                        data: encResult
+                    } ,success: function(loginResult){
+                        console.log(loginResult);
+                        $.ajax({
+                            url: '/api/loginDec.do'
+                            ,type:'POST'
+                            ,dataType:'json'
+                            ,data: {
+                                data: loginResult.data
+                            }
+                            ,success: function(decResult){
+                                if(decResult.result === "Y") {
+
+									const targetUrl = 'https://www.kguide.kr/seoulchildrensmuseum/' + groupCode + '/?uuid=' + decResult.uuid;
+									const errorPageUrl = 'https://www.kguide.kr/seoulchildrensmuseum/index.jsp?uuid=' +  decResult.uuid;
+
+									function submitToTarget() {
+										const form = document.createElement('form');
+										form.method = "POST";
+										form.target = "_blank";
+										form.action = targetUrl;
+
+										const hiddenField = document.createElement('input');
+										hiddenField.type = 'hidden';
+										hiddenField.name = "uuid";
+										hiddenField.value = decResult.uuid;
+
+										form.appendChild(hiddenField);
+										document.body.appendChild(form);
+										form.submit();
+										document.body.removeChild(form);
+									}
+
+// [공통 함수] 에러 페이지로 이동
+									function goToErrorPage() {
+										window.open(errorPageUrl, '_blank');
+									}
+
+									// 서버사이드 프록시로 kguide URL 유효성 확인 (CORS 우회)
+									$.ajax({
+										url: '/api/checkKguideUrl.do',
+										type: 'GET',
+										data: { groupCode: groupCode },
+										success: function(result) {
+											if (result.valid) {
+												submitToTarget();
+											} else {
+												console.warn("kguide 404 확인됨. 에러 페이지 이동");
+												goToErrorPage();
+											}
+										},
+										error: function() {
+											// 확인 실패 시 정상으로 간주
+											submitToTarget();
+										}
+									});
+                                }  else {
+									location.href = "/member/login.do";
+								}
+                            },  error: function(request,status,error){
+                                console.log(error);
+                            }
+                        });
+                    }, error: function(request,status,error){
+                        console.log(error);
+                    }
+                });
+            }, error: function(request,status,error){
+                console.log(error);
+            }
+        });
+    }
+
+	function goEducationSelf(groupCode) {
+		$.ajax({
+			url: '/api/loginEnc.do'
+			,type:'POST'
+			,success: function(encResult){
+				$.ajax({
+					url: 'https://www.kguide.kr/sangsang_api/login'
+					,type:'POST'
+					,credentials: 'include'
+					,dataType:'json'
+					,data: {
+						data: encResult
+					} ,success: function(loginResult){
+						console.log(loginResult);
+						$.ajax({
+							url: '/api/loginDec.do'
+							,type:'POST'
+							,dataType:'json'
+							,data: {
+								data: loginResult.data
+							}
+							,success: function(decResult){
+								if(decResult.result === "Y") {
+									// const form = document.createElement('form');
+									// form.method = "POST";
+									// form.target = "_blank";
+									// form.action = 'https://www.kguide.kr/seoulchildrensmuseum/'+ groupCode +'/?uuid=' + decResult.uuid;
+									// const hiddenField = document.createElement('input');
+									// hiddenField.type = 'hidden';
+									// hiddenField.name = "uuid";
+									// hiddenField.value = decResult.uuid;
+									// form.appendChild(hiddenField);
+									// document.body.appendChild(form);
+									// form.submit();
+
+									const targetUrl = 'https://www.kguide.kr/seoulchildrensmuseum/' + groupCode + '/?uuid=' + decResult.uuid;
+									location.replace(targetUrl);
+								}  else {
+									location.href = "/member/login.do";
+								}
+							},  error: function(request,status,error){
+								console.log(error);
+							}
+						});
+					}, error: function(request,status,error){
+						console.log(error);
+					}
+				});
+			}, error: function(request,status,error){
+				console.log(error);
+			}
+		});
+	}
+
+
+	function logout(){
+        $.ajax({
+            url: '/api/Cllogout.do'
+            ,type:'POST'
+            ,dataType:'json'
+            ,success: function(data){
+                // data값 복호화 후 data.result == "Y" 인 경우 성공
+                if( data.result === "Y" ) {
+                    location.href = "/member/logout.do";
+                } else {
+                    console.log(data.result + " :::  " + data.code);
+                }
+            }, error: function(request,status,error){
+                console.log(error);
+            }
+        });
+    }
+	
+
+</script>
+
+</HEAD>
+<BODY>
+<!-- s:SkipNv -->
+<div id="skip_navigation">
+	<ul>
+		<!-- <li><a href="#showMenu">주메뉴바로가기</a></li> -->
+		<li><a href="#container">본문바로가기</a></li>
+	</ul>
+</div>
+<!-- e:SkipNv // -->
+
+<div id="wrap">
+
+
+
+
+
+<!-- header -->
+<header id="header">
+	<div id="utility">
+		<div class="top">
+			<div class="tG_wrap">
+				<ul class="topMenu">
+					
+					<!-- 
+					
+						<li><a href="/member/login.do">로그인</a></li>
+						<li><a href="/member/joinStatus.do">회원가입</a></li>
+					
+					
+					 -->
+					
+					<li><a href="#">Language</a> 
+						<ul class="languageBox">
+							<li><a href="/">KOREAN</a><span class="blind">선택됨</span></li>
+							<li><a href="/eng">ENGLISH</a></li>
+							<li><a href="/jpn">JAPANESE</a></li>	
+							<li><a href="/chn">CHINESE</a></li>
+						</ul>
+					</li>
+				</ul>
+				<div class="gnbSns">
+					<ul>
+						<li><a href="https://www.instagram.com/seoulchildrensmuseum/" target="_blank" rel="noopener noreferrer" title="새창열림"><img src="/z00_images/common/i_sang.png" alt="인스타그램"></a></li>
+						<li style="padding-left: 6px;"><a href="https://www.facebook.com/seoulchildrensmuseum" target="_blank" rel="noopener noreferrer" title="새창열림"><img src="/z00_images/common/f_sang.png" alt="페이스북"></a></li>
+						<li style="padding-left: 6px;"><a href="https://www.youtube.com/channel/UCJQeP_W09lUYNFPU1TlXSng" target="_blank" rel="noopener noreferrer" title="새창열림"><img src="/z00_images/common/y_sang.png" alt="유튜브"></a></li>
+						<li><a href="https://blog.naver.com/seoulsangsangnara" target="_blank" rel="noopener noreferrer" title="새창열림"><img src="/z00_images/common/b_sang.png" alt="네이버 블로그"></a></li>
+						<li><a href="https://pf.kakao.com/_TqfTn" target="_blank" rel="noopener noreferrer" title="새창열림"><img src="/z00_images/common/k_sang.png" alt="카카오톡"></a></li>
+					</ul>
+				<div>
+			</div>
+		</div>
+	</div>
+
+	<div class="headBox">
+		<div class="gnbBtn">
+			<button class="gnb_on" id="showMenu" title="전체메뉴 열기"><img src="/z00_images/common/btn_gnb.png" alt="전체메뉴 열기" /></button>
+		</div>
+		<div id="gnb">
+			<ul class="depth1">
+				<li class="nav01 ">					
+					<h2><a href="#">관람·예약</a></h2>
+					<ul class="depth2">
+						<li class="nav0101">
+							<a href="#" class="btn_depth3">관람안내</a>
+							<ul class="depth3">
+								<li><a href="/reservation/viewAdmission.do">입장안내</a></li>
+								<li><a href="/reservation/viewLocation.do">오시는 길</a></li>
+								<li><a href="/reservation/viewConvenience.do">편의시설</a></li>
+								<li><a href="/reservation/viewFloorInfo.do">층별안내</a></li>
+							</ul>
+						</li>
+						<li>
+							<a href="/reservation/individualregistration.do">개인예약</a>
+						</li>
+						<li class="nav0103">
+							<a href="/reservation/groupReservation.do"  >단체 프로그램</a>
+							<!-- <ul class="depth3">
+								<li><a href="/reservation/groupReservation.do">단체관람예약</a></li>
+								<li><a href="/reservation/groupChoice.do">단체선택 프로그램</a></li>
+							</ul> -->
+						</li>
+						<li><a href="/member/reservationWatch.do">예약확인</a></li>
+						<li class="nav0104">
+							<a href="#" class="btn_depth3">연간회원</a>
+							<ul class="depth3">
+								<li><a href="/reservation/memberJoinInfo.do">회원가입안내</a></li>
+								<li><a href="/reservation/memberEventList.do">회원행사</a></li>
+							</ul>
+						</li>
+						<li>
+							<a href="/reservation/faq.do">자주하는 질문</a>
+						</li>
+					</ul>
+				</li>
+				<li class="nav02">					
+					<h2><a href="#">전시</a></h2>
+					<ul class="depth2">
+						<li>
+							<a href="/display/displayAll.do">현재전시</a>
+						</li>
+						<li>
+							<a href="/display/displayHistory.do">지난전시</a>
+						</li>
+						<li>
+							<a href="/news/childrenCurator.do">어린이큐레이터</a>
+						</li>
+					</ul>
+				</li>
+				<li class="nav03">					
+					<h2><a href="#">교육</a></h2>
+					<ul class="depth2">
+						<li><a href="/education/educationList.do">교육 전체보기</a></li>
+						
+					</ul>
+				</li>
+				
+				<li class="nav04">					
+					<h2><a href="#">소식</a></h2>
+					<ul class="depth2">
+						<li>
+							<a href="/news/newsList.do">새소식</a>
+						</li>
+						<li>
+							<a href="/news/pressList.do">보도자료</a>
+						</li>
+						<li>
+							<a href="/news/volunteerWork.do">자원봉사안내</a>
+						</li>
+
+						<li>
+							<a href="/news/referenceList.do">자료실</a>
+						</li>
+						<li>
+							<a href="/news/categoryList.do?bbsCnum=500">영상 자료실</a>
+						</li>
+					</ul>
+				</li>
+				<!--<li class="nav05">
+					<h2><a href="https://archive.seoulchildrensmuseum.org/">아카이브</a></h2>
+				</li>-->
+			</ul>
+		</div>
+		
+		<div class="gnbBtn">
+			<button class="gnb_off" title="전체메뉴 닫기"><img src="/z00_images/common/btn_gnb_close.png" alt="전체메뉴 닫기" /></button>
+		</div>
+	</div>
+	
+</header>
+	
+	<nav class="SCM_gnb_box" id="SCM_gnb_box" style="height: 68px; box-shadow: 0px 0px 0px 0px;">
+		<div class="SCM_gnb_bg">
+		</div>
+		<div class="SCM_navBox">
+			<h1 class="S_logo">
+				<a href="/main.do">
+					<p class="pc"><img src="/z00_images/common/logo.png" alt="서울상상나라" /></p>
+					<p class="mobile"><img src="/z00_images/mobile/logo.png" alt="서울상상나라" /></p>
+				</a>
+			</h1>
+			<ul class="S_gnb">
+				<li class="depth1"><a href="/reservation/viewAdmission.do">관람 · 예약</a>
+					<ul class="depth2">
+						<li class="depth2_2"><a href="javascript:;">관람안내<i class="sB sB_up"><span class="blind">하위메뉴 열기</span></i></a>
+							<ul class="depth2_ul">
+								<li class="depth3"><a href="/reservation/viewAdmission.do">입장안내</a></li>
+								<li class="depth3"><a href="/reservation/viewLocation.do">오시는 길</a></li>
+								<li class="depth3"><a href="/reservation/viewConvenience.do">편의시설</a></li>
+								<li class="depth3"><a href="/reservation/viewFloorInfo.do">층별안내</a></li>
+							</ul>										
+						</li>
+
+                        
+                            
+                        <li><a href="/reservation/individualregistration.do">개인예약</a></li>
+                        <li class="depth2_2"><a href="/reservation/groupReservation.do">단체 프로그램</a>
+                            
+                            
+                        
+
+							<!-- <ul class="depth2_ul">
+								<li class="depth3"><a href="/reservation/groupReservation.do">단체관람예약</a></li>
+								<li class="depth3"><a href="/reservation/groupChoice.do">단체선택 프로그램</a></li>
+							</ul>										 -->
+						</li>
+						<li><a href="/member/reservationWatch.do">예약확인</a></li>
+						<li class="depth2_2"><a href="javascript:;">연간회원<i class="sB sB_up"><span class="blind">하위메뉴 열기</span></i></a>
+							<ul class="depth2_ul">
+								<li class="depth3"><a href="/reservation/memberJoinInfo.do">회원가입안내</a></li>
+                                <li class="depth3"><a href="/reservation/memberEventList.do">회원행사</a></li>
+							</ul>										
+						</li>
+						<li><a href="/reservation/faq.do">자주하는 질문</a></li>
+					</ul>
+				</li>
+				<li class="depth1">
+					<a href="/display/displayAll.do">전시</a>
+					<ul class="depth2">
+						<li><a href="/display/displayAll.do">현재전시</a></li>
+						<li><a href="/display/displayHistory.do">지난전시</a></li>
+						<li><a href="/news/childrenCurator.do">어린이큐레이터</a></li>
+					</ul>
+				</li>
+				<li class="depth1">
+                        <a href="/education/educationList.do">교육</a>
+                        <ul class="depth2">
+                            <li><a href="/education/educationList.do">교육 전체보기</a></li>
+                           <!-- <li><a href="/education/educationList.do?Classification=1">특별</a></li>
+                            <li><a href="/education/educationList.do?Classification=2">시의성</a></li>
+                            <li><a href="/education/educationList.do?Classification=3">전시연계</a></li>
+                            <li><a href="/education/educationList.do?Classification=8">감성예술</a></li>
+                            <li><a href="/education/educationList.do?Classification=9">자연생태</a></li>
+                            <li><a href="/education/educationList.do?Classification=4">나눔</a></li>
+                            <li><a href="/education/educationList.do?Classification=6">교구재</a></li>
+                            <li><a href="/education/educationList.do?Classification=10">국제교류</a></li> -->
+                        </ul>
+				</li>
+				<li class="depth1">
+					<a href="/news/newsList.do">소식</a>
+					<ul class="depth2">
+						<li><a href="/news/newsList.do">새소식</a></li>
+						<li><a href="/news/pressList.do">보도자료</a></li>
+						<li><a href="/news/volunteerWork.do">자원봉사안내</a></li>
+						<li><a href="/news/referenceList.do">자료실</a></li>
+						<li><a href="/news/categoryList.do?bbsCnum=500">영상 자료실</a></li>
+					</ul>
+				</li>
+			<!--	<li class="depth1">
+					<a href="https://archive.seoulchildrensmuseum.org/">아카이브</a>
+				</li> -->
+			</ul>
+			<ul class="S_sidebtn">
+				
+					
+						<li><a href="/member/login.do">로그인</a></li>
+						<li><a href="/member/reservationWatch.do">마이페이지</a></li>
+					
+					
+					
+					<!-- <li><button class="search_btn">검색창 열기</button>
+						<div class="search">
+							<div class="flex">
+								<input type="text" name="search_input" id="search_input" class="search_input" placeholder="검색어를 입력해주세요." value="" OnKeyDown="EnterCheckEvent(this.value)" title="검색어 입력창" />
+								<button type="button" class="search_btn ok" >검색하기</button>
+								<button class="search_close">검색창 닫기</button>
+							</div>
+						</div>
+					</li> -->
+			</ul>
+		</div>
+		
+	</nav>	
+
+<!-- //header -->
+
+	<!-- //header -->
+
+
+<script type="text/javascript">
+top.document.title = "관람&예약 > 관람안내 > 입장안내 | 서울상상나라";
+</script>
+<script src="/z40_js/jquery.easing.1.3.js"></script>
+<script>
+	$(document).ready(function(){
+	var mobileMenu = ".pre_fBox li a"  //   메뉴 클릭
+
+	$(document).on("click",mobileMenu,function(){
+
+	var self = this;
+
+	var openLength = $(this).closest("ul").find("li ul[style*='block']").length;
+	var open = $(this).closest("ul").find("li ul[style*='block']");
+	var displayCondition = $(this).next().css("display");
+
+	if($(this).next().is("ul") == true){
+
+	if( openLength > 0 && displayCondition=="none"){  
+	open.slideUp(500,'easeInOutExpo',function(){
+		//$(".pre_fBox a[class^='on']").removeClass("on");
+		if($(".pre_fBox a").hasClass('on')){
+			$(".pre_fBox a").removeClass("on");
+			$(".pre_fBox a").attr('aria-expanded','false');
+		}
+		$(self).addClass("on");
+		$(self).attr('aria-expanded','true');
+		$(self).parents("ul").siblings("a").addClass("on");
+		$(self).next().slideDown(500,'easeInOutExpo');
+		
+	});
+	return false;
+
+	}else if( openLength > 0 && displayCondition=="block"){  
+	open.slideUp(500,'easeInOutExpo',function(){
+		open.prev().removeClass("on");
+		open.prev().attr('aria-expanded','false');
+	});
+	return false; 
+
+	}else if( openLength == 0 && displayCondition=="none" ){ 
+	//$(".pre_fBox a[class^='on']").removeClass("on");
+	if($(".pre_fBox a").hasClass('on')){
+		$(".pre_fBox a").removeClass("on");
+		$(".pre_fBox a").attr('aria-expanded','false');
+	}
+	$(self).addClass("on");
+	$(self).attr('aria-expanded','true');
+	$(self).parents("ul").siblings("a").addClass("on");
+	$(self).next().slideDown(500,'easeInOutExpo');
+	return false;	
+	}
+
+	}else{
+
+	open.slideUp(500,'easeInOutExpo');
+	//$(".pre_fBox a[class^='on']").removeClass("on");
+	if($(".pre_fBox a").hasClass('on')){
+		$(".pre_fBox a").removeClass("on");
+		$(".pre_fBox a").attr('aria-expanded','false');
+	}
+	$(self).addClass("on");
+	$(self).attr('aria-expanded','true');
+	$(self).parents("ul").siblings("a").addClass("on");
+
+	}
+	});
+	});
+</script>
+
+	<!-- container -->
+	<div id="container">
+		
+
+
+
+
+
+
+
+	<div id="contentsTop" class="vino"> 
+		<div class="lineMap">
+			<ul>
+				<li><a href="#"><img src="/z00_images/common/icon_home.png" alt="HOME" /></a></li>
+				<li><a href="#">관람&예약</a></li>
+				
+				<li><a href="#">관람안내</a></li>
+				<li class="last"><a href="#">입장안내</a></li>
+				
+			</ul>
+		</div>
+		<p class="visualTxt cr_mint">SEOUL<br/>CHILDREN'S<br/>MUSEUM</p>
+		
+		
+		
+				<h3 class="pageTit"><a href="#">입장안내</a></h3>
+		
+		
+		
+		
+		<div class="menuBox">
+			<ul>
+				<li><a href="/reservation/viewAdmission.do">입장안내</a></li>
+				<li><a href="/reservation/viewLocation.do">오시는길</a></li>
+				<li><a href="/reservation/viewConvenience.do">편의시설</a></li>
+				<li><a href="/reservation/viewFloorInfo.do">층별안내</a></li>
+			</ul>
+		</div>
+		
+	</div>
+
+		<!-- //contentsTop -->
+
+		<!-- contents -->
+		<div id="contents">
+			<h4 class="pageStit pdt0">개관시간</h4>
+			<ul class="time_info">
+				<li>
+					<strong>개관시간</strong>
+					오전 10시 ~ 오후 6시 (입장 마감 : 오후 5시)
+				</li>
+				<li>
+					<strong>휴관일</strong>
+					매주 월요일, 1월 1일, 설/추석 연휴, 보수 기간
+				</li>
+			</ul>
+			<h4 class="pageStit">요금안내</h4>
+			<div class="tableBox admission mgt0 pc">
+				<table class="tb_list">
+					<caption>개인, 단체, 연간회원에 따른 요금안내</caption>
+					<colgroup>
+						<col class="tw33p3p" />
+						<col />
+						<col class="tw33p3p" />
+					</colgroup>
+					<thead>
+						<tr>
+							<th scope="col">개인</th>
+							<th scope="col">단체</th>
+							<th scope="col">연간회원</th>
+						</tr>
+					</thead>
+					<tbody>		
+						<tr>
+							<td>36개월 이상 어린이, 성인<strong>4,000원</strong></td>
+							<td>20명 이상(36개월 이상 어린이)<strong>3,000원</strong></td>
+							<td>(회원카드 지참 필수)<strong>무료</strong></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			<!--
+			<div class="tableBox admission pc">
+				<table class="tb_list">
+					<caption>무료 대상자</caption>
+					<colgroup>
+						<col class="tw33p3p"/>
+						<col />
+						<col class="tw33p3p" />
+					</colgroup>
+					<thead>
+						<tr>
+							<th scope="colgroup" colspan="3">무료 대상자</th>
+						</tr>
+					</thead>
+					<tbody>		
+						<tr>
+							<td class="f16"><span>36개월 미만 어린이</span>등본/건강보험증 또는 아기수첩</td>
+							<td class="f16"><span>한부모 가족</span>한부모가족증명서, 신분증</td>
+							<td class="f16"><span>장애인, 장애인의 동반성인 1인</span>장애인증명서 또는 복지카드</td>
+						</tr>
+						<tr>
+							<td class="f16"><span>국민기초수급생활자 및 자녀</span>국민기초생활수급자 증명서, 신분증</td>
+							<td class="f16"><span>국가/독립유공자, 배우자 및 자녀</span>유공자증, 가족관계증명서, 방문자 신분증</td>
+							<td class="f16"><span>세 자녀 이상 다둥이 행복 카드 소지자</span>서울시 발급 다둥이 행복 카드<br />(타 지역 불가, 단체 적용 불가), 신분증</td>
+						</tr>
+						<tr>
+							<td class="f16"><span>의사자 유족 및 의상자 가족</span>의사자 유족증, 의상자증,<br />가족관계증명서, 신분증</td>
+							<td class="f16"><span>경로 우대 (만 65세 이상)</span>방문자 신분증</td>
+							<td class="f16"><span>-</span></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			-->
+			<div class="admission_wrap mobile">
+				<ul class="admission01">
+					<li>
+						<strong>개인</strong>
+						36개월 이상 어린이, 성인
+						<span>4,000원</span>
+					</li>
+					<li>
+						<strong>단체</strong>
+						20명 이상(36개월 이상 어린이)
+						<span>3,000원</span>
+					</li>
+					<li>
+						<strong>개인</strong>
+						(회원카드 지참 필수)
+						<span>무료</span>
+					</li>
+				</ul>
+				<!--
+				<dl class="admission02">
+					<dt>무료 대상자</dt>
+					<dd>
+						<strong>36개월 미만 어린이</strong>
+						등본/건강보험증 또는 아기수첩
+					</dd>
+					<dd>
+						<strong>한부모 가족</strong>
+						한부모가족증명서, 신분증
+					</dd>
+					<dd>
+						<strong>장애인, 장애인의 동반성인 1인</strong>
+						장애인증명서 또는 복지카드
+					</dd>
+					<dd>
+						<strong>국민기초생활수급자 및 자녀</strong>
+						국민기초생활수급자 증명서, 신분증
+					</dd>
+					<dd>
+						<strong>국가/독립유공자, 배우자 및 자녀</strong>
+						유공자증, 가족관계증명서, 방문자 신분증
+					</dd>
+					<dd>
+						<strong>세 자녀 이상 다둥이 행복 카드 소지자</strong>
+						서울시 발급 다둥이 행복 카드<br />(타 지역 불가, 단체 적용 불가), 신분증
+					</dd>
+					<dd>
+						<strong>의사자 유족 및 의상자 가족</strong>
+						의사자 유족증, 의상자증,<br />가족관계증명서, 신분증
+					</dd>
+					<dd>
+						<strong>경로 우대 (만 65세 이상)</strong>
+						방문자 신분증
+					</dd>
+				</dl>
+				-->
+			</div>
+
+			<div class="pre_fTwrap">
+                <p>
+                    무료 대상자
+                    <span style="display: block; margin-top: 8px; font-size: 0.65em; font-weight: normal; color: #888888; line-height: 1.5;">※ 서울온 앱 자격확인 화면 제시 시 증빙서류 대체 가능</span>
+                </p>
+                <ul>
+                    <li>
+                        <dl class="pre_fTtextBox">
+                            <dt>36개월 미만 어린이</dt>
+                            <dd>등본/건강보험증 또는 아기수첩</dd>
+                        </dl>
+                    </li>
+                    <li>
+                        <dl class="pre_fTtextBox">
+                            <dt>한부모 가족</dt>
+                            <dd>한부모가족증명서, 신분증</dd>
+                        </dl>
+                    </li>
+                    <li>
+                        <dl class="pre_fTtextBox">
+                            <dt>다둥이 행복 카드 소지자 (서울시 거주)</dt>
+                            <dd>
+                                서울시 발급 다둥이 행복 카드, 신분증
+                            </dd>
+                        </dl>
+                    </li>
+                </ul>
+                <ul>
+                    <li>
+                        <dl class="pre_fTtextBox">
+                            <dt>국민기초수급생활자 및 자녀</dt>
+                            <dd>국민기초생활수급자 증명서, 신분증</dd>
+                        </dl>
+                    </li>
+                    <li>
+                        <dl class="pre_fTtextBox">
+                            <dt>장애인, 장애인의 동반성인 1인</dt>
+                            <dd>장애인증명서 또는 복지카드</dd>
+                        </dl>
+                    </li>
+                    <li>
+                        <dl class="pre_fTtextBox">
+                            <dt>경로 우대 (만 65세 이상)</dt>
+                            <dd>방문자 신분증</dd>
+                        </dl>
+                    </li>
+                </ul>
+            </div>
+			<div id="pre_fWrap">
+                <div class="pre_fBox">
+                    <ul>
+                        <li class="pre_fTit">
+                            <span>국가보훈처 및 기타법령의 감면 대상자</span>
+                            <a href="#" aria-expanded="false"><span class="hidden">국가보훈처 및 기타법령의 감면 대상자 상세정보</span></a>
+                            <ul style="display: none;">
+                                <li class="oS_check">
+                                    <div class="pre_fTwrap2">
+                                        <table class="pre_list">
+                                            <caption>보훈관계법령, 기타법령에 따른 감면 대상자 안내</caption>
+                                            <colgroup>
+                                                <col class="tw20p">
+                                                <col class="tw30p">
+                                                <col class="tw50p">
+                                            </colgroup>
+                                            <thead>
+                                                <tr>
+                                                    <th scope="colgroup" colspan="2">법령</th>
+                                                    <th scope="colgroup">대상자</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>		
+                                                <tr>
+                                                    <td class="pre_list_bg" scope="row" rowspan="6">보훈관계법령</td>
+                                                    <td class="pre_list_line">국가유공자</td>
+                                                    <td>유공자 본인, 배우자, 유족 중 선순위자<br>활동보조인(유공자가 상이등급 1~3급인 경우)</td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td>독립유공자</td>
+                                                    <td>유공자 본인, 배우자, 유족 중 선순위자<br>활동보조인(유공자가 애국지사인 경우)</td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td>참전유공자</td>
+                                                    <td>유공자 본인</td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td>고엽제</td>
+                                                    <td>후유증환자 중 상이등급 비해당 판정자 및 후유의증환자</td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td>5.18유공자</td>
+                                                    <td>유공자 본인, 배우자, 유족 중 선순위자<br>활동보조인(유공자가 장해등급 1~3급인 경우)</td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td>특수임무유공자</td>
+                                                    <td>유공자 본인, 배우자, 유족 중 선순위자<br>활동보조인(유공자가 상이등급 1~3급인 경우)</td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td class="pre_list_bg" scope="row" rowspan="2">기타법령</td>
+                                                    <td class="pre_list_line">의사상자</td>
+                                                    <td>의상자 본인, 배우자 및 자녀, 의사자 유족 중 선순위자<br>활동보조인(의상자가 부상등급 1·2급인 경우)</td>
+                                                  </tr>
+                                                  <tr>
+                                                    <td>국군포로송환법</td>
+                                                    <td>등록포로 및 억류지 출신 포로가족</td>
+                                                  </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+			<ul class="cuation">
+				<li>※ 무료입장의 경우, 반드시 상기 기재된 증명서 및 신분증 또는 서울온 앱 자격확인을 제시한 후 무료입장권을 발급받으셔야만 입장이 가능합니다.</li>
+				<li>※ 사용하지 않은 당일 입장권 환불은 매표 발권 시간 내(오후 5시 이전)에만 가능합니다.</li>
+				<li>※ 일자가 지난 입장권은 환불처리 불가합니다.</li>
+			</ul>
+			<h4 class="pageStit">서울상상나라 이용 시 아래 사항을 지켜 주세요!</h4>
+			<ul class="text_list">
+				<li>36개월 미만 영유아 입장 시, 영유아 2명 당 보호자 1인이 동반하셔야만 입장이 가능합니다.</li>
+				<li>10세 이하의 어린이는 보호자와 함께 입장 및 동행해주세요.</li>
+				<li>서울상상나라는 어린이를 위한 복합체험시설로, 어린이를 동반하지 않은 성인 및 청소년 관람은 제한하고 있습니다.</li>
+				<li>쾌적하고 안전한 관람을 위해 일일 입장인원 및 시간대별 입장인원을 제한하고 있습니다.</li>
+				<li>관람객이 많을 경우, 입장을 위해 오래 대기하거나 입장을 못 하실 수도 있음을 양지하시어 가급적 예약 후 방문 바랍니다.</li>
+				<li>전시장 관람 시 웨건, 자전거, 킥보드, 푸쉬카, 헬륨풍선 반입을 제한하고 있습니다.<br>
+					가지고 오신 유아차는 1층 매표소 뒤에 자율 보관하시고, 유아차 대여는 하지 않습니다.
+				  </li>
+				<li>로비와 전시장 내에서의 음식물 섭취는 불가하오니, 음식물 섭취는 3층 가족쉼터 공간에서만 이용하시기 바랍니다.</li>
+				<li>안전상의 이유로 관내에서는 뜨거운 물을 제공하지 않습니다. <br />화상의 위험이 있는 면류(컵라면 등), 커피, 차, 즉석가공식품, 배달음식 등은 섭취가 불가능합니다.</li>
+				<li>반려동물은 다른 관람객의 안전과 관람환경 유지를 위하여 동반 입장이 불가합니다. <br />(어린이대공원 전역 동반 불가 / 안내견 입장 허용)</li>
+				<li>사전답사는 단체예약 확정 이후 교사(성인)에 한하여 가능하며,<br>
+					학술 및 기타 개인 목적에 의한 방문은 사전에 전화로 문의해 주시기 바랍니다.</li>
+			</ul>
+			<h4 class="pageStit">예약구분</h4>
+			<ul class="reservation_info_list">
+				<li>
+					<div class="tit">
+						개인예약
+					</div>
+					<div class="text">
+						개인관람은 온라인 사전예약으로 진행됩니다.
+						<!--<span>※ 2주 전부터 예약가능</span>-->
+					</div>
+                    
+                        
+                            <a href="#" class="btn" onclick="location.href='/reservation/individualregistration.do'" >개인예약 바로가기(로그인 시 새 창 열림)</a>
+                        
+                        
+                    
+
+				</li>
+				<li>
+					<div class="tit">
+						단체예약
+					</div>
+					<div class="text">
+						단체관람은 온라인 예약이 필수입니다.
+						<span>※ 100일 전부터 예약가능</span>
+					</div>
+                    
+                        
+                            <a href="#" class="btn" onclick="location.href='/reservation/groupReservation.do'">단체예약 바로가기(로그인 시 새 창 열림)</a>
+                        
+                        
+                    
+
+				</li>
+				<li>
+					<div class="tit">
+						교육예약
+					</div>
+					<div class="text">
+						다양한 교육을<br />예약하실 수 있습니다.
+					</div>
+                    
+                        
+                            <a href="#" class="btn" onclick="location.href='/education/educationList.do'">교육예약 바로가기(로그인 시 새 창 열림)</a>
+                        
+                        
+                    
+
+				</li>
+			</ul>
+		</div>
+		<!-- //contents -->
+	</div>
+
+
+
+	<!-- footer 시작 -->
+	
+	
+
+
+
+<script>
+//공통 URL,Title
+var url = encodeURIComponent(document.URL);
+var txt = encodeURIComponent(document.title);
+
+
+// URL 복사하기 
+function copyUrl(trb) {
+var IE=(document.all)?true:false;
+
+if(IE){
+	if(confirm("이 글의 트랙백 주소를 클립보드에 복사하시겠습니까?"))
+		window.clipboardData.setData("Text", trb);
+	}else{
+		temp = prompt("이 글의 트랙백 주소입니다. Ctrl+C를 눌러 클립보드로 복사하세요", trb);
+	}	
+}
+ 
+</script>
+<style>
+    /* [웹접근성 11-2] footBox 영역 키보드 초점(Focus) 시각적 표시 및 고대비 포커스링 강화 */
+    #footer .footBox a:focus,
+    #footer .footBox a:focus-visible,
+    #footer .footBox button:focus,
+    #footer .footBox button:focus-visible,
+    #footer .footBox input:focus,
+    #footer .footBox input:focus-visible {
+        outline: 3px solid #FFE600 !important; /* 짙은 배경(#222223)에서 명확히 구분되는 고대비 형광 옐로우 아웃라인 */
+        outline-offset: 2px !important;
+        box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.9) !important;
+        position: relative;
+        z-index: 10;
+    }
+</style>
+
+
+ 
+
+	<footer>	
+		
+			
+			<div id="footerSNS">
+				<ul>
+					<li>
+						<a href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(document.URL)+'&t='+encodeURIComponent(document.title), 'facebooksharedialog','menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=300,width=600');return false;" title="새창열림">
+		 					<p class="pc"><img src="/z00_images/common/btn_footer_sns01.png" alt="페이스북 새창열림" /></p>
+							<p class="mobile"><img src="/z00_images/mobile/btn_footer_sns01.png" alt="페이스북 새창열림" /></p>
+						</a>
+		 			</li>
+					<!-- 200116 삭제
+					<li>
+						<a href="#" onclick="javascript:window.open('https://story.kakao.com/s/share?url='+encodeURIComponent(document.URL), 'kakaostorysharedialog', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=500');return false;" title="새창열림">
+							<p class="pc"><img src="/z00_images/common/btn_footer_sns02.png" alt="카카오스토리" /></p>
+							<p class="mobile"><img src="/z00_images/mobile/btn_footer_sns02.png" alt="카카오스토리" /></p>
+						</a>	
+					</li>
+					<li>
+						<a href="#" onclick="javascript:window.open('https://plus.google.com/share?url='+encodeURIComponent(document.URL),'googleplussharedialog','menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=550,width=400');return false;" title="새창열림">
+							<p class="pc"><img src="/z00_images/common/btn_footer_sns03.png" alt="구글플러스" /></p>
+							<p class="mobile"><img src="/z00_images/mobile/btn_footer_sns03.png" alt="구글플러스" /></p>
+						</a>
+					</li>
+					-->
+					<li>
+						<a href="#" onclick="javascript:copyUrl(this.href)">
+							<p class="pc"><img src="/z00_images/common/btn_footer_sns04.png" alt="URL 알림창열림" /></p>
+							<p class="mobile"><img src="/z00_images/mobile/btn_footer_sns04.png" alt="URL 알림창열림" /></p>
+						</a>
+					</li>
+				</ul>
+			</div>
+			
+		
+		
+		<div id="footer">
+			<div class="f_quickmenu1">
+				<ul>
+                    
+                    
+                        <li class="reservation01"><a href="/reservation/individualregistration.do"><em>개인예약</em> <span class="btn_next">진행하기</span></a></li>
+                        <li class="reservation02"><a href="/reservation/groupReservation.do"><em>단체예약</em> <span class="btn_next">진행하기</span></a></li>
+                        <li class="reservation03"><a href="/education/educationList.do"><em>교육예약</em> <span class="btn_next">진행하기 </span></a></li>
+                    
+                    
+                
+
+				</ul>
+			</div>
+			<div class="footBox">
+				<div class="foot">
+					<div class="fTop">
+						<ul class="f_menu">
+
+							<li><a href="/introduce/visionMission.do">비전&amp;미션</a></li>
+							<li><a href="/introduce/mi.do">MI소개</a></li>
+
+
+							
+							<li><a class="foot_sns" href="https://www.instagram.com/seoulchildrensmuseum/" target="_blank" title="새창열림"><img src="/z00_images/common/i_sang_f.png" alt="인스타그램"></a></li>
+							<li><a class="foot_sns" href="https://www.facebook.com/seoulchildrensmuseum" target="_blank" title="새창열림"><img src="/z00_images/common/f_sang_f.png" alt="페이스북"></a></li>
+							<li><a class="foot_sns" href="https://www.youtube.com/channel/UCJQeP_W09lUYNFPU1TlXSng" target="_blank" title="새창열림"><img src="/z00_images/common/y_sang_f.png" alt="유튜브"></a></li>
+							<li><a class="foot_sns" href="https://blog.naver.com/seoulsangsangnara" target="_blank" title="새창열림"><img src="/z00_images/common/b_sang_f.png" alt="네이버 블로그"></a></li>
+							<li><a class="foot_sns" href="https://pf.kakao.com/_TqfTn" target="_blank" title="새창열림"><img src="/z00_images/common/k_sang_f.png" alt="카카오톡"></a></li>
+						</ul>
+						<div class="familyBox">
+							<a href="#" class="family_tit" aria-expanded="false"><em>패밀리사이트</em></a>
+							<ul class="family_list" role="button">
+								<li><a href="http://www.seoul.go.kr/main/index.html" target="_blank" title="서울시 새창열림">서울특별시</a></li>
+								<li><a href="http://www.sisul.or.kr/open_content/childrenpark/" target="_blank" title="어린이대공원 새창열림">어린이대공원</a></li>
+								<li><a href="http://www.kidsautopark.org/" target="_blank" title="키즈오토파크 새창열림">키즈오토파크</a></li>
+								<li><a href="https://arisu.seoul.go.kr/arisunara/intrcn/sub1.jsp" target="_blank" title="아리수나라 새창열림">아리수나라</a></li>
+								<li><a href="https://fire.seoul.go.kr/gwangnaru/" target="_blank" title="서울시안전체험관 새창열림">서울시민안전체험관</a></li>
+							</ul>
+						</div>
+					</div>
+					<div class="fMid">
+						<div class="f_left">
+							<ul class="policy_list">
+								<li><a href="/member/policy.do">개인정보 취급방침</a></li>
+								<li><a href="/member/emailRefusal.do">이메일무단수집거부</a></li>
+							</ul>
+							<div class="pc">
+								<address>04991(143-847) 서울특별시 광진구 능동로 216(능동 18번지) 서울상상나라(어린이대공원 내)<br/>TEL 02-6450-9500, FAX  02-6450-9540<br />법인명 : 커넥팅더닷츠(주) 서울상상나라, 대표자 : 김희정<br/>등록번호 : 378-85-03208, 통신판매번호 : 2024-서울성동-1272<br/>scm@seoulcm.kr</address>
+								<p class="copyright">Copyright 2017. All rights Reserved.</p>
+							</div>
+							<div class="mobile">
+								<address>
+									04991(143-847) 서울특별시 광진구 능동로 216(능동 18번지) <br>서울상상나라(어린이대공원 내)<br/>TEL 02-6450-9500, FAX  02-6450-9540<br />법인명 : 커넥팅더닷츠(주) 서울상상나라, 대표자 : 김희정<br/>등록번호 : 378-85-03208, 통신판매번호 : 2024-서울성동-1272<br/>scm@seoulcm.kr
+								</address>
+								<a href="http://www.seoul.go.kr/main/index.html" target="_blank"><img src="/z00_images/common/img_fsite01_1_2611.png" style="width:50%;" alt="서울특별시 삶의 질 특별시 서울 로고"  title="새창열림"/></a>
+							</div>
+						</div>
+						<!-- 171219 수정 -->
+						<div class="f_right">
+							<ul class="f_quickmenu2">
+								<!--<li class="qm03"><a href="http://www.sangsangtheater.com/" target="_blank">상상나라극장</a></li>-->
+								<li class="qm02"><a href="/reservation/viewFloorInfo.do">층별안내</a></li>
+								<li class="qm01"><a href="/reservation/viewLocation.do">오시는 길</a></li>
+								<li class="fb" style="visibility: hidden;"><a href="https://www.facebook.com/seoulchildrensmuseum/" target="_blank">
+									<p><img src="/z00_images/mobile/btn_footer_sns05.png" alt="페이스북" /></p>
+								</a></li>
+								<li class="is" style="visibility: hidden;"><a href="https://www.instagram.com/seoulchildrensmuseum/" target="_blank">
+									<p><img src="/z00_images/mobile/btn_footer_sns06.png" alt="인스타그램" /></p>
+								</a></li>
+							</ul>
+							<ul class="f_sns">
+								<!--
+								<li style="visibility: hidden;">
+									<a href="http://news.joins.com/article/22218276" target="_blank">
+										<p class="pc"><img src="/z00_images/common/img_fsite10.png" alt="웹어워드 마크" /></p>
+										<p class="mobile tac"><img src="/z00_images/mobile/img_fsite10.png" alt="웹어워드 마크" /></p>
+									</a>
+								</li>
+								-->
+								<!-- <li>
+									<a href="/z00_images/common/career_exploration.pdf" target="_blank">
+										<p class="pc"><img src="/z00_images/common/img_fsite12_0.png" alt="교육기부 진로체험 인증기관 교육부" /></p>
+										<p class="mobile tac"><img src="/z00_images/mobile/img_fsite12_0.png" alt="교육기부 진로체험 인증기관 교육부" /></p>
+									</a>
+								</li> -->
+								<li><a title="pdf 파일 새창열림" href="/z00_images/common/web_accessibility.pdf" target="_blank">										
+									<p class="pc"><img src="/z00_images/common/img_fsite09_0.png" alt="(사)한국장애인단체총연합회 한국웹접근성인증평가원 웹 접근성우수사이트 인증마크(WA인증마크)"/></p>
+									<p class="mobile tac"><img src="/z00_images/mobile/img_fsite09_0.png" alt="(사)한국장애인단체총연합회 한국웹접근성인증평가원 웹 접근성우수사이트 인증마크(WA인증마크)"/></p>									
+								</a></li>
+								<li style="display:none;"><a href="http://www.womennews.co.kr/news/articleView.html?idxno=195971" target="_blank">
+									<p class="pc"><img src="/z00_images/common/img_fsite11.png" alt="edu2020 학부모가 뽑은 교육브랜드 大賞" /></p>
+									<p class="mobile tac"><img src="/z00_images/mobile/img_fsite11.png" alt="edu2020 학부모가 뽑은 교육브랜드 大賞" /></p>
+								</a></li>
+								<!-- <li><a href="http://www.womennews.co.kr/news/111117" target="_blank">
+									<p class="pc"><img src="/z00_images/common/img_fsite02.png" alt="edu 2017 학부모가 뽑은 교육브랜드" /></p>
+									<p class="mobile tac"><img src="/z00_images/mobile/img_fsite02.png" alt="edu 2017 학부모가 뽑은 교육브랜드" /></p>
+								</a></li> -->
+								<li class="fb" style="visibility: hidden;"><a href="https://www.facebook.com/seoulchildrensmuseum/" target="_blank">
+									<p class="pc"><img src="/z00_images/common/btn_footer_sns05.png" alt="페이스북" /></p> 
+									<p class="mobile tac"><img src="/z00_images/mobile/btn_footer_sns05.png" alt="페이스북" /></p>
+								</a></li>
+								<li class="is" style="visibility: hidden;"><a href="https://www.instagram.com/seoulchildrensmuseum/" target="_blank">
+									<p class="pc"><img src="/z00_images/common/btn_footer_sns06.png" alt="인스타그램" /></p>
+									<p class="mobile tac"><img src="/z00_images/mobile/btn_footer_sns06.png" alt="인스타그램" /></p>
+								</a></li>
+							</ul>
+						</div>
+						<!--// 171219 수정 -->
+					</div>
+					<div class="fBot">
+						<ul class="f_site">
+							<li><a href="http://www.seoul.go.kr/main/index.html" target="_blank"><img src="/z00_images/common/img_fsite01_1_2611.png" alt='서울특별시 삶의 질 특별시 서울 로고' title='새창열림'/></a></li>
+							<!--<li><a href="https://www.sen.go.kr/crezone2/" target="_blank"><img src="/z00_images/common/img_fsite03.png" alt="서울창의감성교육배움터" /></a></li>-->
+							<!-- <li><a href="http://www.sisul.or.kr/open_content/childrenpark/" target="_blank"><img src="/z00_images/common/img_fsite04_0.png" alt="서울 어린이대공원" /></a></li>
+							<li><a href="https://fire.seoul.go.kr/gwangnaru/" target="_blank"><img src="/z00_images/common/img_fsite05_0.png" alt="광나루안전체험관" /></a></li>
+							<li><a href="http://www.kidsautopark.org/" target="_blank"><img src="/z00_images/common/img_fsite06_0.png" alt="키즈오토파크" /></a></li>
+							<li><a href="https://arisu.seoul.go.kr/" target="_blank"><img src="/z00_images/common/img_fsite07_0.png" alt="아리수" /></a></li> -->
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>  
+	</footer>
+	<div id="dim"></div>
+	<button id="top_btn">맨 위로</button>
+</div>	
+</BODY>
+</HTML>	
+	<!-- footer 끝 -->

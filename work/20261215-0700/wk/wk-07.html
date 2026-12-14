@@ -1,0 +1,2127 @@
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	
+	
+	
+		
+	
+	
+	
+	
+	
+	  
+	
+	
+	
+	
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<link rel="shortcut icon" href="../../../images/common/favicon.ico">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,height=device-height,initial-scale=1.0">
+    <meta name="ROBOTS" content="INDEX, FOLLOW">
+	<meta name="CSRFToken" content="">
+	<meta name="title" content="서울공예박물관"/>
+	<meta name="description" content="서울공예박물관(SeMoCA, Seoul Museum of Craft Art)는 공예의 과거와 현재, 미래를 연결하고자 서울시가 건립한 최초의 공예 전문 박물관 입니다.">
+	<meta name="google-site-verification" content="l91HtDU7nmGHNLkb-2Rv72mLshkZs57ywQFmhWbqbEo" />
+	
+    
+    <!-- FACEBOOK 공통 메타 START -->
+    <meta property="og:title" content='서울공예박물관의 《나무의 비밀》 - 소목장세미와 만나는 나무공예를 소개합니다.'>
+    <meta property="og:type" content="website">
+    <meta property="og:image" content='/common/exhibition/filedown?idx=2016'>
+    <meta property="og:site_name" content="SeMoCa">         
+    <meta property="og:description" content='《나무의 비밀》 - 소목장세미와 만나는 나무공예'>
+    <!-- <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests"> -->
+    <!--  meta http-equiv="Cache-Control" content="no-cache; no-store; no-save" -->
+    <!-- FACEBOOK 공통 메타 END -->
+    
+	<title>SeMoCA</title>
+	<link href="/lib/css/default.css" rel="stylesheet" />
+	<link href="/lib/css/slick.css" rel="stylesheet" />
+    <link href="/lib/css/layout.css?ver=20250826" rel="stylesheet" />
+    <link href="/lib/css/contents.css?ver=20250826" rel="stylesheet" />
+	<link href="/lib/css/print.css" rel="stylesheet" />  <!-- print css 추가 -->
+	<!-- type="text/javascript" 제거 -->
+	<script src="/lib/js/jquery-1.11.3.min.js"></script>
+	<script src="/lib/js/jquery-ui.js"></script>
+	<script src="/lib/js/slick.js"></script>
+	<script src="/lib/js/default.js?v=20261021-login-1"></script>
+	<script src="/lib/js/ui.js?var=20260709"></script>
+	<script src="/lib/js/jquery.cookie.min.js"></script>	
+	<script src="/lib/js/common/lib.util.js?var=20260119"></script>
+	<script src="/lib/js/respond-image.js"></script>
+	<!-- <script src="https://developers.kakao.com/sdk/js/kakao.js"></script> -->
+	<script>
+		var contextPath = '';
+		var __current = '20261215071153';
+		var CSRFToken = '';
+        // Kakao.init('833bb28cfc6a0afda215f5b2f0aeec9d');
+		$(function() {
+			if (CSRFToken) {
+				$('form').each(function() {
+					var method = ($(this).attr('method') || 'GET').toUpperCase();
+					if (method === 'POST' && $(this).find('input[name="CSRFToken"]').length === 0) {
+						$(this).append($('<input>', {
+							type: 'hidden',
+							name: 'CSRFToken',
+							value: CSRFToken
+						}));
+					}
+				});
+			}
+		});
+		$.ajaxPrefilter(function(options, originalOptions, jqXHR) {
+			if (!CSRFToken) {
+				return;
+			}
+			var method = (options.type || options.method || 'GET').toUpperCase();
+			if (method === 'POST') {
+				options.headers = options.headers || {};
+				options.headers['X-CSRF-TOKEN'] = CSRFToken;
+			}
+		});
+	</script>
+<script>
+	setTimeout(function() {
+		var $tabWrap = $('.tab-wrap.type2.depth3');
+
+		if ($tabWrap.length > 0) {
+			var activeText = $tabWrap.find('li.active').first().text().trim();
+			var currentTitle = $('title').text();
+
+			$('title').text(activeText + ' < ' + currentTitle);
+		}
+
+		var $lnbWrap = $('.lnb-wrap');
+
+		if ($lnbWrap.length > 0) {
+			var activeText = $lnbWrap.find('li.active').first().text().trim();
+			var currentTitle = $('title').text();
+
+			$('title').text(activeText + ' < ' + currentTitle);
+		}
+
+	}, 500)
+</script>
+
+	<script>
+		var depth1 = 2;
+		var depth2 = 0;
+		
+		function onSlideImgError(elm) {
+			$(elm).css("display", "none");
+			$(elm).closest('div.img-wrap').addClass('default');
+		}
+	</script>
+</head>
+<body>
+	
+	<!-- s:skipnavi -->
+	<ul id="skipnavi">
+		<li><a href="#gnbWrap">메뉴 바로가기</a></li>
+	    <li><a href="#contents">본문 바로가기</a></li>
+	    <li><a href="#footerWrap">하단 바로가기</a></li>
+	</ul>
+	<!-- //e:skipnavi -->	
+	<!-- s:wrap -->
+	<div id="wrap">
+        
+
+
+
+
+
+
+
+
+	<!-- s:headerWrap -->
+	<header id="headerWrap" tabindex="0">
+		<!-- 서울 GNB 스크립트 -->
+			<script src="//www.seoul.go.kr/seoulgnb/gnb.js"></script>
+			<!-- 서울 GNB 영역 (id 는 전체 문서에서 중복이 되지 않으면 됨)-->
+			<div id='seoul-common-gnb'></div>
+			<script> 
+					// GNB 로딩 스크립트 // Yjs.Gnb.init('사이트코드', 'GNB 표출영역 ID'); 
+					// window.onload = function() { Yjs.Gnb.init("G231", "seoul-common-gnb", myCss); }; 
+					window.onload = function() {
+	                var myCss = {
+	                       root: {backgroundColor: '#000000' // gnb 배경색 (#16 진수 or transparent)
+	                       },
+	                       menu: {backgroundColor: '#000000' // 메뉴 배경색 (#16 진수 or transparent)
+	                       }
+	                };
+			        Yjs.Gnb.init("G231", "seoul-common-gnb", myCss);
+			
+					var style = document.createElement('style');
+					style.innerHTML = `
+					  #seoul-gnb-plugin .seoul-gnb-holder .seoul-gnb-icon-notice {
+					    top: 50% !important;
+					    width: 16px !important;
+					    height: 16px !important;
+					    margin: -8px 0 0 0 !important;
+					    background: url('../../../images/main/seoul-notice.svg') 0 0 no-repeat !important;
+					  }
+					`;
+					document.head.appendChild(style);
+			
+			
+					//세션에서 로그인 정보 확인하기
+					isLoginGlobal = (''.trim() != '')? true : false;
+					isMemberYnGlobal = '';
+		        }
+			</script>
+		<nav id="gnbWrap">
+			<h1>
+				<a href="/main"><span class="ir">서울공예박물관 logo</span></a>
+			</h1>
+			<button class="btn-gnb">
+				<span></span>
+				<span></span>
+				<span></span>
+				<strong class="ir">메뉴 열기</strong>
+			</button>
+			<div class="gnb">
+				<ul class="mo-util">
+					
+					
+						
+							<!-- 로그인전 -->
+							<li class="mypage">
+								<a href="/util/mypage">마이페이지</a>
+							</li>
+							<li class="login">
+								<a href="/util/login">로그인</a>
+							</li>
+							<!-- <li class="join">
+								<a href="/util/member_step01">회원가입</a>
+							</li> -->
+							<li class="reserve">
+								<a href="/reserve/main">예약</a>
+							</li>
+						
+						
+						
+					
+				</ul>
+				<ul class="nav">
+				
+					
+					<li>
+						
+							
+							<a href="/preview/visit">관람 및 이용</a>
+						
+						<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+							<li>
+								
+									
+									<a href="/preview/visit">관람안내</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/preview/building_guide">박물관 지도</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/preview/exhibition">전시해설</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/reserve/main">예약하기</a>
+								
+							</li>
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+						</ul>
+					</li>
+					
+				
+					
+					<li>
+						
+							
+							<a href="/exhibit/permanent/list">전시</a>
+						
+						<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+							<li>
+								
+									
+									<a href="/exhibit/permanent/list">상설전시</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/exhibit/plan/list/1">기획전시</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/onlineview/onlineView_list/1">온라인전시</a>
+								
+							</li>
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+						</ul>
+					</li>
+					
+				
+					
+					<li>
+						
+							
+							<a href="/progrm/list/1">프로그램</a>
+						
+						<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+							<li>
+								
+									
+									<a href="/progrm/schedule/monthly">프로그램 일정</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/progrm/list/1">프로그램 신청</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/progrm/old/list/1">과거 프로그램</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/progrm/data/list/1">자료모음</a>
+								
+							</li>
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+						</ul>
+					</li>
+					
+				
+					
+					<li>
+						
+							
+							<a href="/search/search_info">소장자료</a>
+						
+						<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+							<li>
+								
+									
+									<a href="/search/search_info">탐색안내</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/search/collection_materials/1">소장품</a>
+								
+							</li>
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+						</ul>
+					</li>
+					
+				
+					
+					<li>
+						
+							
+							<a href="/knowledge/info/main">학술정보</a>
+						
+						<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+							<li>
+								
+									
+									<a href="/publdata/publdatas/1">SeMoCA출판</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/knowledge/info/main">SeMoCA공예지식</a>
+								
+							</li>
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+						</ul>
+					</li>
+					
+				
+					
+					<li>
+						
+							
+							<a href="/chimsm/introduce">어린이박물관</a>
+						
+						<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+							<li>
+								
+									
+									<a href="/chimsm/introduce">소개</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/chimsm/exhibit/plan/list/1">관람</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/chimsm/progrm/list/1">프로그램</a>
+								
+							</li>
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+						</ul>
+					</li>
+					
+				
+					
+					<li>
+						
+							
+							<a href="/research/guide">공예도서실</a>
+						
+						<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+							<li>
+								
+									
+									<a href="/research/guide">도서실안내</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/search/books/1">도서</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/research/daisy">데이지파일</a>
+								
+							</li>
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+						</ul>
+					</li>
+					
+				
+					
+					<li>
+						
+							
+							<a href="/onlineview/onlineView_list/1"> SeMoCA디지털</a>
+						
+						<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+							<li>
+								
+									
+									<a href="/onlineview/onlineView_list/1">온라인전시</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/introduce/videos/1">SeMoCA영상</a>
+								
+							</li>
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+						</ul>
+					</li>
+					
+				
+					
+					<li>
+						
+							
+							<a href="/introduce/introduce">소개</a>
+						
+						<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+							<li>
+								
+									
+									<a href="/introduce/introduce">박물관 소개</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/introduce/tradition">건립부지 역사</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/introduce/group">조직</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/introduce/news_list/1">소식</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/introduce/support_collection">기증 및 후원</a>
+								
+							</li>
+							
+						
+							
+							<li>
+								
+									
+									<a href="/introduce/facility_rentals">대관안내</a>
+								
+							</li>
+							
+						
+							
+						
+						</ul>
+					</li>
+					
+				
+					
+					<li>
+						
+							
+							<a href="/craftprize/CP_0000000002" target="_blank" title="새창열림">공모전</a>
+						
+						<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+							<li>
+								
+									
+									<a href="/craftprize/CP_0000000002/intro" target="_blank" title="새창열림">소개</a>
+								
+							</li>
+							
+						
+						</ul>
+					</li>
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+				
+					<!-- 
+					<li>
+						<a href="#">관람 및 이용</a>
+						<ul>
+							<li><a href="#">안내</a></li>
+							<li><a href="#">시설</a></li>
+							<li><a href="#">전시해설</a></li>
+							<li><a href="#">특수관람</a></li>
+							<li><a href="#">관람예약</a></li>
+						</ul>
+					</li>
+					<li>
+						<a href="#">전시</a>
+						<ul>
+							<li><a href="#">기획전시</a></li>
+							<li><a href="#">상설전시</a></li>
+						</ul>
+					</li>
+					<li>
+						<a href="#">프로그램</a>
+						<ul>
+							<li><a href="#">프로그램 신청</a></li>
+							<li><a href="#">과거 프로그램</a></li>
+							<li><a href="#">자료모음</a></li>
+						</ul>
+					</li>
+					<li>
+						<a href="#">공예탐색</a>
+						<ul>
+							<li><a href="#">탐색 안내</a></li>
+							<li><a href="#">통합검색</a></li>
+							<li><a href="#">소장자료</a></li>
+							<li><a href="#">박물관기록</a></li>
+							<li><a href="#">도서</a></li>
+						</ul>
+					</li>
+					<li>
+						<a href="#">연구•출판</a>
+						<ul>
+							<li><a href="#">연구</a></li>
+							<li><a href="#">출판</a></li>
+						</ul>
+					</li>
+					<li>
+						<a href="#">어린이박물관</a>
+						<ul>
+							<li><a href="#">박물관소개</a></li>
+							<li><a href="#">전시소개</a></li>
+							<li><a href="#">관람예약</a></li>
+							<li><a href="#">프로그램 신청</a></li>
+						</ul>						
+					</li>							
+					<li>
+						<a href="#">소개</a>
+						<ul>
+							<li><a href="#">박물관 소개</a></li>
+							<li><a href="#">역사</a></li>
+							<li><a href="#">조직</a></li>
+							<li><a href="#">소식</a></li>
+							<li><a href="#">기증 및 후원</a></li>
+						</ul>
+					</li>
+					 -->
+				</ul>
+				<button type="button" class="btn-gnb-close"><span class="ir">메뉴 닫기</span></button>
+				<div class="util-wrap pc-hidden">
+					<ul class="lang">
+						<li>
+							<a href="#">KOR</a>
+							<ul>
+								<li><a href="/main">Korean</a></li>
+								<li><a href="/eng/main">English</a></li>
+								<li><a href="/jpn/main">日本語</a></li>
+								<li><a href="/chn/main">中文-简体</a></li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="util-wrap">
+				<ul class="util">
+					<li class="util1">
+						<!--
+						<a href="/util/search/total"><span class="ir">전체검색</span></a>
+						<ul>
+							<li><a href="/util/search/total">전체검색</a></li>
+						</ul>
+						-->
+					</li>
+					
+						
+							
+								<li class="util2">
+									<a href="#"><span class="ir">로그인</span></a>
+									<ul>
+										<li><a href="/util/login">로그인</a></li>
+										<li><a href="/util/member_step01">회원가입</a></li>
+										<li><a href="/util/mypage">마이페이지</a></li>
+									</ul>
+								</li>
+							
+							
+							
+						
+					<!--  
+					<li class="util3">
+						<a href="/util/schedule"><span class="ir">연간일정</span></a>
+						<ul>
+							<li><a href="/util/schedule">연간일정</a></li>
+						</ul>
+					</li>
+					-->
+					<li class="util4">
+						<a href="/reserve/main"><span class="ir">예약</span></a>
+						<ul>
+							<li><a href="/reserve/main">예약</a></li>
+						</ul>
+					</li>
+				</ul>
+				<ul class="lang">
+					<li>
+						<a href="#">KOR</a>
+						<ul>
+							<li><a href="/main">Korean</a></li>
+							<li><a href="/eng/main">English</a></li>
+							<li><a href="/jpn/main">日本語</a></li>
+							<li><a href="/chn/main">中文-简体</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+		</nav>
+	</header>
+	<div class="header-bg"></div>
+	<!-- //e:headerWrap -->
+        
+        <!-- s:contentsWrap -->
+	    <div id="contentsWrap" tabindex="0" class="pb0">
+			<div class="breadcrumb default-wrap mb16">
+				<div class="home current">홈</div>
+			</div>
+	        <!-- s:contents -->
+	        <div id="contents" class="contents visible">
+				<div id="contents2-2" class="default-wrap view">
+					<div class="program-view-wrap pt56">
+						<div class="btn-wrap clear mb40">
+							<div class="fl-l">
+								<a href="javascript:goList()" class="btn-back-list" data-over-image="/images/common/icon_arrow_long_r.svg">
+									<img src="/images/common/icon_arrow_long.svg" alt="">
+									<span class="bold">목록으로</span>
+								</a>
+							</div>
+							<div class="fl-r">
+								<div class="share-wrap va-m">
+									<button type="button" class="share"><span class="ir">공유하기</span></button>
+									<ul class="share-list">
+										<li><button type="button" title="새창으로 페이스북 공유 열기" class="btn-facebook"><img src="/images/common/icon_facebook_s.svg" alt="페이스북 로고"><span>페이스북</span></button></li>
+										<li><button type="button" title="새창으로 카카오 공유 열기" class="btn-kakao"><img src="/images/common/icon_kakao_t.svg" alt="카카오톡 로고"><span>카카오톡</span></button></li>
+										<li><button type="button" title="새창으로 네이버 공유 열기" class="btn-naver"><img src="/images/common/icon_naver_s.svg" alt="네이버 로고"><span>네이버</span></button></li>
+										<li><button type="button" title="링크 복사" class="btn-copy"><img src="/images/common/icon_link_copy.svg" alt="URL 복사하기"><span>URL 복사</span></button></li>
+									</ul>
+								</div>
+								<button type="button" class="print btn-print"><img src="/images/common/icon_print.svg" alt="프린트"></button>
+							</div>
+						</div>
+						<div class="view-title-wrap">
+							
+							
+							
+								
+							
+							
+								
+							
+							
+							<div class="title-top of-hi">								
+								<img src="/common/exhibition/filedown?idx=2016" 
+									data-isrc="/common/exhibition/filedown?idx=2016"
+									id="exhibition_poster"
+									data-src-base="/common/exhibition/filedown?idx=" data-src="<1024:2017,  >1024:2016" 
+									alt="《나무의 비밀》 - 소목장세미와 만나는 나무공예 - 대표 이미지" class="w100">
+							</div>
+							<div class="pc-hidden mo-name">
+								<p class="color-000000 bold ellipse lh1">《나무의 비밀》 - 소목장세미와 만나는 나무공예</p>
+							</div>
+							<div class="fixed-title title-bottom of-hi" style="width: auto; top: 158px;">
+								<div class="col-wrap ">
+									<div class="col-xxl-8 col-xl-6 col-lg-6 font18 bold mo-hidden bg-ffffff">
+										<p class="color-000000 bold ellipse lh1">《나무의 비밀》 - 소목장세미와 만나는 나무공예</p>
+									</div>
+									<div class="col-xxl-4 col-xl-6 col-lg-6 btn-wrap">
+										
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="view-info-wrap w1320">
+							<div class="col-wrap">
+								<div class="col-xxl-6 col-lg-12 view-main-txt">
+									<div class="font32 color-000000 title">
+										《나무의 비밀》 - 소목장세미와 만나는 나무공예
+									</div>
+									<div class="mb32 text line-brk">11월 3일, 소목장세미 작가와 함께 하는 《나무의 비밀》이 찾아옵니다! 🪵✨
+
+나무에는 어떤 비밀이 숨어 있을까요? 🌳
+
+나무는 저마다 색과 무늬가 다르고, 손으로 만져 보면 모두 다른 느낌이 있어요.
+어떤 나무에서는 은은한 향기도 나지요.
+
+소목장세미 작가는 전통 목공 기술을 바탕으로 
+아직 세상에 없는 새로운 가구를 상상하고 만들어요. 
+
+이번 전시에서는 작가의 작품을 가족·친구들과 함께
+👀 보고, 👐 만지고, 🏃 움직이며 온몸으로 경험할 수 있어요.
+
+익숙했던 나무가 새롭게 느껴지는 시간!
+
+작품을 하나씩 만나며 우리가 미처 몰랐던 나무의 비밀을 발견해 보세요.🌳🔎
+
+
+<b>※ 전시는 <span style="color:blue">어린이박물관 관람예약</span>을 통해 관람 및 체험이 가능합니다.</b>
+<a href="https://craftmuseum.seoul.go.kr/chimsm/exhibit/plan/list/1"
+style="
+display: inline-flex;
+align-items: center;
+justify-content: center;
+padding: 8px 18px;
+background-color: #4A3F36;
+color: #ffffff;
+text-decoration: none;
+font-weight: bold;
+border-radius: 8px;
+font-size: 15px;
+gap: 6px;
+transition: background-color 0.2s ease;
+"
+onmouseover="this.style.backgroundColor='#3B332C';"
+onmouseout="this.style.backgroundColor='#4A3F36';"
+target="_blank">
+<span>🔗</span>
+<span>어린이박물관 [개인관람] 예약하러 가기</span></a>
+</div>
+									
+									
+								</div>
+								<div class="col-xxl-6 col-lg-12 view-info">
+									<div class="of-hi">
+										<div class="table-wrap mb48">
+											<table class="table type1">
+												<caption>유형, 생년월일, 주소, 첨부파일로 구성된 매도신청 안내 테이블</caption>
+												<colgroup>
+													<col style="width:130px">
+													<col style="width:calc(100% - 130px)">
+												</colgroup>
+												<tbody>
+													
+														<tr>
+															<th>전시구분</th>
+															<td>기획전시</td>
+														</tr>
+													
+													
+														<tr>
+															<th>전시기간</th>
+															<td>2026.11.03 ~ 2027.09.19</td>
+														</tr>
+													
+													
+														<tr>
+															<th>전시장소</th>
+															<td>
+																교육동, 기타장소
+																&nbsp;3층 어린이박물관
+															</td>
+														</tr>
+													
+													
+												</tbody>
+											</table>
+										</div>
+									</div>
+									
+									
+										<div class="box gray">
+											
+												<p class="bold">전시유형</p>
+												<p class="mb32">어린이공예</p>
+											
+											
+												<p class="bold">전시소재</p>
+												<p class="mb32">나무와 칠</p>
+											
+											
+										</div>
+									
+								</div>
+							</div>	
+						</div>
+						
+					</div>
+				</div>
+				
+				
+				<!-- s:sub-topic-wrap -->
+				<script src="/lib/js/isotope.pkgd.js"></script>
+				<script>
+					var resizeTimer;
+					var container = $('.topic-isotope-list');
+					var containerW;
+					var itemData;
+					$(function(){
+						//isotope
+						$(window).load(function(e) {
+							container.show();
+							container.isotope({
+								itemSelector: '.thumb-item',
+								resizable: true, // disable normal resizing
+								masonry: { columnWidth: 0 }
+							});	
+							resizeTimer = setTimeout(function(){container.isotope('layout');},1000)
+						});
+					});
+				</script>
+				
+				
+				
+				
+					<!-- s:slider type3 -->
+					<div class="slider-wrap type3 bg-1A1A1A">
+						<div class="slider right-open">
+							
+								<div class="item">
+									<div class="img-wrap img-ratio">
+										<img src="/common/exhibition/filedown?idx=2052" 
+											data-isrc="/common/exhibition/filedown?idx=2052" 
+											onerror="onSlideImgError(this)"
+											alt="《나무의 비밀》 - 소목장세미와 만나는 나무공예 이미지 1">
+									</div>
+								</div>
+							
+								<div class="item">
+									<div class="img-wrap img-ratio">
+										<img src="/common/exhibition/filedown?idx=2053" 
+											data-isrc="/common/exhibition/filedown?idx=2053" 
+											onerror="onSlideImgError(this)"
+											alt="《나무의 비밀》 - 소목장세미와 만나는 나무공예 이미지 2">
+									</div>
+								</div>
+							
+								<div class="item">
+									<div class="img-wrap img-ratio">
+										<img src="/common/exhibition/filedown?idx=2054" 
+											data-isrc="/common/exhibition/filedown?idx=2054" 
+											onerror="onSlideImgError(this)"
+											alt="《나무의 비밀》 - 소목장세미와 만나는 나무공예 이미지 3">
+									</div>
+								</div>
+							
+								<div class="item">
+									<div class="img-wrap img-ratio">
+										<img src="/common/exhibition/filedown?idx=2055" 
+											data-isrc="/common/exhibition/filedown?idx=2055" 
+											onerror="onSlideImgError(this)"
+											alt="《나무의 비밀》 - 소목장세미와 만나는 나무공예 이미지 4">
+									</div>
+								</div>
+							
+								<div class="item">
+									<div class="img-wrap img-ratio">
+										<img src="/common/exhibition/filedown?idx=2056" 
+											data-isrc="/common/exhibition/filedown?idx=2056" 
+											onerror="onSlideImgError(this)"
+											alt="《나무의 비밀》 - 소목장세미와 만나는 나무공예 이미지 5">
+									</div>
+								</div>
+							
+								<div class="item">
+									<div class="img-wrap img-ratio">
+										<img src="/common/exhibition/filedown?idx=2058" 
+											data-isrc="/common/exhibition/filedown?idx=2058" 
+											onerror="onSlideImgError(this)"
+											alt="《나무의 비밀》 - 소목장세미와 만나는 나무공예 이미지 6">
+									</div>
+								</div>
+							
+								<div class="item">
+									<div class="img-wrap img-ratio">
+										<img src="/common/exhibition/filedown?idx=2059" 
+											data-isrc="/common/exhibition/filedown?idx=2059" 
+											onerror="onSlideImgError(this)"
+											alt="《나무의 비밀》 - 소목장세미와 만나는 나무공예 이미지 7">
+									</div>
+								</div>
+							
+								<div class="item">
+									<div class="img-wrap img-ratio">
+										<img src="/common/exhibition/filedown?idx=2060" 
+											data-isrc="/common/exhibition/filedown?idx=2060" 
+											onerror="onSlideImgError(this)"
+											alt="《나무의 비밀》 - 소목장세미와 만나는 나무공예 이미지 8">
+									</div>
+								</div>
+							
+						</div>
+						<div class="default-wrap">
+							<div class="custom-controls-wrap type2">
+								<div class="custom-controls">
+									<button class="custom-slick-prev custom-slick-arrow" aria-label="Previous" type="button">이전</button>
+									<button class="custom-slick-next custom-slick-arrow" aria-label="Next" type="button">다음</button>
+									<div class="slider-num-pager">
+										<span class="current">0</span>
+										<span>/</span>
+										<span class="total">0</span>
+									</div>
+								</div>
+							</div>
+						</div>
+						<script>
+							$('.slider-wrap.type3 .slider').on('init reInit afterChange', function(event, slick, currentSlide, nextSlide){
+								var _num = (currentSlide ? currentSlide : 0) + 1;
+								var _slidesToShow = slick.slickGetOption('slidesToShow');
+								var _curPage = parseInt((_num-1)/_slidesToShow) + 1;
+								var _totalPage =  parseInt((slick.slideCount-1)/_slidesToShow) + 1;
+								$('.slider-wrap.type3 .slider-num-pager .current').text(_curPage);
+								$('.slider-wrap.type3 .slider-num-pager .total').text(_totalPage);
+							});
+							$('.slider-wrap.type3 .slider').slick({
+								autoplay: false,
+								infinite: false,
+								speed: 500,
+								slidesToShow: 1,
+								slidesToScroll: 1,
+								fade: false,
+								dots: false,
+								variableWidth: true,
+								accessibility: false,
+								nextArrow: $('.slider-wrap.type3 .custom-slick-next'),
+								prevArrow: $('.slider-wrap.type3 .custom-slick-prev'),
+							});
+						</script>
+					</div>
+					<!-- //e:slider type3 -->
+				
+				
+				
+				
+				<!-- s:20210604 add layout -->
+                
+                
+                
+                <!-- //e:20210604 add layout -->
+                
+                
+				
+				
+				
+				
+				
+				
+				
+				<div class="btn-wrap">
+					<a href="javascript:goList()" class="btn-back-list black bottom">
+						<span class="arrow"><span>이전</span></span>
+						<span class="bold">목록으로</span>
+					</a>
+				</div>
+			</div>
+	        <!-- //e:contents -->
+        </div>
+		<!-- //e:contentsWrap -->
+		
+		
+		<div id="quickWrap">
+			<button class="btn top" title="page top move"><span class="ir">top</span></button>
+			<div class="font-controls">
+				<div class="txt">글자<br>크기</div>
+				<div class="btn-wrap">
+					<button type="button" class="btn-zoom-in"><span class="ir">글자크기 확대</span></button>
+					<button type="button" class="btn-zoom-out"><span class="ir">글자크기 축소</span></button>
+				</div>
+			</div>
+		</div>		
+		
+		<!-- //s:footerWrap -->
+		<footer id="footerWrap" tabindex="0">
+			<div class="sitemap-wrap">
+				<div class="default-wrap">
+					<div class="sitemap">
+						<ul>
+							<li>
+								<a href="#">관람 및 이용</a>
+								<ul>
+									<li><a href="#">관람 안내</a></li>
+									<li><a href="#">박물관 지도</a></li>
+									<li><a href="#">전시해설</a></li>
+									<li><a href="#">예약하기</a></li>
+								</ul>
+							</li>
+							<li>
+								<a href="#">전시</a>
+								<ul>
+									<li><a href="#">상설전시</a></li>
+									<li><a href="#">기획전시</a></li>
+								</ul>
+							</li>
+							<li>
+								<a href="#">프로그램</a>
+								<ul>
+									<li><a href="#">프로그램 신청</a></li>
+									<li><a href="#">과거 프로그램</a></li>
+									<li><a href="#">자료모음</a></li>
+								</ul>
+							</li>
+							<li>
+								<a href="#">소장자료</a>
+								<ul>
+									<li><a href="#">탐색안내</a></li>
+									<li><a href="#">통합검색</a></li>
+									<li><a href="#">소장품</a></li>
+									<li><a href="#">박물관기록</a></li>
+									<li><a href="#">공예기록</a></li>
+								</ul>
+							</li>
+							<li>
+								<a href="#">어린이박물관</a>
+								<ul>
+									<li><a href="#">소개</a></li>
+									<li><a href="#">관람</a></li>
+									<li><a href="#">프로그램</a></li>
+								</ul>
+							</li>
+							<li>
+								<a href="#">공예도서실</a>
+								<ul>
+									<li><a href="#">도서실안내</a></li>
+									<li><a href="#">도서</a></li>
+									<li><a href="#">데이지파일</a></li>
+								</ul>
+							</li>
+							<li style="display: none;">
+								<a href="#">SeMoCA디지털</a>
+								<ul>
+									<li><a href="#">SeMoCA영상</a></li>
+									<li><a href="#">온라인전시</a></li>
+								</ul>
+							</li>
+							<li style="display: none;">
+								<a href="#">소개</a>
+								<ul>
+									<li><a href="#">박물관 소개</a></li>
+									<li><a href="#">건립부지 역사</a></li>
+									<li><a href="#">조직</a></li>
+									<li><a href="#">소식</a></li>
+									<li><a href="#">기증 및 후원</a></li>
+									<li><a href="#">대관안내</a></li>
+								</ul>
+							</li>
+							<li style="display: none;">
+								<a href="#">학술정보</a>
+								<ul>
+									<li><a href="#">SeMoCA출판</a></li>
+									<li><a href="#">SeMoCA공예지식</a></li>
+									<li><a href="#">조직</a></li>
+									<li><a href="#">소식</a></li>
+									<li><a href="#">기증 및 후원</a></li>
+								</ul>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="footer-wrap">
+				<div class="footer-nav-wrap">
+					<div class="default-wrap">
+						<div class="etc-nav-wrap">
+							<ul class="etc-nav">
+								<li><a href="/etc/user_privacy">개인정보 처리방침</a></li>
+								<li><a href="/etc/user_policy">이용약관</a></li>
+								<li><a href="https://www.seoul.go.kr/helper/copyright.do" target="_blank" title="새창열림">저작권정책</a></li>
+								<li><a href="/etc/user_email">이메일 무단 수집 거부</a></li>
+							</ul>
+						</div>
+						<div class="sns-nav-wrap">
+							<ul class="sns-nav">
+								<li class="icon1"><a href="https://www.youtube.com/channel/UCwDHzivFk1vEq-to7U913Vg" target="_blank" title="새창열림"><span class="ir">유튜브</span></a></li>
+								<li class="icon2"><a href="https://www.instagram.com/seoulmuseumofcraftart/" target="_blank" title="새창열림"><span class="ir">인스타그램</span></a></li>
+								<li class="icon3"><a href="https://blog.naver.com/semoca_official" target="_blank" title="새창열림"><span class="ir">네이버 블로그</span></a></li>
+								<li class="icon4"><a href="https://www.facebook.com/SeoulMuseumofCraftArt/" target="_blank" title="새창열림"><span class="ir">페이스북</span></a></li>
+							</ul>
+							<div class="select-item">
+								<select id="family-site" title="관련사이트 선택">
+									<option selected="selected" value="">관련사이트</option>
+									<option value="https://sema.seoul.go.kr">서울시립미술관</option>
+									<option value="https://museum.seoul.go.kr">서울역사박물관 </option>
+									<option value="https://baekjemuseum.seoul.go.kr">한성백제박물관 </option>
+									<option value="https://culture.seoul.go.kr">서울문화포털 </option>
+									<option value="https://korean.visitseoul.net">서울시관광정보사이트 </option>
+									<option value="https://www.museum.go.kr">국립중앙박물관 </option>
+									<option value="https://www.culture.go.kr">문화체육관광부 문화포털 </option>
+								</select>
+								<button type="button" name="button" onclick="goFamilySite()" class="btn-go" title="새창">Go</button>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="footer-txt-wrap">
+					<div class="default-wrap">
+						<div class="logo-wrap">
+							<span><img src="/images/common/img_footer_logo2.png" alt="서울공예박물관 로고"></span>
+							<span><img src="/images/common/img_footer_logo1.png" alt="SEOUL MY SOUL 로고"></span>
+							<!-- <span><img src="/images/common/img_footer_logo3.png" alt=""></span> -->
+						</div>
+						<div class="txt-wrap">
+							<p class="address">030-61 서울특별시 종로구 율곡로3길 4 (안국동)   대표전화: 02-6450-7000</p>
+							<p class="copyright">© Seoul Museum of Craft Art. ALL RIGHTS RESERVED</p>
+						</div>
+					</div>
+					<div class="default-wrap">
+						<div class="wa"><img src="/images/common/wa.png" alt="과학기술정보통신부 WA(WEB접근성) 품질인증 마크, 웹와치(WebWatch) 2026.07.24 ~ 2027.07.23"></div>
+					</div>
+				</div>
+			</div>
+
+
+
+		</footer><!-- //e:footerWrap -->
+		<!-- <script src="//weblog.eseoul.go.kr/wlo/js/install.js" ></script> -->
+		<script src="/lib/js/weblog_install.js"></script>
+		
+		<script>
+			$(document).ready(function() {
+				$('#footerWrap .sitemap ul li').remove();
+				$('#footerWrap .sitemap ul').append($('#gnbWrap .nav').html());
+				
+				$("body").contextmenu( function() {
+					return false;
+				});
+				
+				$(document).bind('keydown',function(e){ 
+					if ( e.keyCode == 123 /* F12 */){ 
+						e.preventDefault(); 
+						e.returnValue = false; 
+					} 
+				});
+			});
+		</script>
+		
+
+
+
+	</div>
+	<!-- //e:wrap -->
+	<script src="/lib/js/util/snsShare.js?var=20261215071153"></script>
+	<script>
+		// 세션에서 로그인 정보 확인하기
+		var isLogin = (''.trim() != '')? true : false;
+		$( document ).ready(function() {
+			$("#exhibition_poster").on("error", function () {
+				this.onerror = "";
+			    if (libUtil.checkMobile() == true) {
+			    	this.src = "/images/temp/temp_img17_mo.jpg";
+			    } else {
+			    	this.src = "/images/temp/temp_img17.jpg";
+			    }
+			});
+		});
+		
+		function exeDownload(fileId, fileName) {
+			var anchor = document.createElement('a');
+			anchor.href = '/common/exhibition/filedown?idx=' + fileId
+			anchor.target = '_blank';
+			anchor.download = fileName;
+			anchor.click();
+		}
+	
+		function goList() {
+			history.back();
+		}
+		
+		function goRecordView(recordId, iDivCd) {
+			if (iDivCd == 1 || iDivCd == 2) {
+				window.location.href="/search/collection_materials_view/" + recordId;
+			} else {
+				customAlert({title:"알림", message: "연관 자료에 대한 상세정보는 준비 중입니다.", type:"grid1",btn_txt1:"닫기", btn_txt2:""});
+			}
+		}
+		
+		function goAuthorView(authId) {
+			customAlert({title:"알림", message: "연관 자료에 대한 상세정보는 준비 중입니다.", type:"grid1",btn_txt1:"닫기", btn_txt2:""});
+		}
+		
+		function goBookView(bookNo) {
+			customAlert({title:"알림", message: "연관 자료에 대한 상세정보는 준비 중입니다.", type:"grid1",btn_txt1:"닫기", btn_txt2:""});
+		}
+
+		for(let i=0; i < $(".view-info table").length; i++) {
+			let titleArray = ""
+			for(let j=0; j < $(".view-info table").eq(i).find("th").length; j++) {
+				if(j != 0) {
+					titleArray += ", "
+				}
+				titleArray += $(".view-info table").eq(i).find("th").eq(j).text();
+
+			}
+			$(".view-info table").eq(i).find("caption").text(titleArray + "(으)로 구성된 전시 안내 테이블");
+		}
+		setTimeout(function() {
+			var $tabWrap = $('.view-title-wrap');
+
+			if ($tabWrap.length > 0) {
+				var activeText = $tabWrap.find('.fixed-title').find(".lh1").text().trim();
+				var currentTitle = $('title').text();
+
+				$('title').text(activeText + ' < ' + currentTitle);
+			}
+		}, 500)
+
+	</script>
+</body>
+</html>

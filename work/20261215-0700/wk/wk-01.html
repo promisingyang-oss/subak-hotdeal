@@ -1,0 +1,4427 @@
+
+
+
+
+
+
+
+
+
+	
+	
+	
+	
+	
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+	
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Header : APP Agent 경우 메뉴숨김-->
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+	<meta name="HandheldFriendly" content="true" />
+	<meta name="format-detection" content="telephone=no">
+	<meta name="apple-mobile-web-app-capable" content="yes" />
+	<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+	<meta name="Description" content="현대백화점" />
+	<meta name="Keywords" content="현대백화점" />
+	
+	<!-- <meta property="og:image" content="http://www.ehyundai.com/images/webhome/k_logo.png">  -->
+
+	
+	
+		
+		
+		
+			
+			<meta property="og:image" content="http://www.ehyundai.com/images/webhome/k_logo.png">  
+		
+	
+	
+
+
+	<title>진행이벤트 상세 | 현대백화점</title>
+	<link rel="icon" href="/images/mobilehome2/ico_favicon.png">
+
+	<link rel="stylesheet" href="/css/mobilehome2/common/base.css">	
+	
+	
+		
+		
+		
+		
+						
+		
+		
+		
+			<link rel="stylesheet" href="/css/mobilehome2/event.css" />
+		
+		
+				
+		
+		
+		
+		
+		
+		
+				
+		
+	
+	<link rel="stylesheet" href="/css/mobilehome2/store.css" />
+
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+<!-- 	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-150915223-1"></script> -->
+	<!-- <script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'UA-150915223-1');
+	</script> -->
+	
+	<!-- Google Tag Manager -->
+<!-- 	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': 
+ 	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+ 	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+ 	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+ 	})(window,document,'script','dataLayer','GTM-WBMPL2G');</script> -->
+	<!-- End Google Tag Manager -->
+
+	
+	<script src="/js/lib/jquery-1.9.1.min.js"></script>
+	<script src="/js/mobilehome2/modernizr.js"></script>
+	<script src="/js/mobilehome2/detectizr.min.js"></script>
+	<script src="/js/mobilehome2/iscroll.js"></script>
+	<script src="/js/mobilehome2/jquery.bxslider.js"></script>
+	<script src="/js/mobilehome2/submenu.js"></script>
+
+	
+
+	
+		<script src="/js/mobilehome2/ux_common.js?v=202612150715"></script>
+	
+	<script src="/js/lib/jquery-migrate-1.2.1.min.js"></script>
+	<script src="/js/mobilehome2/swipe.min.js"></script>
+	
+	<script src="/js/lib/jquery-ui-1.9.2.js"></script>
+	<script src="/js/lib/jquery.storageapi.js"></script>
+	<script src="/js/lib/jquery.masonry.min.js"></script>
+	<script src="/js/lib/jquery.cookie.js"></script>
+	<script src="/js/lib/jquery.form.js"></script>
+	<script src="/js/lib/jquery.storageapi.js"></script>
+	<script src="/js/lib/jquery.blockUI.js"></script>		
+	<script src="/js/lib/json.js"></script>
+	<script src="/js/lib/makePCookie.js"></script>
+	<script src="/js/lib/scl.min.js"></script>
+	<script src="/js/mobilehome2/jquery.tmpl.js"></script>
+	<script src="/js/mobilehome2/util.js"></script>
+	<script src="/js/mobilehome2/ux.js"></script>
+	<script>
+		const SSOAUTH_URL = {
+			ssoUrl: "https://sso.h-point.co.kr:29865/co/",
+			hpMainUrl: "https://www.h-point.co.kr",
+			host: "www.ehyundai.com",
+			domainPath: "https://www.ehyundai.com",
+		};
+	</script>
+	<script src="/js/webhome2/ssoAuth.js?v=202612150715"></script>
+	
+	
+	<script src="/js/mobilehome2/jquery.rwdImageMaps.min.js"></script>
+	
+	
+	
+	<!-- <script src="/js/mobilehome2/libs/jquery.min.js"></script> -->
+    <script src="/js/mobilehome2/libs/jquery.transit.js"></script>
+    <script src="/js/mobilehome2/vcui.js"></script>
+    <script src="/js/mobilehome2/vcui.common-ui.js"></script>
+    <script src="/js/mobilehome2/hyundai.common.js"></script>
+   
+	<!-- GA 2021 -->
+	<script src="/js/webhome2/gaScript.js?v=202612150715"></script>
+
+	
+<!-- 	<link rel="apple-touch-icon" href="/images/mobilehome2/icon.png" />
+	<link rel="shortcut icon" href="/images/mobilehome2/icon.png" /> -->
+
+
+
+	
+	
+		
+			<script>
+				var ssoLoginId = null;
+				var ssoDevice = "mobile";
+			</script>
+		
+		
+	
+
+
+	
+	
+
+	
+		<script>var isAgentSide = true;</script>
+	
+
+
+	
+	
+	
+	
+	
+</head>
+<body id="mobileBody" class="">
+<!-- ksi 추가 : 하단 공유하기 바 여부 -->
+<div id="wrap" class="has_share_bar">
+<!-- ksi추가 끝 -->
+<!--  네이버 연관 채널 추가 -->
+<!-- Google Tag Manager (noscript) -->
+<!-- <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WBMPL2G" -->
+<!-- height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript> -->
+<!-- End Google Tag Manager (noscript) -->
+<script>
+	$(document).ready(function(){
+		
+		if("" == "Y"){
+			if(confirm("현대백화점에서는 무료음료권, 사은품, 상품권 증정행사 등에 대한 혜택이 SMS 또는 DM 으로 안내되고 있습니다.\n\n고객님은 현재 마케팅활용동의(우편DM 또는 SMS수신여부)가 미동의(또는 미체크)입니다.\n\n 혜택안내를 받고자 하시면, 동의로 변경하셔야 가능합니다. 변경하시겠습니까?")){
+				location.href="/newPortal/card/MC/MC000016_V.do";
+			}else{
+
+			}
+		}
+
+	});
+	//ksi 푸터 하단 고정 공통처리
+	/* $(document).ready(function() {
+		HyundaiCommonUI.setContentsHeight();
+	});
+	$(window).load(function() {
+		HyundaiCommonUI.setContentsHeight();
+	});
+
+	$(document).ajaxSuccess(function() {
+		HyundaiCommonUI.setContentsHeight();
+	});
+
+	$(document).ajaxError(function() {
+		HyundaiCommonUI.setContentsHeight();
+	}); */
+	//ksi 끝
+	
+	//브랜드 검색
+	function searchBrand() {
+		if($('#brandName').val() == '' || $('#brandName').val() == 'undefined'|| $('#brandName').val() == null  ){
+				alert('검색할 브랜드를 입력하세요.');
+				return;
+		}
+
+		var url = '';
+
+		if($('#brandGb').val() == '1')	//백화점
+		{
+			url = '/mobile/branch/DP/searchDepartmentStoreBrand.do';
+		}
+		else if($('#brandGb').val() == '2')	//아울렛
+		{
+			url = '/mobile/branch/DP/searchOutletsBrand.do';
+		}
+		else{	//백화점,아울렛 전체
+			url = '/mobile/branch/DP/searchBrand.do';
+		}
+		$('form[name=brandSearchForm]')
+		.attr('method', 'post')
+		.attr('action', url)
+		.submit();
+	}
+
+	//판교점 브랜드 검색
+	function searchBrandPg() {
+		if($('#brandName').val() == ''){
+			alert('검색할 브랜드를 입력하세요.');
+			return;
+		}
+		$('form[name=brandSearchForm]')
+		.attr('method', 'post')
+		.attr('action', '/mobile/branch/DP/searchBrandPg.do')
+		.submit();
+	}
+</script>
+
+
+<!-- 2016 WA품질인증 수정 -->
+<!-- <p class="skip"><a href="#contentStart">본문 바로가기</a></p> --> <!-- 2022-09-30 웹 접근성 -->
+<!-- //2016 WA품질인증 수정 -->
+
+<!-- 브랜드검색폼 : APP Agent 경우에만 노출-->
+
+
+<!-- <div class="wrapper"> ksi -->
+
+	<!-- Header : APP Agent 경우 메뉴숨김-->
+	
+		
+
+
+
+
+	
+	
+		
+			
+			
+			
+			
+			
+				
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+
+  function historyback(){
+
+    $('.menu_wrap').removeClass('expand');
+
+    window.history.back();
+
+    if ($('.loading-container')){
+      HyundaiCommonUI.hideLoading();
+    }
+
+
+  }
+
+
+  var device = navigator.userAgent.toLowerCase();
+  var iOS = device.match(/(iphone|ipod|ipad)/);
+
+  function setHyundaApp(){
+    if(iOS){
+      appHrefScheme('hdsmobile', 'https://itunes.apple.com/kr/app/hyeondaebaeghwajeom/id393663301?mt=8');
+    }else{
+      appHrefScheme('com.ehyundai.mobile', 'https://play.google.com/store/apps/details?id=com.ehyundai.webkit');
+    }
+  }
+
+  function setHyundaiWallet(){
+    if(iOS){
+      appHrefScheme('hdswallet', 'https://itunes.apple.com/kr/app/hyeondaebaeghwajeom/id1031843830?mt=8');
+    }else{
+      appHrefScheme('com.ehyundai.mcard', 'https://play.google.com/store/apps/details?id=com.ehyundai.mcard');
+    }
+  }
+
+  function setTheHyundai(){
+    if(iOS){
+      appHrefScheme('thehyundai', 'https://itunes.apple.com/kr/app/hyeondaebaeghwajeom/id1067693191?mt=8');
+    }else{
+      appHrefScheme('com.hdmallapp.thehyundai', 'https://play.google.com/store/apps/details?id=com.hdmallapp.thehyundai');
+    }
+  }
+
+  function setHyundaiMoka(){
+    if(iOS){
+      alert('서비스준비중입니다.');
+      //appHrefScheme('hdsmobile', 'https://itunes.apple.com/kr/app/hyeondaebaeghwajeom/id393663301?mt=8');
+    }else{
+      appHrefScheme('com.ehyundai.hmoka', 'https://play.google.com/store/apps/details?id=com.ehyundai.hmoka');
+    }
+  }
+
+
+  function setHyundaHmall(){
+    if(iOS){
+      appHrefScheme('hmallmobile', 'https://itunes.apple.com/kr/app/id870397981?mt=8');
+    }else{
+      appHrefScheme('com.hmallapp', 'https://play.google.com/store/apps/details?id=com.hmallapp');
+    }
+  }
+
+  function setHyundaiEveryOne(){
+    if(iOS){
+      appHrefScheme('everyonIphone', 'https://itunes.apple.com/kr/app/ebeuliontv/id467564273?mt=8');
+    }else{
+      appHrefScheme('com.everyontv', 'https://play.google.com/store/apps/details?id=com.everyontv');
+    }
+  }
+</script>
+
+
+  
+  
+
+
+
+  
+  
+    
+    
+  
+
+
+
+
+
+
+<header id="head" class="sub">
+  <!-- 상단 고정 시 .top 추가 -->
+  <div class="header_wrap">
+    <div>
+      <div class="logo" data-toggle-id="gate_on">
+        <h1>
+          <a href="/mobile/main.do"><span>THE HYUNDAI</span></a>
+        </h1>
+        <button class="ui_toggle_class header_logo_toggle" data-toggle-target="gate_on" data-toggle-name="on"><span data-toggle-text="현대백화점/더현대Hi 닫기">현대백화점/더현대Hi 열기</span></button>
+        <div class="brand_gate">
+          <ul>
+            <li>
+              <a onclick="GA_Event('MO_메인','로고','현대백화점')" href="/mobile/main.do" class="ehyundai" title="현대백화점 연결">현대백화점</a>
+            </li>
+            <li>
+              <a onclick="GA_Event('MO_메인','로고','더현대Hi')" href="https://hi.thehyundai.com" target="_blank" title="새창 열림" class="ehyundai">더현대Hi</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="tit_link">
+        <h2><!-- 제목 --></h2>
+        <a href="#" onClick="historyback();" class="btn_header_back">
+          <span>이전페이지 가기</span>
+        </a>
+      </div>
+    </div>
+    <div>
+      <div class="brand_search">
+        <div class="bubble_wrap">
+          <h2>지점정보 검색</h2>
+        </div>
+        <!-- <a onclick="GA_Event('MO_메뉴','상단_메뉴','지점선택');" href="/mobile/shop/fmList.do" class="btnLayer" id="callMyStore"><span>지점정보 검색 가기</span></a> -->
+        <a onclick="GA_Event('MO_공통', '버튼', '검색');" href="#brandSearch" class="btn_link" data-control="modal"><span>지점정보 검색 가기</span></a>
+      </div>
+      <div class="all_menu">
+        <h2>GLOBAL NAVIGATIONS</h2>
+        <button class="ui_menu_opener" onclick="GA_Event('MO_공통', '버튼', '메뉴');" id="uiMenuOpener"><span>전체메뉴 보기</span></button>
+
+        <!-- 전체메뉴 -->
+        <div class="menu_wrap">
+          <!-- 노출 시 expand 추가 -->
+          <div class="top_menu">
+            <a onclick="GA_Event('MO_메뉴','헤더','홈');" href="/mobile/main.do" class="home"><span>홈화면 가기</span></a>
+
+            <div>
+              
+                
+                
+                
+              
+
+
+              <button onclick="search_modal_show();" class="mb_top_search"><span>검색하기</span></button>
+              <a onclick="GA_Event('MO_메뉴','헤더','닫기');" href="#btnMenu" role="button" class="close ui_menu_closer" id="uiMenuCloser"><span>전체메뉴화면 닫기</span></a>
+            </div>
+          </div>
+
+          
+            
+              <!-- CASE : 로그인 전 -->
+
+              <div class="login_status">
+                <div>
+                  <p><strong>로그인</strong>하고<br>현대백화점을 즐겨보세요!</p>
+                </div>
+                <div>
+                  <div class="btn_wrap">
+                    <a onclick="GA_Event('MO_메뉴', '헤더', '로그인');" href="/newPortal/member/HD/HD001000_M.do?redirect_url=/mobile/main.do" class="abtn"><span>로그인</span></a>
+                  </div>
+                </div>
+              </div> <!-- //CASE : 로그인 전 -->
+            
+            
+          
+
+          <nav class="menu_list">
+            <ul>
+              
+              
+              
+              <li class="on">
+                <!-- 노출 시 on -->
+                <a href="#">지점안내</a>
+                <div class="sub_menu">
+                  
+                  
+            
+              
+              
+            <dl>
+              <dt>더현대</dt>
+              <dd>
+                <ul>
+                  
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_더현대_더현대 서울');" href="https://thehyundaiseoul.ehyundai.com/"  >더현대 서울</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_더현대_더현대 대구');" href="/mobile/branch/DP/branch.do?branchType=10&branchCd=B00146000"  >더현대 대구</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            </ul></dd></dl>
+            
+            
+              
+              
+            <dl>
+              <dt>현대백화점</dt>
+              <dd>
+                <ul>
+                  
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대백화점_압구정본점');" href="/mobile/branch/DP/branch.do?branchType=10&branchCd=B00121000"  >압구정본점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대백화점_무역센터점');" href="/mobile/branch/DP/branch.do?branchType=10&branchCd=B00122000"  >무역센터점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대백화점_천호점');" href="/mobile/branch/DP/branch.do?branchType=10&branchCd=B00126000"  >천호점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대백화점_신촌점');" href="/mobile/branch/DP/branch.do?branchType=10&branchCd=B00127000"  >신촌점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대백화점_미아점');" href="/mobile/branch/DP/branch.do?branchType=10&branchCd=B00141000"  >미아점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대백화점_목동점');" href="/mobile/branch/DP/branch.do?branchType=10&branchCd=B00142000"  >목동점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대백화점_중동점');" href="/mobile/branch/DP/branch.do?branchType=10&branchCd=B00143000"  >중동점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대백화점_킨텍스점');" href="/mobile/branch/DP/branch.do?branchType=10&branchCd=B00145000"  >킨텍스점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대백화점_판교점');" href="/mobile/branch/DP/branch.do?branchType=10&branchCd=B00148000"  >판교점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대백화점_울산점');" href="/mobile/branch/DP/branch.do?branchType=10&branchCd=B00129000"  >울산점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대백화점_충청점');" href="/mobile/branch/DP/branch.do?branchType=10&branchCd=B00147000"  >충청점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            </ul></dd></dl>
+            
+            
+              
+              
+            <dl>
+              <dt>커넥트현대</dt>
+              <dd>
+                <ul>
+                  
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_커넥트현대_커넥트현대 부산');" href="/mobile/branch/DP/branch.do?branchType=10&branchCd=B00124000"  >커넥트현대 부산</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_커넥트현대_커넥트현대 청주');" href="/mobile/branch/DP/branch.do?branchType=10&branchCd=B00179000"  >커넥트현대 청주</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            </ul></dd></dl>
+            
+            
+              
+              
+            <dl>
+              <dt>현대아울렛</dt>
+              <dd>
+                <ul>
+                  
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대아울렛_김포점');" href="/mobile/branch/DP/branch.do?branchType=30&branchCd=B00172000"  >김포점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대아울렛_송도점');" href="/mobile/branch/DP/branch.do?branchType=30&branchCd=B00174000"  >송도점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대아울렛_대전점');" href="/mobile/branch/DP/branch.do?branchType=30&branchCd=B00177000"  >대전점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대아울렛_SPACE 1');" href="/mobile/branch/DP/branch.do?branchType=30&branchCd=B00178000"  >SPACE 1</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대아울렛_동대문점');" href="/mobile/branch/DP/branch.do?branchType=30&branchCd=B00173000"  >동대문점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대아울렛_가산점');" href="/mobile/branch/DP/branch.do?branchType=30&branchCd=B00171000"  >가산점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대아울렛_가든파이브점');" href="/mobile/branch/DP/branch.do?branchType=30&branchCd=B00175000"  >가든파이브점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_현대아울렛_대구점');" href="/mobile/branch/DP/branch.do?branchType=30&branchCd=B00176000"  >대구점</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+                  
+            </ul></dd></dl>
+            
+            
+              
+              
+            <dl>
+              <dt>글로벌</dt>
+              <dd>
+                <ul>
+                  
+                  
+                  
+                  
+            
+                  
+                  <li>
+                    
+                      <a onclick="GA_Event('MO_메뉴', '2DEPTH', '지점안내_글로벌_도쿄 오모테산도');" href="/mobile/branch/DP/branch.do?branchType=20&branchCd=B00189900"  >도쿄 오모테산도</a>
+                    
+                      
+                      
+                      
+                  </li>
+                  
+                  
+        </div>
+        </li>
+        
+        
+        
+        
+          <li>
+            <a href="#" onclick="GA_Event('MO_메뉴', '1DEPTH', '서비스/이벤트');">서비스 ∙ 이벤트</a>
+            <div class="sub_menu">
+              
+              
+              
+              
+              
+              <dl>
+                <dt>VIP 프로그램</dt>
+                <dd>
+                  <ul>
+                    
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_VIP 프로그램_선정 기준');" href="/mobile/card/vip/view_select.do"  >선정 기준</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_VIP 프로그램_VIP 혜택');" href="/mobile/card/vip/view_main.do"  >VIP 혜택</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_VIP 프로그램_마일리지 적립');" href="/mobile/card/vip/view_mileage.do"  >마일리지 적립</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_VIP 프로그램_리워드');" href="/mobile/card/vip/view_reward.do"  >리워드</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+                </ul></dd></dl>
+              
+              
+              
+              
+              <dl>
+                <dt>고객서비스</dt>
+                <dd>
+                  <ul>
+                    
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_고객서비스_고객의 의견');" href="/mobile/newPortal/cs/sub_01_01_02.do"  >고객의 의견</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_고객서비스_자주 하는 질문');" href="/mobile/newPortal/cs/sub_01_01_08.do"  >자주 하는 질문</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_고객서비스_서비스 안내');" href="/mobile/newPortal/cs/sub_01_01_04.do"  >서비스 안내</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_고객서비스_주요 문의처');" href="/mobile/newPortal/cs/sub_01_01_03.do"  >주요 문의처</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_고객서비스_배송 조회');" href="/mobile/hbss/mainWeb.do"  >배송 조회</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_고객서비스_공지사항');" href="/mobile/branch/DP/notice.do?branchType=20"  >공지사항</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_고객서비스_비대면 결제');" href="/mobile/shop/no-contact-pay.do"  >비대면 결제</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_고객서비스_식품 구독');" href="https://hi.thehyundai.com/special/subscription/601046?disPlaySize=10&sort=recommend" class="link" target="_blank" >식품 구독</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+                </ul></dd></dl>
+              
+              
+              
+              
+              <dl>
+                <dt>이벤트</dt>
+                <dd>
+                  <ul>
+                    
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_이벤트_진행 이벤트');" href="/mobile/event/EV/main.do?param=event"  >진행 이벤트</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_이벤트_당첨자 발표');" href="/mobile/event/EV/main.do?param=announced"  >당첨자 발표</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_이벤트_어린이그림그리기대회');" href="/newPortal/EV/EV000005.do"  >어린이그림그리기대회</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+                </ul></dd></dl>
+              
+              
+              
+              
+              <dl>
+                <dt>채널</dt>
+                <dd>
+                  <ul>
+                    
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_채널_해피니스산스 서체 다운로드');" href="https://thehyundaifont.com/" class="link" target="_blank" >해피니스산스 서체 다운로드</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_채널_유튜브');" href="https://www.youtube.com/channel/UCqaSfiTyF72tSdi5TZ-HHmg" class="link" target="_blank" >유튜브</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_채널_인스타그램');" href="https://www.instagram.com/accounts/login/?next=/the_hyundai/" class="link" target="_blank" >인스타그램</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+                </ul></dd></dl>
+              
+              
+              
+              
+              <dl>
+                <dt>콘텐츠</dt>
+                <dd>
+                  <ul>
+                    
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_콘텐츠_Edit Dept');" href="/mobile/newPortal/ST/edList.do"  >Edit Dept</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        
+                          <a onclick="GA_Event('MO_메뉴', '2DEPTH', '서비스∙이벤트_콘텐츠_STYLE H 매거진');" href="http://ebook.ehyundai.com/free9/ecatalog5.php?Dir=4708"  >STYLE H 매거진</a>
+                        
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+            </div>
+          </li>
+        
+        
+        
+        
+          <li>
+            <a href="#">브랜드</a>
+            <div class="sub_menu">
+              
+              
+              
+              
+              
+              <dl>
+                <dt>컨템포러리</dt>
+                <dd>
+                  <ul>
+                    
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        <a onclick="GA_Event('MO_메뉴', '2DEPTH', '브랜드_컨템포러리_PEER');" href="/mobile/shop/fs01.do"  >PEER</a>
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+                </ul></dd></dl>
+              
+              
+              
+              
+              <dl>
+                <dt>해외패션</dt>
+                <dd>
+                  <ul>
+                    
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        <a onclick="GA_Event('MO_메뉴', '2DEPTH', '브랜드_해외패션_오프웍스');" href="/mobile/shop/offWorks.do"  >오프웍스</a>
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        <a onclick="GA_Event('MO_메뉴', '2DEPTH', '브랜드_해외패션_LABELS');" href="/mobile/shop/fs04.do"  >LABELS</a>
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+                </ul></dd></dl>
+              
+              
+              
+              
+              <dl>
+                <dt>뷰티 & 라이프스타일</dt>
+                <dd>
+                  <ul>
+                    
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        <a onclick="GA_Event('MO_메뉴', '2DEPTH', '브랜드_뷰티 & 라이프스타일_Be CLEAN');" href="/mobile/shop/fs03.do"  >Be CLEAN</a>
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        <a onclick="GA_Event('MO_메뉴', '2DEPTH', '브랜드_뷰티 & 라이프스타일_아우구스티누스 바더');" href="/mobile/shop/ab01.do"  >아우구스티누스 바더</a>
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        <a onclick="GA_Event('MO_메뉴', '2DEPTH', '브랜드_뷰티 & 라이프스타일_위펫');" href="/mobile/shop/wp01.do"  >위펫</a>
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        <a onclick="GA_Event('MO_메뉴', '2DEPTH', '브랜드_뷰티 & 라이프스타일_till white');" href="/mobile/shop/fd04.do?tab=about"  >till white</a>
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        <a onclick="GA_Event('MO_메뉴', '2DEPTH', '브랜드_뷰티 & 라이프스타일_Khode');" href="/mobile/shop/kh01.do"  >Khode</a>
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        <a onclick="GA_Event('MO_메뉴', '2DEPTH', '브랜드_뷰티 & 라이프스타일_더현대 기프트');" href="/mobile/shop/tg01.do"  >더현대 기프트</a>
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+                </ul></dd></dl>
+              
+              
+              
+              
+              <dl>
+                <dt>리빙</dt>
+                <dd>
+                  <ul>
+                    
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        <a onclick="GA_Event('MO_메뉴', '2DEPTH', '브랜드_리빙_HBYH');" href="/mobile/shop/lv01.do"  >HBYH</a>
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+                </ul></dd></dl>
+              
+              
+              
+              
+              <dl>
+                <dt>현대식품관</dt>
+                <dd>
+                  <ul>
+                    
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        <a onclick="GA_Event('MO_메뉴', '2DEPTH', '브랜드_현대식품관_명인명촌');" href="/mobile/shop/fd01.do"  >명인명촌</a>
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        <a onclick="GA_Event('MO_메뉴', '2DEPTH', '브랜드_현대식품관_와인웍스');" href="/mobile/shop/fd02.do"  >와인웍스</a>
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+              
+              
+                    
+                    <li>
+                      
+                        <a onclick="GA_Event('MO_메뉴', '2DEPTH', '브랜드_현대식품관_원테이블');" href="/mobile/shop/fd03.do"  >원테이블</a>
+                      
+                        
+                        
+                        
+                    </li>
+                    
+                    
+            </div>
+          </li>
+        
+        
+        
+        <li>
+          <a href="#" onclick="GA_Event('MO_메뉴', '1DEPTH', '문화센터/전시/공연');">문화센터 &#183; 전시 &#183; 공연</a>
+          <div class="sub_menu">
+            <dl>
+              <dt>
+                <!-- <a onclick="GA_Event('MO_메뉴','2DEPTH','문화센터전시공연_CH1985문화센터');" href="/mobile/culture/main.do" title="닫힘">CH1985 &#183; 문화센터</a> -->
+                <a href="/mobile/culture/main.do" title="닫힘">문화센터</a>
+              </dt>
+              <dd>
+                <ul>
+                  <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '문화센터/전시/공연_CH1985');" href="/mobile/culture/ct_01_01.do?ctGubn=CH">CH 1985</a></li>
+                  <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '문화센터/전시/공연_문화센터');" href="/mobile/culture/ct_01_01.do">문화센터</a></li>
+
+                  <!-- [D] 컬처커넥트 -->
+                  <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '문화센터/전시/공연_컬처커넥트');" href="/mobile/culture/ct_01_01.do?ctGubn=CC">컬처커넥트</a></li>
+                  <!-- // 컬처커넥트 -->
+
+                  <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '문화센터/전시/공연_나의 강의실');" href="/mobile/culture/mylecture.do">나의 강의실</a></li>
+                  
+                    <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '문화센터/전시/간편회원_나의_강좌');" href="/mobile/culture/ct_01_04_M.do">간편회원 나의 강좌</a></li>
+                    
+                  
+                  <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '문화센터/전시/공연_장바구니');" href="/mobile/culture/ct_01_02_03_L.do">장바구니</a></li>
+                  <!-- 230228_수정 : URL 수정 -->
+                  <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '문화센터/전시/공연_공식 유튜브');" href="https://youtube.com/@thehyundaiculture" target="_blank" title="새창 열림">공식 유튜브</a></li>
+                  <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '문화센터/전시/공연_공식 인스타그램');" href="https://www.instagram.com/accounts/login/?next=/the_hyundai/" target="_blank" title="새창 열림">공식 인스타그램</a></li>
+                  <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '문화센터/전시/공연_공식 블로그');" href="https://m.blog.naver.com/thehyundaiculture?tab=1" target="_blank" title="새창 열림">공식 블로그</a></li>
+                </ul>
+              </dd>
+            </dl>
+            <dl>
+              <dt>
+                전시 &#183; 공연
+              </dt>
+              <dd>
+                <ul>
+                  <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '문화센터/전시/공연_공간 소개');" href="/mobile/exhibition/event.do">공간 소개</a></li>
+                  <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '문화센터/전시/공연_진행중인 전시');" href="/mobile/exhibition/event.do?bbsCd=210&eventState=POST">진행 중인 전시</a></li>
+                  <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '문화센터/전시/공연_지난 전시');" href="/mobile/exhibition/event.do?bbsCd=210&eventState=END">지난 전시</a></li>
+                  <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '문화센터/전시/아트 협력사 풀 등록 신청');" href="/mobile/exhibition/artVendorRegistration.do">아트 협력사 풀 등록 신청</a></li>
+                </ul>
+              </dd>
+            </dl>
+          </div>
+        </li>
+        
+        
+        
+          <li>
+            <a href="#" onclick="GA_Event('MO_메뉴', '1DEPTH', '카드/상품권/멤버십');">카드 ∙ 상품권 ∙ 멤버십</a>
+            <div class="sub_menu">
+              <dl>
+                <dt>
+                  <a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_현대백화점카드');" href="/mobile/card/VO/main_sub01.do">현대백화점카드</a>
+                </dt>
+                <dd>
+                  <ul>
+                    <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_카드소개/신청');" href="/main/view/AHC/B01/047/cardList.do">카드소개 &#183; 신청</a></li>
+                    <!-- <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_가족카드 신청');" href="/main/view/AHC/B01/034/familyCardRegistInform.do">가족카드 신청</a></li> -->
+                    <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_발급현황 조회');" href="/mobile/card/VO/main.do?menu=6">발급현황 조회</a></li>
+                    <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_카드사용등록');" href="/mobile/card/VO/main.do?menu=7">카드사용등록</a></li>
+                    <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_카드 비밀번호 등록');" href="/mobile/card/VO/main.do?menu=8">카드 비밀번호 등록</a></li>
+                    <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_마이카드');" href="/mobile/card/VO/main.do?menu=1">마이카드</a></li>
+                    <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_특별할인 사용 내역');" href="/newPortal/card/MC/MC000009_V.do">특별할인 사용 내역</a></li>
+                    <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/적립금액·마일리지');" href="/newPortal/card/MC/MC000019_V.do">적립금액·마일리지</a></li>
+                    <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_카드이벤트');" href="/mobile/card/VO/main.do?menu=2">카드 이벤트</a></li>
+
+                    <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_ARS 카드상담');" href="/mobile/card/VO/main.do?menu=3">ARS 카드 상담</a></li>
+                  </ul>
+                </dd>
+              </dl>
+              <dl>
+                <dt>
+                  <a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_상품권');" href="/mobile/event/VC/voucher00.do" 상품권>상품권</a>
+                </dt>
+                <dd>
+                  <ul>
+                    <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_상품권소개');" href="/mobile/event/VC/voucher01.do">상품권 소개</a></li>
+                    <li><a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_구입안내');" href="/mobile/event/VC/voucher01.do?menu=1">구입 안내</a></li>
+                  </ul>
+                </dd>
+              </dl>
+              <a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_주/머니');" href="/myMbshp/view/AMY/C01/006/searchPocketPtc.do">나의 주 &#183; 머니</a>
+              <a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_H.Point 멤버십');" href="/mobile/card/Hpoint/HP000001_V.do">H.Point 멤버십</a>
+              <a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_클럽웨딩');" href="/mobile/newPortal/clubwedding/main_clubwedding.do" title="닫힘">클럽웨딩</a>
+              <a onclick="GA_Event('MO_메뉴', '2DEPTH', '카드/상품권/멤버십_와지트');" href="/newPortal/WZ/intro.do">와지트</a>
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          </li>
+        
+        
+        
+        
+          <li>
+            <a href="#" onclick="GA_Event('MO_메뉴', '1DEPTH', 'ESG경영');">ESG 경영</a>
+            <div class="sub_menu">
+              
+                
+                
+                    
+                    
+                      <dl>
+                        <dt>ESG 경영 체계</dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_ESG 경영 체계_ESG 경영 전략 및 추진 체계');" href="/mobile/campaign/ESG2.do"  >ESG 경영 전략 및 추진 체계</a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_ESG 경영 체계_ESG 평가 정보');" href="/mobile/campaign/ESG3.do"  >ESG 평가 정보</a>
+                              
+                            </li>
+                
+              
+                
+                  </ul></dd></dl>
+                
+                
+                    
+                    
+                      <dl>
+                        <dt>환경</dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_환경_환경경영');" href="/mobile/campaign/ENV1.do"  >환경경영</a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_환경_탄소중립');" href="/mobile/campaign/ENV2.do"  >탄소중립</a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_환경_자원순환');" href="/mobile/campaign/ENV3.do"  >자원순환</a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_환경_그린프렌즈');" href="/mobile/campaign/ENV4.do"  >그린프렌즈</a>
+                              
+                            </li>
+                
+              
+                
+                  </ul></dd></dl>
+                
+                
+                    
+                    
+                      <dl>
+                        <dt>사회</dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_사회_지역사회(CSR) ');" href="/mobile/campaign/csrCommunity.do"  >지역사회(CSR) </a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_사회_안전보건 경영');" href="/mobile/campaign/ESG5.do"  >안전보건 경영</a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_사회_인권 경영 ');" href="/mobile/campaign/ESG6.do"  >인권 경영 </a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_사회_동반성장');" href="/mobile/campaign/ESG7.do"  >동반성장</a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_사회_소비자 권익 보호');" href="/mobile/campaign/ESG8.do"  >소비자 권익 보호</a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_사회_개인정보 보호');" href="/mobile/campaign/ESG9.do"  >개인정보 보호</a>
+                              
+                            </li>
+                
+              
+                
+                  </ul></dd></dl>
+                
+                
+                    
+                    
+                      <dl>
+                        <dt>ESG 정보공시</dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_ESG 정보공시_기업지배구조');" href="/mobile/campaign/ESG1.do"  >기업지배구조</a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_ESG 정보공시_내부규정');" href="/mobile/campaign/ESG4.do"  >내부규정</a>
+                              
+                            </li>
+                
+              
+                
+                  </ul></dd></dl>
+                
+                
+                    
+                    
+                      <dl>
+                        <dt>ESG 보고서</dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_ESG 보고서_지속가능경영보고서');" href="/mobile/campaign/RPT1.do"  >지속가능경영보고서</a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_ESG 보고서_기후변화대응보고서');" href="/mobile/campaign/RPT3.do"  >기후변화대응보고서</a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+                            <li>
+                              
+                                <a onclick="GA_Event('MO_메뉴', '2DEPTH', 'ESG경영_ESG 보고서_TCFD보고서');" href="/mobile/campaign/RPT2.do"  >TCFD보고서</a>
+                              
+                            </li>
+                
+              
+            </div>
+          </li>
+        
+        <!-- 투자정보 시작 -->
+        
+        
+        
+        
+        
+          <li>
+            <a href="#" onclick="GA_Event('MO_메뉴', '1DEPTH', '투자정보');">투자정보</a>
+            <div class="sub_menu">
+              <dl>
+              
+                
+                
+                
+
+                
+                  
+                  
+                  
+                  
+                    <dt class="gnb_financials_lvl4">경영정보</dt>
+                    <dd>
+                      <dl>
+                
+                
+                
+              
+                
+                
+                
+
+                
+                
+                  
+                  
+                        <dt class="gnb_financials_lvl5">
+                          
+                            
+                            이사회
+                          
+                        </dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                
+                
+                
+
+                
+                
+                
+                            <li>
+                              
+                                <a style="margin-left: 20px;" onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_이사회_이사회 구성');" href="/mobile/newPortal/FN/FN000009.do"  >이사회 구성</a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+
+                
+                
+                
+                            <li>
+                              
+                                <a style="margin-left: 20px;" onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_이사회_이사회 주요 활동');" href="/mobile/newPortal/FN/FN000009.do?menu=1"  >이사회 주요 활동</a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+
+                
+                
+                
+                            <li>
+                              
+                                <a style="margin-left: 20px;" onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_이사회_위원회');" href="/mobile/newPortal/FN/FN000009.do?menu=2"  >위원회</a>
+                              
+                            </li>
+                
+              
+                 <!-- > 5 -->
+                  </ul></dd>
+                
+                
+                
+
+                
+                
+                  
+                  
+                        <dt class="gnb_financials_lvl5">
+                          
+                            
+                              <a onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_경영정보_주주정보');" href="/mobile/newPortal/FN/FN000009.do?menu=3"  >주주정보</a>
+                            
+                            
+                          
+                        </dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                 <!-- > 5 -->
+                  </ul></dd>
+                
+                
+                
+
+                
+                
+                  
+                  
+                        <dt class="gnb_financials_lvl5">
+                          
+                            
+                              <a onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_경영정보_주주총회');" href="/mobile/newPortal/FN/FN000009.do?menu=4"  >주주총회</a>
+                            
+                            
+                          
+                        </dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                
+                 <!-- 5 > 4 -->
+                  </ul></dd>
+                
+                 <!-- 4 > 4 -->
+                  </dl></dd>
+                
+
+                
+                  
+                  
+                  
+                  
+                    <dt class="gnb_financials_lvl4">재무정보</dt>
+                    <dd>
+                      <dl>
+                
+                
+                
+              
+                
+                
+                
+
+                
+                
+                  
+                  
+                        <dt class="gnb_financials_lvl5">
+                          
+                            
+                            요약재무정보
+                          
+                        </dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                
+                
+                
+
+                
+                
+                
+                            <li>
+                              
+                                <a style="margin-left: 20px;" onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_요약재무정보_재무 하이라이트');" href="/mobile/newPortal/FN/FN000001.do"  >재무 하이라이트</a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+
+                
+                
+                
+                            <li>
+                              
+                                <a style="margin-left: 20px;" onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_요약재무정보_손익계산서');" href="/mobile/newPortal/FN/FN000001.do?menu=1"  >손익계산서</a>
+                              
+                            </li>
+                
+              
+                
+                
+                
+
+                
+                
+                
+                            <li>
+                              
+                                <a style="margin-left: 20px;" onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_요약재무정보_대차대조표');" href="/mobile/newPortal/FN/FN000001.do?menu=2"  >대차대조표</a>
+                              
+                            </li>
+                
+              
+                 <!-- > 5 -->
+                  </ul></dd>
+                
+                
+                
+
+                
+                
+                  
+                  
+                        <dt class="gnb_financials_lvl5">
+                          
+                            
+                              <a onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_재무정보_신용등급');" href="/mobile/newPortal/FN/FN000001.do?menu=3"  >신용등급</a>
+                            
+                            
+                          
+                        </dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                
+                 <!-- 5 > 4 -->
+                  </ul></dd>
+                
+                 <!-- 4 > 4 -->
+                  </dl></dd>
+                
+
+                
+                  
+                  
+                  
+                  
+                    <dt class="gnb_financials_lvl4">주가정보</dt>
+                    <dd>
+                      <dl>
+                
+                
+                
+              
+                
+                
+                
+
+                
+                
+                  
+                  
+                        <dt class="gnb_financials_lvl5">
+                          
+                            
+                              <a onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_주가정보_주가정보');" href="https://finance.naver.com/item/main.nhn?code=069960#" class="link" target="_blank" >주가정보</a>
+                            
+                            
+                          
+                        </dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                 <!-- > 5 -->
+                  </ul></dd>
+                
+                
+                
+
+                
+                
+                  
+                  
+                        <dt class="gnb_financials_lvl5">
+                          
+                            
+                              <a onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_주가정보_배당정보');" href="/mobile/newPortal/FN/FN000016.do"  >배당정보</a>
+                            
+                            
+                          
+                        </dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                
+                 <!-- 5 > 4 -->
+                  </ul></dd>
+                
+                 <!-- 4 > 4 -->
+                  </dl></dd>
+                
+
+                
+                  
+                  
+                  
+                  
+                    <dt class="gnb_financials_lvl4">공시 · 공고</dt>
+                    <dd>
+                      <dl>
+                
+                
+                
+              
+                
+                
+                
+
+                
+                
+                  
+                  
+                        <dt class="gnb_financials_lvl5">
+                          
+                            
+                              <a onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_공시 · 공고_공시정보');" href="/mobile/newPortal/FN/FN000013.do"  >공시정보</a>
+                            
+                            
+                          
+                        </dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                 <!-- > 5 -->
+                  </ul></dd>
+                
+                
+                
+
+                
+                
+                  
+                  
+                        <dt class="gnb_financials_lvl5">
+                          
+                            
+                              <a onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_공시 · 공고_공고사항');" href="/mobile/newPortal/FN/FN000013.do?menu=1"  >공고사항</a>
+                            
+                            
+                          
+                        </dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                
+                 <!-- 5 > 4 -->
+                  </ul></dd>
+                
+                 <!-- 4 > 4 -->
+                  </dl></dd>
+                
+
+                
+                  
+                  
+                  
+                  
+                    <dt class="gnb_financials_lvl4">IR</dt>
+                    <dd>
+                      <dl>
+                
+                
+                
+              
+                
+                
+                
+
+                
+                
+                  
+                  
+                        <dt class="gnb_financials_lvl5">
+                          
+                            
+                              <a onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_IR_IR 자료실');" href="/mobile/newPortal/FN/FN000017.do?menu=1"  >IR 자료실</a>
+                            
+                            
+                          
+                        </dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                 <!-- > 5 -->
+                  </ul></dd>
+                
+                
+                
+
+                
+                
+                  
+                  
+                        <dt class="gnb_financials_lvl5">
+                          
+                            
+                              <a onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_IR_IR FAQ');" href="/mobile/newPortal/FN/FN000017.do?menu=2"  >IR FAQ</a>
+                            
+                            
+                          
+                        </dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                 <!-- > 5 -->
+                  </ul></dd>
+                
+                
+                
+
+                
+                
+                  
+                  
+                        <dt class="gnb_financials_lvl5">
+                          
+                            
+                              <a onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_IR_IR 미팅 예약');" href="/mobile/newPortal/FN/FN000017.do" class="link" target="_blank" >IR 미팅 예약</a>
+                            
+                            
+                          
+                        </dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+                 <!-- > 5 -->
+                  </ul></dd>
+                
+                
+                
+
+                
+                
+                  
+                  
+                        <dt class="gnb_financials_lvl5">
+                          
+                            
+                              <a onclick="GA_Event('MO_메뉴', '2DEPTH', '투자정보_IR_IR Contact');" href="/mobile/newPortal/FN/FN000017.do?menu=3"  >IR Contact</a>
+                            
+                            
+                          
+                        </dt>
+                        <dd>
+                          <ul>
+                
+                
+              
+              
+              
+              </dl>
+            </div>
+          </li>
+        
+        <!-- 투자정보 끝 -->
+        <li>
+          <a onclick="GA_Event('MO_메뉴', '1DEPTH', '현대백화점 그룹');" href="https://www.ehyundai.com/newPortal/group/MAIN.do" target="_blank" title="새창 열림">현대백화점 그룹</a>
+        </li>
+        </ul>
+        </nav>
+        <div class="family_app ">
+          <!-- 확장 시 open 추가  -->
+          <div class="head">
+            <!-- <p>현대백화점 패밀리 앱</p>
+            <a onclick="GA_Event('MO_메뉴','상단_메뉴','패밀리 앱');" href="/mobile/service.do"><span>바로가기 모음 펼치기</span></a> -->
+            <div><!-- 20250414 웹접근성 수정 : 태그 변경 -->
+              <p>현대백화점 패밀리 앱</p>
+              <a href="#none" role="button" aria-label="바로가기 모음 펼치기"><!-- 20250414 웹접근성 수정 -->
+                <span><i>바로가기 모음 펼치기</i></span>
+              </a><!-- 20250414 웹접근성 수정 -->
+            </div>
+          </div>
+          <div class="conts" tabindex="-1" role="region" aria-label="패밀리 앱 바로가기 목록"><!-- 20250414 웹접근성 수정 -->
+            <dl>
+              <dt>모바일 앱 바로가기</dt>
+              <dd>
+                <ul>
+                  <li>
+                    <a href="http://www.ehyundai.com/app/index.html" onclick="GA_Event('MO_메뉴', '푸터_패밀리앱', '현대백화점');" target="_blank" title="새창 열림">
+                      <object type="image/svg+xml" data="/images/mobilehome2/ico_hdd.svg"></object>
+                      <p>현대백화점</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="http://www.h-point.co.kr/cma/invite.nhd?appScheme=main" onclick="GA_Event('MO_메뉴', '푸터_패밀리앱', 'H.Point');" target="_blank" title="새창 열림">
+                      <object type="image/svg+xml" data="/images/mobilehome2/ico_hpt.svg"></object>
+                      <p>H.Point</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a onclick="setTheHyundai(); GA_Event('MO_메뉴', '푸터_패밀리앱', '더현대Hi');" target="_blank" title="새창 열림">
+                      <img src="/images/mobilehome2/thehyundaihi_1024_round.png" width="48" height="48">
+                      <p>더현대Hi</p>
+                    </a>
+                  </li>
+                  
+                  <li>
+                    <a onclick="setHyundaHmall(); GA_Event('MO_메뉴', '푸터_패밀리앱', 'H.mall');" target="_blank" title="새창 열림">
+                      <object type="image/svg+xml" data="/images/mobilehome2/ico_hdm.svg"></object>
+                      <p>H.mall</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a onclick="setHyundaiMoka(); GA_Event('MO_메뉴', '푸터_패밀리앱', 'MOKA');" target="_blank" title="새창 열림">
+                      <object type="image/svg+xml" data="/images/mobilehome2/ico_moka.svg"></object>
+                      <p>MOKA</p>
+                    </a>
+                  </li>
+                  <li></li>
+                  <li></li>
+                </ul>
+              </dd>
+            </dl>
+            <dl>
+              <dt>SNS 채널 바로가기</dt>
+              <dd>
+                <ul>
+                  <li>
+                    <a href="http://pf.kakao.com/_LixbYh" target="_blank" title="새창 열림" onclick="GA_Event('MO_메뉴', '푸터_패밀리앱', '현대백화점 플러스친구');">
+                      <object type="image/svg+xml" data="/images/mobilehome2/ico_kakao.svg"></object>
+                      <p>현대백화점 <br>플러스친구</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://m.youtube.com/channel/UCqaSfiTyF72tSdi5TZ-HHmg" target="_blank" title="새창 열림" onclick="GA_Event('MO_메뉴', '푸터_패밀리앱', '현대백화점 유튜브');">
+                      <object type="image/svg+xml" data="/images/mobilehome2/ico_hddtv.svg"></object>
+                      <p>현대백화점 유튜브</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.instagram.com/the_hyundai/" target="_blank" title="새창 열림" onclick="GA_Event('MO_메뉴', '푸터_패밀리앱', '인스타그램');">
+                      <object type="image/svg+xml" data="/images/mobilehome2/ico_insta.svg"></object>
+                      <p>인스타그램</p>
+                    </a>
+                  </li>
+                  
+
+
+
+
+
+
+                  
+                </ul>
+              </dd>
+            </dl>
+          </div>
+        </div>
+      </div> <!-- //전체메뉴 -->
+    </div>
+  </div>
+  </div>
+
+  <article id="brandSearch" class="lay_pop pull ">
+    <div class="lay_wrap">
+      <div class="lay_tit">
+        <h1><span>검색</span></h1>
+      </div>
+      <div class="lay_conts search">
+        <div class="head_wrap">
+          <div class="condition">
+            <div class="input_wrap search_type">
+
+
+              <form id="layoutBrandSearhForm" name="layoutBrandSearhForm" action="/mobile/search/search.do" method="get">
+                <!-- <div class="sel">
+                  <select class="ui_selectbox sel_item" id="code" name="code" data-title="지점선택">
+                      <option value="" selected>전체 지점</option>
+                      <option value='B00140000'>더현대 서울점</option>
+                      <option value='B00146000'>더현대 대구점</option>
+                      <option value='B00121000'>압구정본점</option>
+                      <option value='B00122000'>무역센터점</option>
+                      <option value='B00126000'>천호점</option>
+                      <option value='B00127000'>신촌점    </option>
+                      <option value='B00141000'>미아점    </option>
+                      <option value='B00142000'>목동점    </option>
+                      <option value='B00143000'>중동점    </option>
+                      <option value='B00145000'>킨텍스점  </option>
+                      <option value='B00149000'>디큐브시티</option>
+                      <option value='B00148000'>판교점    </option>
+                      <option value='B00124000'>부산점    </option>
+                      <option value='B00129000'>울산점    </option>
+                      <option value='B00125000'>울산동구점</option>
+                      <option value='B00147000'>충청점    </option>
+                      <option value='B00172000'>현대프리미엄아울렛 김포점  </option>
+                      <option value='B00174000'>현대프리미엄아울렛 송도점  </option>
+                      <option value='B00177000'>현대프리미엄아울렛 대전점  </option>
+                      <option value='B00178000'>현대프리미엄아울렛 SPACE 1</option>
+                      <option value='B00171000'>현대시티아울렛 가산점     </option>
+                      <option value='B00173000'>현대시티아울렛 동대문점    </option>
+                      <option value='B00175000'>현대시티몰 가든파이브점    </option>
+                      <option value='B00176000'>현대시티아울렛 대구점     </option>
+                  </select>
+                </div> -->
+                <a href="#storeModal" class="sel" data-control="modal" id="codeStoreName"><span>전체지점</span></a>
+                <input type="hidden" id="code2"  name="code" value="">
+
+                <article id="storeModal" class="lay_pop pull ">
+                  <div class="lay_wrap">
+                    <div class="lay_tit">
+                      <h1><span>지점 변경</span></h1>
+                    </div>
+
+                    <div class="lay_tabs">
+                      <ul class="change_branch_tabs ui_anchor_btns">
+                        <li class="on">
+                          <a href="#anc01"><span>전체</span></a>
+                        </li>
+                        <li>
+                          <a href="#anc02"><span>더현대</span></a>
+                        </li>
+                        <li>
+                          <a href="#anc03"><span>현대백화점</span></a>
+                        </li>
+                        <li>
+                          <a href="#anc04"><span>커넥트현대 부산</span></a><!-- 2025-02-21 : 부산 추가 -->
+                        </li>
+                        <li>
+                          <a href="#anc05"><span>현대아울렛</span></a>
+                        </li>
+                      </ul>
+                    </div> <!-- //[D] .lay_conts가 스크롤이 생기지 않을시 DOM 제거 -->
+
+                    <div class="lay_conts ui_anchor_wrap" data-scroll-active="true">
+                      <div class="change_branch">
+                        <h2 class="branch_tit" id="anc01">전체</h2>
+                        <ul class="branch_list">
+                          <li class="pull">
+                            <!-- .pull : 아이템 확장 -->
+                            <input type="radio" name="rdo02" id="rdo02_01" class="radio" value="" checked>
+                            <label for="rdo02_01">전체 지점</label>
+                          </li>
+                        </ul>
+
+                        <h2 class="branch_tit" id="anc02">더현대</h2>
+                        <ul class="branch_list">
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_02" class="radio" value="B00140000">
+                            <label for="rdo02_02">더현대 서울</label>
+                          </li>
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_03" class="radio" value="B00146000">
+                            <label for="rdo02_03">더현대 대구</label>
+                          </li>
+                        </ul>
+                        <h2 class="branch_tit" id="anc03">현대백화점</h2>
+                        <ul class="branch_list">
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_04" class="radio" value="B00121000">
+                            <label for="rdo02_04">압구정본점</label>
+                          </li>
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_05" class="radio" value="B00122000">
+                            <label for="rdo02_05">무역센터점</label>
+                          </li>
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_06" class="radio" value="B00126000">
+                            <label for="rdo02_06">천호점</label>
+                          </li>
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_07" class="radio" value="B00127000">
+                            <label for="rdo02_07">신촌점</label>
+                          </li>
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_08" class="radio" value="B00141000">
+                            <label for="rdo02_08">미아점</label>
+                          </li>
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_09" class="radio" value="B00142000">
+                            <label for="rdo02_09">목동점</label>
+                          </li>
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_10" class="radio" value="B00143000">
+                            <label for="rdo02_10">중동점</label>
+                          </li>
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_11" class="radio" value="B00145000">
+                            <label for="rdo02_11">킨텍스점</label>
+                          </li>
+
+
+
+
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_13" class="radio" value="B00148000">
+                            <label for="rdo02_13">판교점</label>
+                          </li>
+                          
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_15" class="radio" value="B00129000">
+                            <label for="rdo02_15">울산점</label>
+                          </li>
+                          
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_17" class="radio" value="B00147000">
+                            <label for="rdo02_17">충청점</label>
+                          </li>
+                        </ul>
+                        <h2 class="branch_tit" id="anc04">커넥트현대</h2>
+                        <ul class="branch_list">
+                          <li>
+                            <input type="radio" name="rdo02" id="connect_props_01" class="radio" value="B00124000">
+                            <label for="connect_props_01">커넥트현대 부산</label><!-- 2025-02-18 : 부산 추가 -->
+                          </li>
+                          <!-- 2025-05-12 : 추가 -->
+                          <li>
+                            <input type="radio" name="rdo02" id="connect_props_02" class="radio" value="B00179000">
+                            <label for="connect_props_02">커넥트현대 청주</label> 
+                          </li>
+                          <!--// 2025-05-12 : 추가 -->
+                        </ul>
+                        <h2 class="branch_tit" id="anc05">현대아울렛</h2>
+                        <ul class="branch_list">
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_18" class="radio" value="B00172000">
+                            <label for="rdo02_18">김포점</label>
+                          </li>
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_19" class="radio" value="B00174000">
+                            <label for="rdo02_19">송도점</label>
+                          </li>
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_20" class="radio" value="B00177000">
+                            <label for="rdo02_20">대전점</label>
+                          </li>
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_21" class="radio" value="B00178000">
+                            <label for="rdo02_21">SPACE1</label>
+                          </li>
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_22" class="radio" value="B00171000">
+                            <label for="rdo02_22">동대문점</label>
+                          </li>
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_23" class="radio" value="B00173000">
+                            <label for="rdo02_23">가산점</label>
+                          </li>
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_24" class="radio" value="B00175000">
+                            <label for="rdo02_24">가든파이브점</label>
+                          </li>
+                          <li>
+                            <input type="radio" name="rdo02" id="rdo02_25" class="radio" value="B00176000">
+                            <label for="rdo02_25">대구점</label>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="lay_bot_btns">
+                      <button type="button" class="btn" onclick="goBranchSearch();"><span>완료</span></button>
+                    </div>
+                    <div class="close">
+                      <button class="ui_modal_close"><span>팝업닫기</span></button>
+                    </div>
+                  </div>
+                </article>
+
+
+
+                <div class="input">
+                  <input type="text" class="ui_del_input" id="layout-wrtStoreName" name="searchWord" placeholder="검색어를 입력해주세요." title="검색어 입력창" value="" required="required">
+                  <button class="del ui_del_button"><span>검색어 삭제하기</span></button>
+                  <div class="auto_complete">
+                    <!-- <ul>
+                      <li>
+                        <a href="" class="on">더 일마</a>
+                      </li>
+                      <li>
+                        <a href="">더 일마</a>
+                      </li>
+                      <li>
+                        <a href="">더 일마</a>
+                      </li>
+                      <li>
+                        <a href="">더 일마</a>
+                      </li>
+                      <li>
+                        <a href="">더 일마</a>
+                      </li>
+                    </ul> -->
+                  </div>
+                  <label for="keyword" class="hidden"></label>
+                  <button class="search" ><span>검색하기</span></button>
+                </div>
+              </form>
+
+            </div>
+          </div>
+          <div class="keyword popular">
+            <dl>
+              <dt>인기검색어</dt>
+              <dd id="popular_searches">
+                <!-- <ul>
+                  <li><a href="">자라</a></li>
+                  <li><a href="">어그</a></li>
+                  <li><a href="">폴로</a></li>
+                  <li><a href="">나이키</a></li>
+                  <li><a href="">더현대서울</a></li>
+                </ul> -->
+              </dd>
+            </dl>
+          </div>
+        </div>
+
+      </div>
+      <div class="close">
+        <button class="ui_modal_close"><span>팝업닫기</span></button>
+      </div>
+    </div>
+  </article>
+
+</header>
+
+<!-- // side menu -->
+
+<!-- st 다이퀘스트 - 결과페이지에서 검색페이지로 넘어왔을 때 지점코드 st -->
+<input type="hidden" id="searchVOCode" value="">
+
+<script>
+  function search_modal_show(){
+    $('#brandSearch').vcModal();
+  }
+
+  /** 엔터 키 검색 **/
+  $(document).on('keydown', 'input[id=layout-wrtStoreName]', function(key) {
+    if (key.keyCode == 13) {
+      if($('#layout-wrtStoreName').val() == ""){
+        //alert("검색어를 입력해주세요");
+        return false;
+      }
+      _goSearch();
+    }
+  });
+
+  /** 파라미터 폼 전송 **/
+  _goSearch = function(){
+    var word = $("#layout-wrtStoreName").val();
+    var code = $("#code2").val();
+    window.location.href = "/mobile/search/search.do?searchWord="+word+"&code="+code;
+  }
+
+  /** 자동완성 **/
+  $(document).on("keyup", "#layout-wrtStoreName", function() {
+    _getAutoComplete(this.value);
+  });
+
+  /** 검색어 입력 후 지점변경 시 자동완성 a태그 url 지점코드 변경 **/
+  $(document).on("click", "#layout-wrtStoreName", function() {
+    _getAutoComplete(this.value);
+  });
+
+  /** 자동완성 요청 **/
+  _getAutoComplete = function(value){
+    $.ajax({
+      type	: 'get',
+      dataType : 'json',
+      url		: '/mobile/search/autoComplete.do',
+      data	: "autoCompleteWord="+value,
+      success:function(data){
+
+        var currentCode = $("#code").val();
+        $("ul").remove("#autoComplete");
+        var autoCompleteWords = "";
+
+        if(JSON.parse(data).length > 0){
+          $(".auto_complete").append("<ul id='autoComplete'>");
+
+          $.each(JSON.parse(data), function(key, value) {
+
+            //console.log(value);
+            //console.log("value.notag==>"+value.notag);
+            //console.log("value.tag==>"+value.tag);
+
+
+            var currentCode = $('#code2').val();
+            if(currentCode == 'undefined') currentCode = "";
+
+            var hotKeywordFunction = "onclick=_selectWord('"+currentCode+"','"+value.notag+"')";
+
+            autoCompleteWords += "<li>" +
+                "<a href='/mobile/search/search.do?code="+currentCode+"&searchWord="+value.notag+"'>"+value.tag+"</a>" +
+                "</li>";
+          });
+          $('.auto_complete').children("#autoComplete").append(autoCompleteWords);
+          $('.auto_complete').children("#autoComplete").css("display", "block");
+
+          console.log(autoCompleteWords);
+
+          if (autoCompleteWords === ''){
+            $(".auto_complete").hide();
+          }else{
+            $(".auto_complete").show();
+          }
+        }else{
+          $(".auto_complete").hide();
+        }
+      }
+    });
+  }
+
+  /** 자동완성 입력창 포커스 **/
+  $(document).on('click', function(event) {
+    if($(event.target).is("#layout-wrtStoreName")){
+      $("#autoComplete").show();
+
+    }else if($(event.target).hasClass("autoCompleteLi")){
+      $("#autoComplete").show();
+
+    }else{
+      $(".auto_complete").hide();
+      $("#autoComplete").hide();
+    }
+  });
+
+  /** 인기검색어 **/
+
+  $(function() {
+
+    hotKeywordAjax();
+
+  });
+
+  _selectWord = function(code, word){
+    window.location.href = "/mobile/search/search.do?searchWord="+word+"&code="+code;
+  }
+
+  function goBranchSearch(){
+
+    var branch = $('input:radio[name="rdo02"]:checked').val();
+    var branch_id = $('input:radio[name="rdo02"]:checked').attr("id");
+    var branch_text = $("label[for='"+branch_id+"']").text();
+    console.log(branch);
+    if (branch == '' || typeof branch == 'undefined') branch = 'B00140000';
+    $("#code").val(branch);
+    $("#code2").val(branch);
+    $("#codeStoreName").html("<span>"+branch_text+"</span>");
+    $("#storeModal").vcModal('close');
+
+    hotKeywordAjax();
+
+
+  }
+
+  function hotKeywordAjax(){
+
+    $.ajax({
+      type	: 'get',
+      dataType : 'json',
+      url		: '/mobile/search/hotKeyword.do',
+      success:function(data){
+        //console.log("hotKeyword.do");
+        //console.log(data);
+        $("ul").remove("#hotKeyword");
+        var hotKeywords = "";
+        var currentCode = $('#code2').val();
+        if(currentCode == 'undefined') currentCode = "";
+
+        var hotKeywords = "";
+        $("#popular_searches").append("<ul id='hotKeyword'>");
+        $.each(JSON.parse(data), function(key, value) {
+
+          var hotKeywordFunction = "onclick=_selectWord('"+currentCode+"','"+value.hotKeyword+"')";
+          hotKeywords += "<li>" +
+              "<a href='javascript:void(0)'"+hotKeywordFunction+">"+value.hotKeyword+"</a>" +
+              "</li>";
+
+          //console.log(hotKeywords);
+
+        });
+        $("#hotKeyword").append(hotKeywords);
+      }
+    });
+
+
+  }
+
+</script>
+
+<!-- ed 다이퀘스트 - 결과페이지에서 검색페이지로 넘어왔을 때 지점코드 ed -->
+
+<!-- <script src="/js/mobilehome2/search.js"></script> -->
+			
+		
+	
+
+
+	
+
+	<!-- <div id="content-body"> ksi-->
+
+		<!-- Body -->
+		
+
+
+<link rel="stylesheet" type="text/css" href="/css/mobilehome2/contents.css" />
+<link rel="stylesheet" type="text/css" href="/css/mobilehome2/layout.css">
+<link rel="stylesheet" type="text/css" href="/css/mobilehome2/global.css">
+<link rel="stylesheet" type="text/css" href="/css/jquery-ui-1.9.2.css">
+<link rel="stylesheet" type="text/css" href="/css/mobilehome2/swiper.min.css"> <!-- //AS_IS -->
+
+<meta name="title" content="[현대백화점] Christmas in Newyork City" />
+
+<script src="/js/mobilehome/social/kakao.link.js"></script>
+<script src="//developers.kakao.com/sdk/js/kakao.min.js"></script>
+<script src="/js/mobilehome/social/kakao.common.js"></script>
+<script type="text/javascript">
+
+$(document).ready(function() {
+	//하단 공유하기 바 보이도록
+	$('#shareBar').css({'display' : ''});
+	
+	//푸터 하단 고정
+	//HyundaiCommonUI.setContentsHeight();
+	
+	
+	
+	$('#mobileBody').addClass('controller share nav');
+	fn_sns.title = '[현대백화점] Christmas in Newyork City';
+	
+	
+	fn_sns.image = "http://www.ehyundai.com/attachfiles/event/5cf8706e7f8e4f24919f80a06455ec1f.png";
+	
+	//이전글
+	$('#footer_btn-prev').click(function(){
+		
+			
+			
+				eventDetail('36857', 'B0349900');
+			
+        
+	});
+	//다음글
+	$('#footer_btn-next').click(function(){
+		
+			
+			
+				eventDetail('37197', 'B0349900');
+			
+		
+	});
+	
+}); 
+
+
+
+$(function(){
+	/* 이벤트 참여 */
+ 	$('#eventAdd').click(function(){
+
+ 		if("3" == "2") {
+			alert("종료된 이벤트입니다.");
+			return false;
+		}
+ 		
+ 		
+			
+				if(confirm("로그인 후 이용가능합니다.")){
+	 				redirecturl ='/mobile/event/EV/detail.do?eventNo='+37057+'%26eventCd%3DB0349900';
+					login.mobile(redirecturl);
+				}
+			
+			
+   
+	});  
+});
+
+
+</script>
+
+	<!-- header -->
+	
+	<!-- //header -->
+
+	<!-- content -->
+	
+	<!-- //content -->
+	
+	
+	<section id="contents" class="ev">
+        <h2>진행 이벤트 상세 본문</h2>
+        <div class="conts container">
+          <div class="min">
+            <div class="ev_sub">
+
+              <!-- [D] .ev_sub 자식에 오직 .event_detail_wrap 만 존재해야 합니다. -->
+              <div class="event_detail_wrap">
+
+                <!-- AS_IS -->
+                <article class="container hdEvent">
+                  <div class="cont-bbsView noPadding">
+                    
+                    <div class="event-container">
+                      <div class="relative-box">
+                        
+		            		
+		            		
+		            			<!-- 관리자 -->
+
+        <style>
+          .container.hdEvent {
+            padding-left: 0;
+            padding-right: 0;
+          }
+          .cont-bbsView div {
+            margin-left: 0 !important;
+          }
+          .event_container {
+            position: relative;
+          }
+          .event_container img {
+            width: 100%;
+            vertical-align: top;
+          }
+          .event_container .event_section {
+            position: relative;
+          }
+          .event_container .event_hidden {
+            overflow: hidden !important;
+            display: inline-block !important;
+            position: absolute !important;
+            top: 0 !important;
+            left: 0 !important;
+            z-index: -1 !important;
+            width: 1px !important;
+            height: 1px !important;
+            margin: 0 !important;
+            border: 0 !important;
+            font-size: 1px !important;
+            line-height: 1px !important;
+            clip: rect(1px, 1px, 1px, 1px);
+            clip-path: inset(50%);
+          }
+          .event_container .event_button {
+            display: block;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            height: 100%;
+          }
+          .event_container .event_video {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            height: auto !important;
+            transform: translateX(-50%);
+            aspect-ratio: 305/176;
+            background: #000;
+          }
+          .event_container .event_video video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+          .event_container .event_video_btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 19.672%;
+            padding: 0;
+            border: 0;
+            background: none;
+            transform: translate(-50%, -50%);
+            cursor: pointer;
+          }
+          .event_container .event_video_btn img {
+            display: block;
+            width: 100%;
+          }
+          .event_container .event_deco {
+            position: absolute;
+            z-index: 1;
+            pointer-events: none;
+          }
+          .event_tab_list {
+            position: sticky;
+            top: 48px;
+            left: 0;
+            z-index: 100;
+            width: 100%;
+            background: url('https://www.ehyundai.com/images/event_images/20261026_christmas/christmas_mobile_tab.jpg') no-repeat 0 0;
+            background-size: 100% auto;
+            aspect-ratio: 125/24;
+          }
+          .event_tab_list.event-tab-1 {
+            background-position: 0 0;
+          }
+          .event_tab_list.event-tab-2 {
+            background-position: 0 33.333%;
+          }
+          .event_tab_list.event-tab-3 {
+            background-position: 0 66.667%;
+          }
+          .event_tab_list.event-tab-4 {
+            background-position: 0 100%;
+          }
+          .event_tab_list ul {
+            display: flex;
+            height: 100%;
+          }
+          .event_tab_list li {
+            flex: 1;
+          }
+          .event_tab_list a {
+            display: block;
+            height: 100%;
+          }
+          .event_tab_panel {
+            display: none;
+          }
+        </style>
+
+        <div class="event_container">
+          <div class="event_section">
+            <img src="https://www.ehyundai.com/images/event_images/20261026_christmas/christmas_mobile_01.jpg" alt="" aria-hidden="true">
+
+            <div class="event_hidden">
+              <h2>Christmas in New York City</h2>
+              <em>2026.11.1(일) ~ 12.31(목)</em>
+              <p>
+                잠들지 않는 뉴욕의 크리스마스. 모두에게 선물을 전하고 싶은 산타는 길고양이들과 함께 도시 곳곳을 누비기 시작합니다. 설렘과 따뜻한 기적이 가득한 현대백화점의 크리스마스로 여러분을
+                초대합니다.
+              </p>
+            </div>
+
+            <div class="event_video" style="top: 52.995% !important; width: 81.333% !important">
+              <video width="100%" height="100%" muted="" playsinline="" controls="">
+                <source src="https://img.ehyundai.com/attachfiles/ehyundai/20261026_christmas/christmas_video.mp4" type="video/mp4">
+              </video>
+              <button type="button" class="event_video_btn"><img src="https://www.ehyundai.com/images/event_images/20261026_christmas/mo_btn_play.png" alt="영상 재생"></button>
+            </div>
+            <img class="event_deco" style="top: 50.716% !important; left: 6.8% !important; width: 85.733% !important" src="https://www.ehyundai.com/images/event_images/20261026_christmas/christmas_mobile_deco.png" alt="" aria-hidden="true">
+          </div>
+
+          <div class="ui_tab event_tab">
+            <div class="event_tab_list">
+              <ul>
+                <li class="on">
+                  <a href="#event-tab-1">
+                    <span class="event_hidden">2026 H Village</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#event-tab-2">
+                    <span class="event_hidden">New York Christmas Market</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#event-tab-3">
+                    <span class="event_hidden">Special Events</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#event-tab-4">
+                    <span class="event_hidden">Gift &amp; Beverage</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="tab_conts event_tab_content">
+              <!-- tab 01 -->
+              <div id="event-tab-1" class="event_tab_panel">
+                <div class="event_section">
+                  <img src="https://www.ehyundai.com/images/event_images/20261026_christmas/christmas_mobile_tab_01_v3.jpg" alt="" aria-hidden="true">
+
+                  <div class="event_hidden">
+                    <p>KOREA GRAND FESTIVAL</p>
+                    <h2>2026년, 현대백화점의 특별한 크리스마스 빌리지로 초대합니다.</h2>
+                    <p>* 세부 일정은 점별 상황에 따라 변경될 수 있으며, 일부 점포는 사전 예약 또는 현장 웨이팅 후 이용 가능합니다. 자세한 내용은 해당 점포로 문의 바랍니다.</p>
+                    <ul>
+                      <li>압구정 본점 11.1 (일) ~</li>
+                      <li>무역센터점 10.27 (화) ~</li>
+                      <li>천호점 11.4 (수) ~</li>
+                      <li>신촌점 10.31 (토) ~</li>
+                      <li>미아점 11.6 (금) ~</li>
+                      <li>목동점 10.30 (금) ~</li>
+                      <li>중동점 11.6 (금) ~</li>
+                      <li>킨텍스점 10.30 (금) ~</li>
+                      <li>판교점 10.30 (금) ~</li>
+                      <li>더현대 서울 11.10 (화) ~</li>
+                      <li>더현대 대구 11.6 (금) ~</li>
+                      <li>울산점 11.6 (금) ~</li>
+                      <li>충청점 10.29 (목) ~</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- tab 02 -->
+              <div id="event-tab-2" class="event_tab_panel">
+                <div class="event_section">
+                  <img src="https://www.ehyundai.com/images/event_images/20261026_christmas/christmas_mobile_tab_02_v8.jpg" alt="" aria-hidden="true">
+
+                  <div class="event_hidden">
+                    <h2>Christmas in New York City</h2>
+                    <p>잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.</p>
+                    <p>
+                      뉴욕 요크빌의 거리에서 영감을 받아, 더현대 서울만의 크리스마스 마켓을 선보입니다. 1985년 뉴욕을 배경으로 브라운스톤 건물과 뉴스스탠드, 옐로캡이 오가는 거리에는 산타와
+                      길고양이들이 펼치는 유쾌한 겨울 이야기가 이어집니다.
+                    </p>
+                    <p>
+                      개성 넘치는 상점과 골목을 거닐며 뉴욕의 일상을 만나고, 보고 듣고 느끼는 다양한 경험을 통해 크리스마스의 설렘을 오감으로 즐겨보세요. 반짝이는 뉴욕의 겨울 풍경 속에서 특별한 추억이
+                      시작됩니다
+                    </p>
+                    <div>
+                      <em>MARKET 01</em>
+                      <h3>NYC SOUVENIR SHOP</h3>
+                      <p>THE HYUNDAI Gift</p>
+                      <p>더현대 기프트 WITH 아스티에 드 빌라트. 아스티에드 빌라트의 반짝이는 오너먼트와 홀리데이 오브제로 마음을 담아, 잊지 못할 크리스마스를 선물해보세요.</p>
+                      <ul>
+                        <li>크리스마스 오너먼트 20,000~50,000원</li>
+                        <li>고양이 인센스 홀더 260,000원</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <em>MARKET 02</em>
+                      <h3>YORKVILLE DELI</h3>
+                      <p>VEZZLY 신선하게 건강하게 정성스럽게</p>
+                      <p>특별한 날일수록 좋은 재료로, 더욱 정성스럽게. 베즐리가 정성껏 준비한 디저트와 케이크로 따뜻한 크리스마스의 순간을 선물해보세요.</p>
+                      <ul>
+                        <li>뉴욕 스타일 케이크 29,000원</li>
+                        <li>크로넛 3종 각 5,500원</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <em>MARKET 03</em>
+                      <h3>CANDY &amp; CHOCOLATE SHOP</h3>
+                      <p>See's CANDIES</p>
+                      <p>100년 넘게 이어온 달콤한 Mary See’s 레시피로 더욱 따뜻하게. 씨즈 캔디가 선사하는 특별한 달콤함으로 크리스마스의 설렘을 나눠보세요.</p>
+                      <ul>
+                        <li>토피에츠 캔 (454g) 80,750원</li>
+                        <li>롤리팝 혼합12 (238g) 49,400원</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <em>MARKET 04</em>
+                      <h3>PURE GOLD BAR</h3>
+                      <p>STELLA ARTOIS PURE GOLD</p>
+                      <p>크리스마스 무드를 완성하는 한 잔, 스텔라 아르투아 퓨어 골드와 함께 연말을 더욱 특별하게 만들어보세요.</p>
+                      <p>*경고: 지나친 음주는 뇌졸중, 기억력 손상이나 치매를 유발합니다. 임신 중 음주는 기형아 출생 위험을 높입니다.</p>
+                    </div>
+                    <div>
+                      <em>MARKET 05</em>
+                      <h3>DEAR H</h3>
+                      <p>HBYH</p>
+                      <p>Dear, 특별한 당신소중한 사람을 위한 HBYH의 크리스마스 선물로 따뜻하고 반짝이는 연말을 만들어보세요</p>
+                      <ul>
+                        <li>안나니나 리본 트리토퍼 36,000원</li>
+                        <li>뮐러 인센스 목각 인형 50,000원</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <em>MARKET 06</em>
+                      <h3>RECORDS &amp; TAPES</h3>
+                      <p>Vinyl.</p>
+                      <p>한국에서 가장 조용한 핫플, “바이닐” LP가 전하는 아날로그 감성으로 크리스마스를 더욱 특별하게 완성해보세요.</p>
+                      <ul>
+                        <li>미스터리 바이닐 16,900원 (* 오프라인 日 100장 한정)</li>
+                        <li>데논 헤드셋 / 테이블 220,000원~</li>
+                      </ul>
+                      <em>더현대Hi x 바이닐 Special EVENT</em>
+                      <h4>Vinyl과 함께하는 가장 특별한 크리스마스</h4>
+                      <p>
+                        더현대Hi 에서 준비한 프리미엄 좌석 예약 / Rare Vinyl 옥션·래플 이벤트와 온라인 턴테이블 구매 고객 대상 크리스마스 느낌 가득한 LP 3종 중 1종 증정 혜택까지! 크리스마스
+                        빌리지에서만 만날 수 있는 특별한 LP 경험을 만나보세요.
+                      </p>
+                      <p>*자세한 내용은 이벤트 페이지를 참고 바랍니다.</p>
+                      <ul>
+                        <li>VINYL PREMIUM LISTENING LOUNGE 2 PERSONS · 60 MINUTES 더 깊게 듣는 한 시간</li>
+                        <li>VINYL RARE COLLECTION AUCTION JANNABI · 전설 DARK YELLOW / 2019</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <em>MARKET 07</em>
+                      <h3>THE CHELSEA ART GALLERY</h3>
+                      <p>소중한 가족일수록 더욱 특별하게. 전 세계 감각적인 펫 라이프스타일 브랜드 하운드팟이 함께하는, 반려동물 초상화 아트로 따뜻한 크리스마스 추억을 남겨보세요.</p>
+                      <h4>펫 라이브 드로잉</h4>
+                      <p>세계적으로 사랑받는 아티스트의 시선으로 만나는 우리 아이의 특별한 순간. 세상에 하나뿐인 초상화로 크리스마스의 따뜻한 추억을 간직해보세요.</p>
+                      <p>* 작가 사정에 따라 일부 변경 또는 취소 될 수 있습니다.</p>
+                      <ul>
+                        <li>ZAC CRAWFORD 11.10(화) ~ 11.23(월)</li>
+                        <li>ANDREA CACERES 11.25(수) ~ 12.8(화)</li>
+                        <li>JEFF Yeung 12.11(금) ~ 12.27(일)</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <a href="https://hi.thehyundai.com/contents/775961" class="event_button" target="_blank" rel="noopener" title="새창 열림" style="top: 77.741%; width: 60%; height: 0.635%">
+                    <span class="event_hidden">이벤트 자세히 보기</span>
+                  </a>
+
+                  <a href="https://hi.thehyundai.com/contents/778478" class="event_button" target="_blank" rel="noopener" title="새창 열림" style="top: 97.713%; width: 60%; height: 0.635%">
+                    <span class="event_hidden">반려 동물 드로잉 예약하기</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- tab 03 -->
+              <div id="event-tab-3" class="event_tab_panel">
+                <div class="event_section">
+                  <img src="https://www.ehyundai.com/images/event_images/20261026_christmas/christmas_mobile_tab_03_v4.jpg" alt="" aria-hidden="true">
+
+                  <div class="event_hidden">
+                    <h2>Special Events</h2>
+                    <div>
+                      <em>EVENT 01</em>
+                      <h3>GIFT FROM THE STARS</h3>
+                      <p>기간 11.1(일) ~ 12.31(목)</p>
+                      <p>
+                        별들은 말합니다. 누군가에게 따뜻한 취향을, 누군가에게는 설레는 경험을, 누군가에게는 오래 기억될 순간을 선물하라고요. AI 헤이디가 알려주는 크리스마스 별자리로 나를 꼭 닮은
+                        선물을 찾아보고, 설렘을 소중한 사람과 나눠보세요.
+                      </p>
+                    </div>
+
+                    <div>
+                      <em>EVENT 02</em>
+                      <h3>THE NEW YORK STAMP TOUR</h3>
+                      <p>11.13(금) OPEN</p>
+                      <p>
+                        AI 헤이디와 함께 걷는 나만의 뉴욕 거리 점마다 다른 뉴욕의 거리와 콘텐츠, 헤이디 스탬프로 차곡차곡 걸어보세요. 모든 스탬프를 모으는 순간, 설렘 가득한 크리스마스 여행의 리워드가
+                        기다립니다.
+                      </p>
+                      <p>참여하기</p>
+                    </div>
+
+                    <div>
+                      <em>EVENT 03</em>
+                      <h3>Holiday Events</h3>
+                      <p>*12월 이벤트는 추후 공개됩니다.</p>
+                      <ul>
+                        <li>
+                          <h4>키즈 발레 공연</h4>
+                          <p>10주간의 연습으로 완성된 아이들의 발레 작품이 크리스마스 무대 위에서 펼쳐집니다. 배움의 기쁨과 성취의 감동이 담긴 특별한 크리스마스 공연을 만나보세요.</p>
+                          <ul>
+                            <li>더현대 서울 12.12(토)</li>
+                            <li>무역센터점 12.13(일)</li>
+                            <li>판교점 12.19(토)</li>
+                            <li>목동점 12.20(일)</li>
+                          </ul>
+                        </li>
+                        <li>
+                          <h4>거리의 고양이 악사</h4>
+                          <p>뉴욕의 길고양이 악사들이 선사하는 유쾌한 연주로 크리스마스 거리의 활기를 더합니다.</p>
+                          <ul>
+                            <li>더현대 서울 11.14(토), 11.21(토), 11.28(토)</li>
+                          </ul>
+                        </li>
+                        <li>
+                          <h4>캐롤 미니 음악회</h4>
+                          <p>따뜻한 캐럴 선율과 함께 크리스마스의 설렘을 나누는 미니 음악회가 펼쳐집니다.</p>
+                          <ul>
+                            <li>더현대 대구 11.14(토), 11.21(토)</li>
+                          </ul>
+                        </li>
+                      </ul>
+                      <p>※ 본 이벤트는 당사 사정에 따라 사전 고지 없이 변경 및 취소될 수 있으며, 자세한 사항은 점별 문의 바랍니다.</p>
+                    </div>
+                  </div>
+
+                  <a href="https://hi.thehyundai.com/heydi?initUtterance=별자리로+알아보는+크리스마스+추천" class="event_button" target="_blank" rel="noopener" title="새창 열림" style="top: 18.102%; width: 60%; height: 1.412%">
+                    <span class="event_hidden">별자리 선물 추천받기</span>
+                  </a>
+
+                  <a href="https://link.ehyundai.com/PaXJ/osy4uefa" class="event_button" target="_blank" rel="noopener" title="새창 열림" style="top: 35.131%; width: 60%; height: 1.412%">
+                    <span class="event_hidden">참여하기</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- tab 04 -->
+              <div id="event-tab-4" class="event_tab_panel">
+                <div class="event_section">
+                  <img src="https://www.ehyundai.com/images/event_images/20261026_christmas/christmas_mobile_tab_04_v3.jpg" alt="" aria-hidden="true">
+
+                  <div class="event_hidden">
+                    <em>THE HYUNDAI Selection</em>
+                    <h2>크리스마스를 더욱 특별하게 할 현대백화점의 특별한 기프트</h2>
+                    <p>장소 현대백화점 전 점 사은데스크</p>
+                    <ul>
+                      <li>1st GIFT 당일 20만 이상 구매 고객께 로파서울 룸슬리퍼 (2켤레) 를 드립니다. 10.30(금) ~ 소진 시 (* 현대백화점 Exclusive)</li>
+                      <li>2nd GIFT 당일 20만 이상 구매 고객께 오리고 플리스 블랭킷을 드립니다. 11.13(금) ~ 소진 시 (* 현대백화점 Exclusive)</li>
+                      <li>3rd GIFT 당일 20만 이상 구매 고객께 아티슈슈 고양이 인형을 드립니다. 11.27(금) ~ 소진 시</li>
+                      <li>4th GIFT 당일 30만 이상 구매 고객께 빌레로이앤보흐 토이딜라이트 샐러드 접시를 드립니다. 12.11(금) ~ 소진 시 (*랜덤 1종)</li>
+                    </ul>
+                    <ul>
+                      <li>※ 해당 제품 증정용으로 본 매장에서 교환 불가합니다.</li>
+                      <li>※ 당일 구매 본인 영수증에 한하며, 타 사은행사와 중복 참여 불가합니다.</li>
+                      <li>※ 한정수량으로 소진 시 조기 종료될 수 있습니다.</li>
+                      <li>※ 카드+현금+상품권 및 브랜드 합산 가능합니다.</li>
+                      <li>※ 일부 브랜드는 구매 금액의 50% 인정 또는 제외될 수 있으며, 자세한 지급 기준은 점별 사은데스크로 문의 바랍니다.</li>
+                    </ul>
+                    <h2>달콤한 크리스마스, 현대백화점에서 드립니다.</h2>
+                    <p>현대백화점 APP 또는 H.POINT APP 쿠폰함에서 보유하신 CAF？ H 음료 쿠폰을 직원에게 제시해주세요.</p>
+                    <p>장소 현대백화점 전 점 카페H</p>
+                    <ul>
+                      <li>그린애플시나몬티 10.30(금) ~ 11.30(월)</li>
+                      <li>홀리데이 뱅쇼 12.1(화) ~ 12.31(목)</li>
+                    </ul>
+                    <p>※ 점포별 한정 수량으로 조기 소진될 수 있으며, 소진 시 다른 음료로 대체 증정됩니다.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <script src="https://www.ehyundai.com/js/mobilehome2/event/common.js"></script>
+
+        <script>
+          $('.event_video_btn').on('click', function () {
+            $(this).siblings('video').get(0).play();
+          });
+          $('.event_video video').on('play', function () {
+            $(this).siblings('.event_video_btn').hide();
+          });
+          $('.event_video video').on('ended', function () {
+            $(this).siblings('.event_video_btn').show();
+          });
+        </script>
+
+        <script>
+          (function () {
+            var m = /^#event-tab-([1-4])$/.exec(window.location.hash);
+            if (!m) {
+              return;
+            }
+            var tries = 0;
+            var run = function () {
+              var a = $('.event_tab_list a[href="#event-tab-' + m[1] + '"]').get(0);
+              if (!a) {
+                return;
+              }
+              if (!$(a).closest('.ui_tab').data('ui_tab') && tries < 100) {
+                tries += 1;
+                setTimeout(run, 50);
+                return;
+              }
+              a.click();
+            };
+            if (document.readyState === 'complete') {
+              run();
+            } else {
+              $(window).on('load', run);
+            }
+          })();
+        </script>
+
+        <script type="application/ld+json">
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Organization",
+                "@id": "https://hi.thehyundai.com/#organization",
+                "name": "더현대Hi",
+                "legalName": "(주)현대백화점",
+                "founder": [
+                  { "@type": "Person", "name": "정지선" },
+                  { "@type": "Person", "name": "정지영" }
+                ],
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "서울시 강남구 테헤란로98길 12",
+                  "addressCountry": "KR"
+                },
+                "taxID": "211-87-21455",
+                "telephone": "1588-3650"
+              },
+              {
+                "@type": "WebPage",
+                "@id": "#webpage",
+                "name": "Christmas in New York City",
+                "description": "잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.",
+                "inLanguage": "ko",
+                "publisher": { "@id": "https://hi.thehyundai.com/#organization" },
+                "mainEntity": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#christmas-event",
+                "name": "Christmas in New York City",
+                "description": "잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.",
+                "startDate": "2026-11-01",
+                "endDate": "2026-12-31",
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "location": [
+                  { "@id": "#store-apgujeong" },
+                  { "@id": "#store-trade-center" },
+                  { "@id": "#store-cheonho" },
+                  { "@id": "#store-sinchon" },
+                  { "@id": "#store-mia" },
+                  { "@id": "#store-mokdong" },
+                  { "@id": "#store-jungdong" },
+                  { "@id": "#store-kintex" },
+                  { "@id": "#store-pangyo" },
+                  { "@id": "#store-the-hyundai-seoul" },
+                  { "@id": "#store-the-hyundai-daegu" },
+                  { "@id": "#store-ulsan" },
+                  { "@id": "#store-chungcheong" }
+                ],
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "subEvent": [
+                  { "@id": "#village-apgujeong" },
+                  { "@id": "#village-trade-center" },
+                  { "@id": "#village-cheonho" },
+                  { "@id": "#village-sinchon" },
+                  { "@id": "#village-mia" },
+                  { "@id": "#village-mokdong" },
+                  { "@id": "#village-jungdong" },
+                  { "@id": "#village-kintex" },
+                  { "@id": "#village-pangyo" },
+                  { "@id": "#village-the-hyundai-seoul" },
+                  { "@id": "#village-the-hyundai-daegu" },
+                  { "@id": "#village-ulsan" },
+                  { "@id": "#village-chungcheong" },
+                  { "@id": "#event-1" },
+                  { "@id": "#event-2" },
+                  { "@id": "#event-3" },
+                  { "@id": "#event-4" },
+                  { "@id": "#event-5" }
+                ]
+              },
+              {
+                "@type": "Event",
+                "@id": "#village-apgujeong",
+                "name": "크리스마스 빌리지 - 현대백화점 압구정 본점",
+                "description": "잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.",
+                "startDate": "2026-11-01",
+                "endDate": "2026-12-31",
+                "location": { "@id": "#store-apgujeong" },
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#village-trade-center",
+                "name": "크리스마스 빌리지 - 현대백화점 무역센터점",
+                "description": "잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.",
+                "startDate": "2026-10-27",
+                "endDate": "2026-12-31",
+                "location": { "@id": "#store-trade-center" },
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#village-cheonho",
+                "name": "크리스마스 빌리지 - 현대백화점 천호점",
+                "description": "잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.",
+                "startDate": "2026-11-04",
+                "endDate": "2026-12-31",
+                "location": { "@id": "#store-cheonho" },
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#village-sinchon",
+                "name": "크리스마스 빌리지 - 현대백화점 신촌점",
+                "description": "잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.",
+                "startDate": "2026-10-31",
+                "endDate": "2026-12-31",
+                "location": { "@id": "#store-sinchon" },
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#village-mia",
+                "name": "크리스마스 빌리지 - 현대백화점 미아점",
+                "description": "잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.",
+                "startDate": "2026-11-06",
+                "endDate": "2026-12-31",
+                "location": { "@id": "#store-mia" },
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#village-mokdong",
+                "name": "크리스마스 빌리지 - 현대백화점 목동점",
+                "description": "잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.",
+                "startDate": "2026-10-30",
+                "endDate": "2026-12-31",
+                "location": { "@id": "#store-mokdong" },
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#village-jungdong",
+                "name": "크리스마스 빌리지 - 현대백화점 중동점",
+                "description": "잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.",
+                "startDate": "2026-11-06",
+                "endDate": "2026-12-31",
+                "location": { "@id": "#store-jungdong" },
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#village-kintex",
+                "name": "크리스마스 빌리지 - 현대백화점 킨텍스점",
+                "description": "잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.",
+                "startDate": "2026-10-30",
+                "endDate": "2026-12-31",
+                "location": { "@id": "#store-kintex" },
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#village-pangyo",
+                "name": "크리스마스 빌리지 - 현대백화점 판교점",
+                "description": "잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.",
+                "startDate": "2026-10-30",
+                "endDate": "2026-12-31",
+                "location": { "@id": "#store-pangyo" },
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#village-the-hyundai-seoul",
+                "name": "크리스마스 빌리지 - 더현대 서울",
+                "description": "잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.",
+                "startDate": "2026-11-10",
+                "endDate": "2026-12-31",
+                "location": { "@id": "#store-the-hyundai-seoul" },
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#village-the-hyundai-daegu",
+                "name": "크리스마스 빌리지 - 더현대 대구",
+                "description": "잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.",
+                "startDate": "2026-11-06",
+                "endDate": "2026-12-31",
+                "location": { "@id": "#store-the-hyundai-daegu" },
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#village-ulsan",
+                "name": "크리스마스 빌리지 - 현대백화점 울산점",
+                "description": "잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.",
+                "startDate": "2026-11-06",
+                "endDate": "2026-12-31",
+                "location": { "@id": "#store-ulsan" },
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#village-chungcheong",
+                "name": "크리스마스 빌리지 - 현대백화점 충청점",
+                "description": "잠들지 않는 뉴욕의 크리스마스, 그 가장 설레는 거리로 여러분을 초대합니다.",
+                "startDate": "2026-10-29",
+                "endDate": "2026-12-31",
+                "location": { "@id": "#store-chungcheong" },
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#event-1",
+                "name": "GIFT FROM THE STARS",
+                "description": "별들은 말합니다. 누군가에게 따뜻한 취향을, 누군가에게는 설레는 경험을, 누군가에게는 오래 기억될 순간을 선물하라고요. AI 헤이디가 알려주는 크리스마스 별자리로 나를 꼭 닮은 선물을 찾아보고, 설렘을 소중한 사람과 나눠보세요.",
+                "startDate": "2026-11-01",
+                "endDate": "2026-12-31",
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#event-2",
+                "name": "THE NEW YORK STAMP TOUR",
+                "description": "AI 헤이디와 함께 걷는 나만의 뉴욕 거리 점마다 다른 뉴욕의 거리와 콘텐츠, 헤이디 스탬프로 차곡차곡 걸어보세요. 모든 스탬프를 모으는 순간, 설렘 가득한 크리스마스 여행의 리워드가 기다립니다.",
+                "startDate": "2026-11-13",
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#event-3",
+                "name": "펫 라이브 드로잉 - ZAC CRAWFORD",
+                "description": "세계적으로 사랑받는 아티스트의 시선으로 만나는 우리 아이의 특별한 순간. 세상에 하나뿐인 초상화로 크리스마스의 따뜻한 추억을 간직해보세요.",
+                "startDate": "2026-11-10",
+                "endDate": "2026-11-23",
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" },
+                "performer": { "@type": "Person", "name": "ZAC CRAWFORD" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#event-4",
+                "name": "펫 라이브 드로잉 - ANDREA CACERES",
+                "description": "세계적으로 사랑받는 아티스트의 시선으로 만나는 우리 아이의 특별한 순간. 세상에 하나뿐인 초상화로 크리스마스의 따뜻한 추억을 간직해보세요.",
+                "startDate": "2026-11-25",
+                "endDate": "2026-12-08",
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" },
+                "performer": { "@type": "Person", "name": "ANDREA CACERES" }
+              },
+              {
+                "@type": "Event",
+                "@id": "#event-5",
+                "name": "펫 라이브 드로잉 - JEFF Yeung",
+                "description": "세계적으로 사랑받는 아티스트의 시선으로 만나는 우리 아이의 특별한 순간. 세상에 하나뿐인 초상화로 크리스마스의 따뜻한 추억을 간직해보세요.",
+                "startDate": "2026-12-11",
+                "endDate": "2026-12-27",
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "organizer": { "@id": "https://hi.thehyundai.com/#organization" },
+                "superEvent": { "@id": "#christmas-event" },
+                "performer": { "@type": "Person", "name": "JEFF Yeung" }
+              },
+              {
+                "@type": "DepartmentStore",
+                "@id": "#store-apgujeong",
+                "name": "현대백화점 압구정본점",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "서울특별시 강남구 압구정로 165",
+                  "addressCountry": "KR"
+                },
+                "parentOrganization": { "@id": "https://hi.thehyundai.com/#organization" }
+              },
+              {
+                "@type": "DepartmentStore",
+                "@id": "#store-trade-center",
+                "name": "현대백화점 무역센터점",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "서울특별시 강남구 테헤란로 517",
+                  "addressCountry": "KR"
+                },
+                "parentOrganization": { "@id": "https://hi.thehyundai.com/#organization" }
+              },
+              {
+                "@type": "DepartmentStore",
+                "@id": "#store-cheonho",
+                "name": "현대백화점 천호점",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "서울특별시 강동구 천호대로 1005",
+                  "addressCountry": "KR"
+                },
+                "parentOrganization": { "@id": "https://hi.thehyundai.com/#organization" }
+              },
+              {
+                "@type": "DepartmentStore",
+                "@id": "#store-sinchon",
+                "name": "현대백화점 신촌점",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "서울특별시 서대문구 신촌로 83",
+                  "addressCountry": "KR"
+                },
+                "parentOrganization": { "@id": "https://hi.thehyundai.com/#organization" }
+              },
+              {
+                "@type": "DepartmentStore",
+                "@id": "#store-mia",
+                "name": "현대백화점 미아점",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "서울특별시 성북구 동소문로 315",
+                  "addressCountry": "KR"
+                },
+                "parentOrganization": { "@id": "https://hi.thehyundai.com/#organization" }
+              },
+              {
+                "@type": "DepartmentStore",
+                "@id": "#store-mokdong",
+                "name": "현대백화점 목동점",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "서울특별시 양천구 목동동로 257",
+                  "addressCountry": "KR"
+                },
+                "parentOrganization": { "@id": "https://hi.thehyundai.com/#organization" }
+              },
+              {
+                "@type": "DepartmentStore",
+                "@id": "#store-jungdong",
+                "name": "현대백화점 중동점",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "경기도 부천시 원미구 길주로 180",
+                  "addressCountry": "KR"
+                },
+                "parentOrganization": { "@id": "https://hi.thehyundai.com/#organization" }
+              },
+              {
+                "@type": "DepartmentStore",
+                "@id": "#store-kintex",
+                "name": "현대백화점 킨텍스점",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "경기도 고양시 일산서구 호수로 817",
+                  "addressCountry": "KR"
+                },
+                "parentOrganization": { "@id": "https://hi.thehyundai.com/#organization" }
+              },
+              {
+                "@type": "DepartmentStore",
+                "@id": "#store-pangyo",
+                "name": "현대백화점 판교점",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "경기도 성남시 분당구 판교역로146번길 20",
+                  "addressCountry": "KR"
+                },
+                "parentOrganization": { "@id": "https://hi.thehyundai.com/#organization" }
+              },
+              {
+                "@type": "DepartmentStore",
+                "@id": "#store-the-hyundai-seoul",
+                "name": "더현대 서울",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "서울특별시 영등포구 여의대로 108",
+                  "addressCountry": "KR"
+                },
+                "parentOrganization": { "@id": "https://hi.thehyundai.com/#organization" }
+              },
+              {
+                "@type": "DepartmentStore",
+                "@id": "#store-the-hyundai-daegu",
+                "name": "더현대 대구",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "대구광역시 중구 달구벌대로 2077",
+                  "addressCountry": "KR"
+                },
+                "parentOrganization": { "@id": "https://hi.thehyundai.com/#organization" }
+              },
+              {
+                "@type": "DepartmentStore",
+                "@id": "#store-ulsan",
+                "name": "현대백화점 울산점",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "울산광역시 남구 삼산로 261",
+                  "addressCountry": "KR"
+                },
+                "parentOrganization": { "@id": "https://hi.thehyundai.com/#organization" }
+              },
+              {
+                "@type": "DepartmentStore",
+                "@id": "#store-chungcheong",
+                "name": "현대백화점 충청점",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "충청북도 청주시 흥덕구 직지대로 308",
+                  "addressCountry": "KR"
+                },
+                "parentOrganization": { "@id": "https://hi.thehyundai.com/#organization" }
+              },
+              {
+                "@type": "ItemList",
+                "@id": "#market-list",
+                "name": "New York Christmas Market",
+                "numberOfItems": 7,
+                "itemListOrder": "https://schema.org/ItemListOrderAscending",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "NYC SOUVENIR SHOP",
+                    "description": "더현대 기프트 WITH 아스티에 드 빌라트. 아스티에드 빌라트의 반짝이는 오너먼트와 홀리데이 오브제로 마음을 담아, 잊지 못할 크리스마스를 선물해보세요.",
+                    "item": { "@type": "Brand", "name": "THE HYUNDAI Gift" }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "YORKVILLE DELI",
+                    "description": "특별한 날일수록 좋은 재료로, 더욱 정성스럽게. 베즐리가 정성껏 준비한 디저트와 케이크로 따뜻한 크리스마스의 순간을 선물해보세요.",
+                    "item": { "@type": "Brand", "name": "VEZZLY" }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "CANDY & CHOCOLATE SHOP",
+                    "description": "100년 넘게 이어온 달콤한 Mary See's 레시피로 더욱 따뜻하게. 씨즈 캔디가 선사하는 특별한 달콤함으로 크리스마스의 설렘을 나눠보세요.",
+                    "item": { "@type": "Brand", "name": "See's Candies" }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "PURE GOLD BAR",
+                    "description": "크리스마스 무드를 완성하는 한 잔, 스텔라 아르투아 퓨어 골드와 함께 연말을 더욱 특별하게 만들어보세요.",
+                    "item": { "@type": "Brand", "name": "Stella Artois" }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 5,
+                    "name": "DEAR H",
+                    "description": "Dear, 특별한 당신소중한 사람을 위한 HBYH의 크리스마스 선물로 따뜻하고 반짝이는 연말을 만들어보세요",
+                    "item": { "@type": "Brand", "name": "HBYH" }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 6,
+                    "name": "RECORDS & TAPES",
+                    "description": "한국에서 가장 조용한 핫플, \"바이닐\" LP가 전하는 아날로그 감성으로 크리스마스를 더욱 특별하게 완성해보세요.",
+                    "item": { "@type": "Brand", "name": "Vinyl" }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 7,
+                    "name": "THE CHELSEA ART GALLERY",
+                    "description": "소중한 가족일수록 더욱 특별하게. 전 세계 감각적인 펫 라이프스타일 브랜드 하운드팟이 함께하는 반려동물 초상화 아트로 따뜻한 크리스마스 추억을 남겨보세요.",
+                    "item": { "@type": "Thing", "name": "펫 라이브 드로잉" }
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "@id": "#faq",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "현대백화점 크리스마스는 언제까지 하나요?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "2026년 11월 1일(일)부터 12월 31일(목)까지 Christmas in New York City가 진행됩니다. 점포별 오픈일은 페이지의 점포 목록을 확인해 주세요."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "크리스마스 빌리지는 어느 점포에서 볼 수 있나요?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "압구정 본점, 무역센터점, 천호점, 신촌점, 미아점, 목동점, 중동점, 킨텍스점, 판교점, 더현대 서울, 더현대 대구, 울산점, 충청점에서 만나보실 수 있습니다."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "New York Christmas Market에는 어떤 마켓이 있나요?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "총 7개 마켓으로 구성됩니다. NYC SOUVENIR SHOP(THE HYUNDAI Gift), YORKVILLE DELI(VEZZLY), CANDY & CHOCOLATE SHOP(See's Candies), PURE GOLD BAR(Stella Artois), DEAR H(HBYH), RECORDS & TAPES(Vinyl), THE CHELSEA ART GALLERY."
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        </script>
+
+        <!-- //관리자 -->
+		            		
+		            	
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div> <!-- //[D] .ev_sub 자식에 오직 .event_detail_wrap 만 존재해야 합니다. -->
+            </div>
+          </div>
+        </div>
+      </section>
+	
+	<script src="/js/mobilehome2/ux_event.js"></script>
+
+		<!-- Footer : APP Agent 경우 메뉴숨김-->
+		
+			<!-- Footer -->
+			
+
+
+
+	
+	
+	
+		<!-- asis code - start -->
+		
+			
+			
+			
+			
+			
+				
+
+<!-- ksi 모바일 메인 푸터 공백 제거 위해 추가 -->
+
+
+
+	
+
+<!-- ksi 추가 끝 -->
+      <footer class="main">
+        <div class="footer_wrap "> <!-- //230214_수정 -->
+          <div class="logo"><span>THE HYUNDAI</span></div>
+          <div class="conts">
+
+            <!-- 230214_수정 -->
+            <div class="ref_link">
+              <div class="dropdown_wrap gap_minus_left ui_dropdown">
+                <h2 style="width:136px;"><a href="#n" class="ui_dropdown_toggle" title="현대백화점 관계사 바로가기">현대백화점그룹</a></h2>
+                <ul class="direction_top">
+                  <li><a href="https://www.ehyundai.com/newPortal/group/MAIN.do" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대백화점그룹');">현대백화점그룹</a></li>
+                  <li><a href="https://www.ehyundai.com/newPortal/index.do" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대백화점');">현대백화점</a></li>
+                  <li><a href="https://www.hyundaihmall.com/" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대홈쇼핑');">현대홈쇼핑</a></li>
+                  <li><a href="https://www.hyundaigreenfood.com/" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대그린푸드');">현대그린푸드</a></li>
+                  <li><a href="http://www.hyundaicatering.co.kr/" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대캐터링시스템');">현대캐터링시스템</a></li>
+                  <li><a href="http://www.cnsfoodsystem.co.kr/" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', 'C&S푸드시스템');">C&amp;S푸드시스템</a></li>
+                  <li><a href="https://www.handsome.co.kr/ko/main.do" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '한섬');">한섬</a></li>
+                  <li><a href="https://www.hyundailivart.co.kr/" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대리바트');">현대리바트</a></li>
+                  <li><a href="http://www.hyundailnc.com/" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대L&C');">현대L&amp;C</a></li>
+                  <li><a href="https://www.hddfs.com/" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대면세점');">현대면세점</a></li>
+                  <li><a href="http://www.hyundaidreamtour.com" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대드림투어');">현대드림투어</a></li>
+                  <li><a href="http://www.hyundairentalcare.co.kr/" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대렌탈케어');">현대렌탈케어</a></li>
+                  <li><a href="https://www.hyundaifuturenet.com/" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대퓨처넷');">현대퓨처넷</a></li>
+                  <li><a href="http://www.everdigm.com/" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '에버다임');">에버다임</a></li>
+                  <!-- <li><a href="http://www.hyundai-ite.com/" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대IT&E');">현대IT&amp;E</a></li> -->
+                  <li><a href="http://www.hyundaibioland.co.kr/" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대바이오랜드');">현대바이오랜드</a></li>
+                  <li><a href="https://www.ezwel.com" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대이지웰');">현대이지웰</a></li>
+                  <li><a href="https://sikdae.com" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '벤디스(식권대장)');">벤디스(식권대장)</a></li>
+                  <li><a href="http://www.ehyundai.com/newPortal/sc/main/main.do" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대백화점그룹 사회복지재단');">현대백화점그룹<br>사회복지재단</a></li>
+                  <li><a href="https://partners.ehyundai.com/ghh/" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '상품본부');">상품본부</a></li>
+                  <li><a href="https://partners.ehyundai.com/nx-web/ " target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '협력사원 커뮤니티');">협력사원 커뮤니티</a></li>
+                  
+                  <li><a href="http://www.hyundaigfholdings.co.kr/" target="_blank" title="새 창 열림" onclick="GA_Event('MO_공통', '패밀리사이트', '현대지에프홀딩스');">현대지에프홀딩스</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 231011 수정 -->
+            <div class="language_wrap">
+              <h2 class="blind">언어선택</h2>
+              <strong class="language_anchor" aria-current="true">KR<span class="blind"> 국문사이트</span></strong>
+              <a href="/mobile/en/main.do?lanType=EN" class="language_anchor">EN<span class="blind"> 영문사이트</span></a>
+              <a href="/mobile/cn/main.do?lanType=CN" class="language_anchor">CN<span class="blind"> 중문간체사이트</span></a>
+              <a href="/mobile/tw/main.do?lanType=TW" class="language_anchor">TW<span class="blind"> 중문번체사이트</span></a>
+              <a href="/mobile/jp/main.do?lanType=JP" class="language_anchor">JP<span class="blind"> 일문사이트</span></a>
+            </div>
+            <!-- //231011 수정 -->
+
+            <div class="terms">
+              <h2 class="blind">법적고지</h2>
+              <ul>
+                <li><a href="/mobile/newPortal/cs/sub_01_01_05.do" onclick="GA_Event('MO_공통', '푸터', '이용약관');">이용약관</a></li>
+                <li><a href="javascript:appDownLink()" title="새 창 열림" onclick="GA_Event('MO_공통', '푸터', 'APP 다운');">APP 다운</a></li>
+                <li><a href="/newPortal/member/HD/HD005000_M.do" class="bold white" onclick="GA_Event('MO_공통', '푸터', '개인정보처리방침');">개인정보처리방침</a></li>
+ <!-- 굵게 : .bold , 하얗게 : .white -->
+                <li><a href="javascript:PCView('PC')" onclick="GA_Event('MO_공통', '푸터', 'PC버전');">PC버전</a></li>
+                <li><a href="/newPortal/member/HD/PV.do">개인정보 보호센터</a></li>
+                <li><a href="https://partners.ehyundai.com/brd/tgh/tgh0042.do">공정거래 신문고</a></li> <!-- 2025-12-15 추가 -->
+              </ul>
+            </div> <!-- //230214_수정 -->
+
+            <div class="qc_logo_wrap">
+                <h2>QUALITY CERTIFICATION</h2>
+                <ul class="qc_logo_list">
+                    <li>
+                      <a href="https://www.kca.go.kr/ccm/" target="_blank" title="새창으로 이동"><img src="/images/mobilehome2/img_logo_ccm_mb.png" alt="소비자중심경영 CCM"></a>
+                    </li>
+                    <li>
+                      <a href="https://www.eprivacy.or.kr/front/certifiedSiteMark/certifiedSiteMarkPopup.do?certCmd=E&certNum=2026-E-R032" target="_blank" title="새창으로 이동"><img src="/images/mobilehome2/img_logo_eprivacy_mb.png" alt="ePRIVACY 개인정보보호우수웹사이트"></a>
+                    </li>
+                </ul>
+            </div>
+
+
+            <div class="site_info">
+              <h2>WEBSITE INFORMATIONS</h2>
+              <ul>
+                <li>주식회사 현대백화점 대표이사 : 정지영 외 1인</li> <!-- 240215 수정 -->
+                <li>서울시 강남구 테헤란로 98길 12</li>
+                <li>사업자등록번호 : 211-87-21455 <a href="http://www.ftc.go.kr/bizCommPop.do?wrkr_no=2118721455" target="_blank" title="새 창 열림">사업자등록확인</a></li>
+ <!-- 230127_링크추가 -->
+                <li>통신판매업 신고 : 강남-01882</li>
+                
+                <li>개인정보관리책임 : 회원운영담당 박근호</li>
+              </ul>
+              <p class="copyright">© Hyundai Department Store. All rights reserved.</p>
+            </div>
+
+            <!-- <div class="qc">
+                <h2>QUALITY CERTIFICATION</h2>
+                <ul>
+                    <li><a href="">웹와치</a></li>
+                    <li><a href="">소비자중심경영CCM</a></li>
+                    <li><a href="">지역사회인정기업CSR</a></li>
+                </ul>
+            </div> -->
+          </div>
+        </div>
+        <a href="#wrap" class="go_top" onclick="GA_Event('MO_공통', '푸터', '맨위로 가기');">
+          <span>맨위로 가기</span>
+        </a>
+      </footer>
+
+<script type="text/javascript">
+	<!-- //2021-12-17 option 클릭시 GA_Event 추가  dev_hs -->
+	function selectPartners(){
+		var opt = document.getElementById("select_partners");
+		var optVal = opt.options[opt.selectedIndex].value;
+		var optText = opt.options[opt.selectedIndex].text;
+
+		//if(this.value) window.open(this.value);
+		if(optVal){
+			GA_Event('MO_공통','패밀리사이트',optText);
+			window.open(optVal);
+			}
+	}
+	
+</script>
+<!-- //footer -->
+			
+		
+		<!-- asis code - end -->
+		
+	
+
+
+		
+		
+	<!-- </div> ksi-->
+
+<!-- </div> ksi-->
+
+
+<!-- ksi -->
+<div class="share_bar off" data-toggle-id="shareBar" style="display:none;" id="shareBar">
+ <!-- .on : 활성화 -->
+ 
+        <div class="share_bar_inner">
+          <div class="left">
+            <a href="#" class="btn ui_toggle_class" data-toggle-name="on" data-toggle-target="shareBar" data-status-text="닫기|열기" data-status-target="ui_status_target">
+              <span class="ico_share">공유하기</span>
+              <span class="blind ui_status_target">닫기</span>
+            </a>
+            
+            	
+            	
+            
+            
+          </div>
+          <div class="right">
+            <a href="javascript:void(0);" class="btn" id="footer_btn-prev">
+              <span class="ico_prev"><span class="blind">이전글</span></span>
+            </a>
+            <a href="javascript:void(0);" class="btn" id="footer_btn-next">
+              <span class="ico_next"><span class="blind">다음글</span></span>
+            </a>
+          </div>
+        </div>
+        <div class="share_bar_layer">
+ <!-- ios일경우 .ios 클래스 추가 필요  -->
+          <ul class="layer_list">
+            <li>
+              <a href="#" class="btn catalk" id="footer_btn-catalk"><span class="ico_share_kakao">카카오톡</span></a>
+            </li>
+            <li>
+              <a href="#" class="btn cas" id="footer_btn-cas"><span class="ico_share_kakaostory">카카오스토리</span></a>
+            </li>
+            <li>
+              <a href="#" class="btn fb" id="footer_btn-fb"><span class="ico_share_facebook">페이스북</span></a>
+            </li>
+            <li>
+              <a href="#" class="btn mesg" id="footer_btn-mesg"><span class="ico_share_message">메시지</span></a>
+            </li>
+            <li>
+              <a href="#" class="btn mail" id="footer_btn-mail"><span class="ico_share_email">이메일</span></a>
+            </li>
+            <li>
+              <a href="#" class="btn tw" id="footer_btn-tw"><span class="ico_share_twitter">트위터</span></a>
+            </li>
+            <li>
+              <a href="#modalUrlCopy" class="btn" data-control="modal">
+                <span class="ico_share_urlcopy">URL복사</span>
+              </a>
+
+              <article id="modalUrlCopy" class="lay_pop">
+				<div class="lay_wrap">
+					<div class="lay_tit">
+						<h1><span>URL 복사</span></h1>
+					</div>
+					<div class="lay_conts">
+						<div class="url_copy_desc_wrap">
+							<p class="txt">아래 URL을 선택하신 후 복사하세요.</p>
+							<form class="form">
+								<fieldset>
+									<legend>URL복사</legend>
+									<label class="hidden" for="copy_URL">URL복사</label>
+									<input type="text" class="url" id="copy_URL" value="https://m.ehyundai.com:443/mobile/event/EV/detail.do?&amp;eventCd=B0349900&eventNo=37057">
+									<!-- <input type="button" id="copy_URL_btn" value="복사"> -->
+								</fieldset>
+							</form>
+							<div class="btn_wrap">
+	                          <button type="button" class="btn border" id="copy_URL_btn"><span>복사</span></button>
+	                        </div>
+						</div>
+					</div>
+					<div class="close">
+						<button class="ui_modal_close"><span>팝업닫기</span></button>
+					</div>
+				</div>
+			  </article>
+            </li>
+          </ul>
+        </div>
+        <div class="dim ui_toggle_class" data-toggle-name="on" data-toggle-target="shareBar" data-status-text="닫기|열기" data-status-target="ui_status_target">
+        </div>
+      </div>
+
+<!-- ksi -->
+<!--
+	<script language="JavaScript" src="/js/mobilehome/modernizr,../mobilehome/detectizr.min,../mobilehome/swipe.min,../mobilehome/iscroll,../mobilehome/jquery.bxslider,../mobilehome/submenu,../lib/jquery-ui-1.9.2,../lib/jquery.storageapi,../lib/scl.min,../mobilehome/jquery.form.min,../mobilehome/jquery.rwdImageMaps.min,../webhome/util,../mobilehome/jquery.tmpl.js"></script>
+ -->
+
+
+
+<script type="text/javascript">
+$("#copy_URL_btn").click(function(){
+	$("#copy_URL").select();
+	var copy = document.execCommand('copy');
+	alert("URL이 복사됐어요.");	
+});
+<!--
+	noImageEvent();
+//-->
+</script>
+
+<!-- controller -->
+<!--
+	body에 .controller 클래스가 있을 때 보여집니다.
+	버튼 조합 예)
+	.controller + .share	: 공유버튼
+	.controller + .list		: 리스트
+	.controller + .view		: 작성글 보기
+	.controller + .reply	: 댓글
+	.controller + .write	: 글쓰기
+	.controller + .nav		: 이전글, 다음글
+-->
+
+<!-- plug-in -->
+<script src="/js/mobilehome2/ux.js?v=202612150715"></script>
+<script src="/js/webhome2/ssoAuth.js?v=202612150715"></script>
+
+<script type="text/javascript">
+	$(window).ready(function(){
+		$('#share_url_copy').modalCon({
+			url : '/mobile/main_urlCopy.do?retURl=https://m.ehyundai.com:443/mobile/event/EV/detail.do?|amp;eventCd=B0349900|eventNo=37057',
+			fixed : true
+		});
+
+		var uagent = navigator.userAgent.toLowerCase();
+    if (uagent.search("iphone") > -1 || uagent.search("ipad") > -1){
+
+      $('#footer_btn-mesg').parent().parent().removeClass();
+			$('#footer_btn-mesg').parent().parent().addClass('iOS');
+			$('#footer_btn-mesg').parent().remove();
+      //$('#footer_btn-mesg').parent();
+    }
+
+
+
+
+	});
+	$(window).ready(function(e) {
+		if ($('body').hasClass('controller')) {
+			$('img[usemap]').rwdImageMaps();
+		}
+	});
+</script>
+
+<script>
+	
+	function getUrlVars() {
+		var vars = {};
+		var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi,
+		function(m,key,value) {
+			vars[key] = value;
+		});	
+		return vars;
+	}
+	
+	$(window).load(function(){
+		
+		var pageviewObj = new Object();
+		var url_string = window.location.href;
+		
+		/*검색어 관련 S*/
+		var searchWord = "";
+		searchWord = getUrlVars()["searchWord"];
+		var searchWordCnt = "";
+		if ( searchWord!= 'undefined' && searchWord != null && searchWord != "" ){
+			var searchWordCnt0 = $('.search-form-title-inner').text().split("(");
+            if(searchWordCnt0 != ""){
+			    searchWordCnt = searchWordCnt0[1].replaceAll(")","");
+            }
+			var searchWord = $('.search-form-keyword-inner').val();
+		}
+		/*검색어 관련 E*/		
+		/*이벤트관련 S*/
+		var eventNo = "";
+		eventNo = getUrlVars()["eventNo"];
+		if(url_string.indexOf("/SN/")!=-1){ // 쇼핑뉴스 evntCrdCd 세팅
+			eventNo = getUrlVars()["evntCrdCd"];
+		}
+		/*검색어 관련 E*/
+		
+		/*ga title관련 S*/
+		var gaTitle = '행사안내>이벤트>진행이벤트 / 당첨자발표>eventCd=B0349900&eventNo=37057';
+		if(gaTitle == null || gaTitle == "" || gaTitle == "undefined"){
+			gaTitle = document.title;
+		}
+		
+		/*ga title관련 E*/
+		var sessionY;
+		sessionY = '';
+		pageviewObj.title = gaTitle;	
+		
+		pageviewObj.dimension12 = 'MO_WEB';			
+		pageviewObj.dimension13 = '현대백화점 홈페이지';				
+		pageviewObj.dimension14 = 'N';				
+		pageviewObj.dimension16 = eventNo;							
+		
+		
+		if(url_string.indexOf("/search/search.do")!=-1){
+			pageviewObj.dimension28 = '';					
+			pageviewObj.dimension29 = ''; 				
+		}
+		if(url_string.indexOf("/mobile/card/")!=-1 || url_string.indexOf("/mobile/newPortal/card/")!=-1){ 					// 카드 홈페이지용
+			pageviewObj.dimension32 = ''; 			// 카드 홈페이지 - 캠페인코드
+			pageviewObj.dimension33 = ''; 			// 카드 홈페이지 - 캠페인명
+		}
+
+
+
+
+		
+		//console.log("===GADataScreen==="+JSON.stringify(pageviewObj));
+		GADataScreen(pageviewObj);
+	});
+	
+	//카카오챗봇 더현대 고객정보 조회 API 호출 20221116
+	function getKakaoChbotCustInf(custNo, mCustNo){
+		
+		var hCustNo = "";
+		var hCustNm = "";
+		var encMCustNo = "";
+	    var encECustNo = "";
+	    var encHCustNo = "";
+		
+		if( (mCustNo != null && mCustNo != "" && mCustNo != "undefined") || (custNo != null && custNo != "" && custNo != "undefined") ){
+			$.ajax({
+				type	: 'post',
+				url		: '/newPortal/KakaoChatbot/selectCustInfHdmall.do',				
+				async	: false,
+				success:function(data){
+					data = JSON.parse(data);
+					hCustNo = data.hCustNo;					
+					hCustNm = data.hCustNm;
+					encMCustNo = data.encMCustNo;
+		            encECustNo = data.encECustNo;
+		            encHCustNo = data.encHCustNo;
+				}
+			});
+		}
+		
+		//카카오챗봇 함수 호출 (암호화 통합고객번호, 암호화 e현대고객번호, 암호화 더현대고객번호, 더현대고객명, e현대고객번호, 더현대고객번호 순서)
+	    set_login_vendor(encMCustNo, encECustNo, encHCustNo, hCustNm, custNo, hCustNo);
+		sdk_open();
+		
+	}
+	
+	// 이전페이지
+	function goPrevPage(url) {
+		if (url && url != "") {			
+			document.location.href = url;
+		} else {
+			window.history.go(-1);
+		}
+	}
+</script>
+
+</div><!-- ksi 추가 -->
+</body>
+</html>
+
+	
+
