@@ -1,0 +1,1 @@
+import{a as n}from"./chunk-GGTSQMT6.js";import{$a as p,E as r,Ja as i,Wd as c}from"./chunk-2WMQVPPH.js";c();p();var s=(g,t)=>i(n).getMyAccountSession().pipe(r(({account:o})=>{if(!o.loggedIn){let e=`${location.origin}${t.url}`;location.href=`${location.origin}/sign-up?returnUrl=${encodeURIComponent(e)}`}return o.loggedIn}));export{s as a};
