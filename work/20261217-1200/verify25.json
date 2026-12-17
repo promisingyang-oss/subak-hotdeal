@@ -1,0 +1,260 @@
+[
+ {
+  "id": "new-20261217-a1",
+  "source": "29CM",
+  "url": "https://www.29cm.co.kr/products/4335092",
+  "status": 403,
+  "old": {
+   "price": 31250,
+   "was": 52000,
+   "disc": 40
+  },
+  "error": "http 403 len 6020"
+ },
+ {
+  "id": "new-20261217-a2",
+  "source": "29CM",
+  "url": "https://www.29cm.co.kr/products/4251470",
+  "status": 403,
+  "old": {
+   "price": 39900,
+   "was": 63000,
+   "disc": 37
+  },
+  "error": "http 403 len 6020"
+ },
+ {
+  "id": "new-20261217-a3",
+  "source": "29CM",
+  "url": "https://www.29cm.co.kr/products/4335128",
+  "status": 403,
+  "old": {
+   "price": 33150,
+   "was": 46000,
+   "disc": 28
+  },
+  "error": "http 403 len 6020"
+ },
+ {
+  "id": "new-20261217-a4",
+  "source": "29CM",
+  "url": "https://www.29cm.co.kr/products/4236627",
+  "status": 403,
+  "old": {
+   "price": 12600,
+   "was": 35000,
+   "disc": 64
+  },
+  "error": "http 403 len 6020"
+ },
+ {
+  "id": "new-20261217-a5",
+  "source": "29CM",
+  "url": "https://www.29cm.co.kr/products/4144954",
+  "status": 403,
+  "old": {
+   "price": 20190,
+   "was": 39900,
+   "disc": 49
+  },
+  "error": "http 403 len 6020"
+ },
+ {
+  "id": "new-20261217-a6",
+  "source": "29CM",
+  "url": "https://www.29cm.co.kr/products/3615547",
+  "status": 403,
+  "old": {
+   "price": 20380,
+   "was": 32900,
+   "disc": 38
+  },
+  "error": "http 403 len 6020"
+ },
+ {
+  "id": "new-20261217-a7",
+  "source": "29CM",
+  "url": "https://www.29cm.co.kr/products/4314264",
+  "status": 403,
+  "old": {
+   "price": 50320,
+   "was": 89000,
+   "disc": 43
+  },
+  "error": "http 403 len 6020"
+ },
+ {
+  "id": "new-20261217-a8",
+  "source": "29CM",
+  "url": "https://www.29cm.co.kr/products/4372514",
+  "status": 403,
+  "old": {
+   "price": 34900,
+   "was": 50000,
+   "disc": 30
+  },
+  "error": "http 403 len 6020"
+ },
+ {
+  "id": "new-20261217-a9",
+  "source": "29CM",
+  "url": "https://www.29cm.co.kr/products/4146628",
+  "status": 403,
+  "old": {
+   "price": 28230,
+   "was": 42900,
+   "disc": 34
+  },
+  "error": "http 403 len 6020"
+ },
+ {
+  "id": "new-20261217-a10",
+  "source": "29CM",
+  "url": "https://www.29cm.co.kr/products/4225474",
+  "status": 403,
+  "old": {
+   "price": 22430,
+   "was": 49800,
+   "disc": 55
+  },
+  "error": "http 403 len 6020"
+ },
+ {
+  "id": "new-20261217-a11",
+  "source": "29CM",
+  "url": "https://www.29cm.co.kr/products/4271383",
+  "status": 403,
+  "old": {
+   "price": 59500,
+   "was": 85000,
+   "disc": 30
+  },
+  "error": "http 403 len 6020"
+ },
+ {
+  "id": "new-20261217-b1",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/3278289",
+  "status": 200,
+  "old": {
+   "price": 25900,
+   "was": 41000,
+   "disc": 36
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "25900",
+  "regularPrice": "41000",
+  "isSoldOut": "true",
+  "isBuyable": "true",
+  "reviewCount": "2",
+  "raw_price": "25900"
+ },
+ {
+  "id": "new-20261217-b2",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/3213458",
+  "status": 200,
+  "old": {
+   "price": 32400,
+   "was": 43200,
+   "disc": 25
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "32400",
+  "regularPrice": "43200",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "1",
+  "raw_price": "32400"
+ },
+ {
+  "id": "new-20261217-b3",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/2476682",
+  "status": 200,
+  "old": {
+   "price": 25900,
+   "was": 41160,
+   "disc": 37
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "25900",
+  "regularPrice": "41160",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "595",
+  "raw_price": "25900"
+ },
+ {
+  "id": "new-20261217-b4",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/4101907",
+  "status": 200,
+  "old": {
+   "price": 25900,
+   "was": 41160,
+   "disc": 37
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "25900",
+  "regularPrice": "41160",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "41",
+  "raw_price": "25900"
+ },
+ {
+  "id": "new-20261217-b5",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/3790651",
+  "status": 200,
+  "old": {
+   "price": 28800,
+   "was": 50700,
+   "disc": 43
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "28800",
+  "regularPrice": "50700",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "4",
+  "raw_price": "28800"
+ },
+ {
+  "id": "new-20261217-b6",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/2699611",
+  "status": 200,
+  "old": {
+   "price": 9900,
+   "was": 16900,
+   "disc": 41
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "9900",
+  "regularPrice": "16900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "7",
+  "raw_price": "9900"
+ }
+]
