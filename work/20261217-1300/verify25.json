@@ -1,0 +1,254 @@
+[
+ {
+  "id": "new-20261217-b19",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/3790756",
+  "status": 200,
+  "old": {
+   "price": 24100,
+   "was": 29900,
+   "disc": 19
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "24100",
+  "regularPrice": "29900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "1",
+  "raw_price": "24100"
+ },
+ {
+  "id": "new-20261217-b20",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/3860866",
+  "status": 200,
+  "old": {
+   "price": 17600,
+   "was": 24900,
+   "disc": 29
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "17600",
+  "regularPrice": "24900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "97",
+  "raw_price": "17600"
+ },
+ {
+  "id": "new-20261217-b21",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/1665880",
+  "status": 200,
+  "old": {
+   "price": 20600,
+   "was": 24000,
+   "disc": 14
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "20600",
+  "regularPrice": "24000",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "59",
+  "raw_price": "20600"
+ },
+ {
+  "id": "new-20261217-b22",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/2469725",
+  "status": 200,
+  "old": {
+   "price": 10900,
+   "was": 13000,
+   "disc": 16
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "10900",
+  "regularPrice": "13000",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "2",
+  "raw_price": "10900"
+ },
+ {
+  "id": "new-20261217-b23",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/3389349",
+  "status": 200,
+  "old": {
+   "price": 18500,
+   "was": 22900,
+   "disc": 19
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "18500",
+  "regularPrice": "22900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "11",
+  "raw_price": "18500"
+ },
+ {
+  "id": "new-20261217-b24",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/1594423",
+  "status": 200,
+  "old": {
+   "price": 13900,
+   "was": 32900,
+   "disc": 57
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "13900",
+  "regularPrice": "32900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "4725",
+  "raw_price": "13900"
+ },
+ {
+  "id": "new-20261217-b25",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/2506949",
+  "status": 200,
+  "old": {
+   "price": 23900,
+   "was": 65900,
+   "disc": 63
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "23900",
+  "regularPrice": "65900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "13",
+  "raw_price": "23900"
+ },
+ {
+  "id": "new-20261217-b26",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/3264399",
+  "status": 200,
+  "old": {
+   "price": 16370,
+   "was": 32740,
+   "disc": 50
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "16370",
+  "regularPrice": "32740",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "0",
+  "raw_price": "16370"
+ },
+ {
+  "id": "new-20261217-b27",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/2017245",
+  "status": 200,
+  "old": {
+   "price": 26900,
+   "was": 45900,
+   "disc": 41
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "26900",
+  "regularPrice": "45900",
+  "isSoldOut": "true",
+  "isBuyable": "true",
+  "reviewCount": "8",
+  "raw_price": "26900"
+ },
+ {
+  "id": "new-20261217-b28",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/4013225",
+  "status": 200,
+  "old": {
+   "price": 18800,
+   "was": 36900,
+   "disc": 49
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "18800",
+  "regularPrice": "36900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "3",
+  "raw_price": "18800"
+ },
+ {
+  "id": "new-20261217-b30",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/4146380",
+  "status": 200,
+  "old": {
+   "price": 9900,
+   "was": 15900,
+   "disc": 37
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "9900",
+  "regularPrice": "15900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "0",
+  "raw_price": "9900"
+ },
+ {
+  "id": "new-20261217-b31",
+  "source": "오늘의집",
+  "url": "https://store.ohou.se/goods/4041718",
+  "status": 200,
+  "old": {
+   "price": 67500,
+   "was": 89700,
+   "disc": 24
+  },
+  "name": null,
+  "price": null,
+  "avail": "",
+  "strike": [],
+  "sellingPrice": "67500",
+  "regularPrice": "89700",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "0",
+  "raw_price": "67500"
+ }
+]
