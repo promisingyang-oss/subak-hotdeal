@@ -1,0 +1,514 @@
+[
+ {
+  "id": "new-20261217-a29",
+  "source": "오늘의집",
+  "cat": "유아용품",
+  "url": "https://store.ohou.se/goods/3150097",
+  "status": 200,
+  "old": {
+   "price": 27300,
+   "was": 46200,
+   "disc": 40
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "27300",
+  "regularPrice": "46200",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "5",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261217-a30",
+  "source": "오늘의집",
+  "cat": "유아용품",
+  "url": "https://store.ohou.se/goods/60689",
+  "status": 200,
+  "old": {
+   "price": 12800,
+   "was": 24000,
+   "disc": 46
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "12800",
+  "regularPrice": "24000",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "22",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261217-a31",
+  "source": "오늘의집",
+  "cat": "유아용품",
+  "url": "https://store.ohou.se/goods/3996827",
+  "status": 200,
+  "old": {
+   "price": 14900,
+   "was": 35000,
+   "disc": 57
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "14900",
+  "regularPrice": "35000",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "0",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261217-a32",
+  "source": "오늘의집",
+  "cat": "유아용품",
+  "url": "https://store.ohou.se/goods/3033052",
+  "status": 200,
+  "old": {
+   "price": 11000,
+   "was": 16000,
+   "disc": 31
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "11000",
+  "regularPrice": "16000",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "3",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261217-a33",
+  "source": "오늘의집",
+  "cat": "유아용품",
+  "url": "https://store.ohou.se/goods/3672610",
+  "status": 200,
+  "old": {
+   "price": 15450,
+   "was": 25800,
+   "disc": 40
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "15450",
+  "regularPrice": "25800",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "184",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261217-a34",
+  "source": "오늘의집",
+  "cat": "유아용품",
+  "url": "https://store.ohou.se/goods/1596411",
+  "status": 200,
+  "old": {
+   "price": 9900,
+   "was": 15000,
+   "disc": 34
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "9900",
+  "regularPrice": "15000",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "8",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261217-a36",
+  "source": "오늘의집",
+  "cat": "기저귀·물티슈",
+  "url": "https://store.ohou.se/goods/861832",
+  "status": 200,
+  "old": {
+   "price": 14900,
+   "was": 29800,
+   "disc": 50
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "14900",
+  "regularPrice": "29800",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "6627",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261217-a37",
+  "source": "오늘의집",
+  "cat": "기저귀·물티슈",
+  "url": "https://store.ohou.se/goods/1598358",
+  "status": 200,
+  "old": {
+   "price": 16420,
+   "was": 32840,
+   "disc": 50
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "16420",
+  "regularPrice": "32840",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "512",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261217-a38",
+  "source": "오늘의집",
+  "cat": "기저귀·물티슈",
+  "url": "https://store.ohou.se/goods/3167474",
+  "status": 200,
+  "old": {
+   "price": 10900,
+   "was": 14900,
+   "disc": 26
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "10900",
+  "regularPrice": "14900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "2",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261217-a39",
+  "source": "오늘의집",
+  "cat": "기저귀·물티슈",
+  "url": "https://store.ohou.se/goods/2820734",
+  "status": 200,
+  "old": {
+   "price": 42000,
+   "was": 47900,
+   "disc": 12
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "42000",
+  "regularPrice": "47900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "15999",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261217-a40",
+  "source": "오늘의집",
+  "cat": "기저귀·물티슈",
+  "url": "https://store.ohou.se/goods/4233220",
+  "status": 200,
+  "old": {
+   "price": 43900,
+   "was": 76000,
+   "disc": 42
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "43900",
+  "regularPrice": "76000",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "0",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261217-a41",
+  "source": "오늘의집",
+  "cat": "기저귀·물티슈",
+  "url": "https://store.ohou.se/goods/3531189",
+  "status": 200,
+  "old": {
+   "price": 38900,
+   "was": 53900,
+   "disc": 27
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "38900",
+  "regularPrice": "53900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "0",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261217-a42",
+  "source": "오늘의집",
+  "cat": "기저귀·물티슈",
+  "url": "https://store.ohou.se/goods/4172009",
+  "status": 200,
+  "old": {
+   "price": 37900,
+   "was": 49900,
+   "disc": 24
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "37900",
+  "regularPrice": "49900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "0",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261217-a43",
+  "source": "오늘의집",
+  "cat": "기저귀·물티슈",
+  "url": "https://store.ohou.se/goods/4171851",
+  "status": 200,
+  "old": {
+   "price": 36900,
+   "was": 44900,
+   "disc": 17
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "36900",
+  "regularPrice": "44900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "0",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261217-a19",
+  "source": "G마켓",
+  "cat": "키즈",
+  "url": "https://item.gmarket.co.kr/Item?goodscode=221697646",
+  "status": 403,
+  "old": {
+   "price": 6720,
+   "was": 25700,
+   "disc": 73
+  },
+  "error": "http 403 len 17430"
+ },
+ {
+  "id": "new-20261217-a20",
+  "source": "G마켓",
+  "cat": "키즈",
+  "url": "https://item.gmarket.co.kr/Item?goodscode=4879733773",
+  "status": 403,
+  "old": {
+   "price": 9520,
+   "was": 11900,
+   "disc": 20
+  },
+  "error": "http 403 len 17438"
+ },
+ {
+  "id": "new-20261217-a21",
+  "source": "G마켓",
+  "cat": "키즈",
+  "url": "https://item.gmarket.co.kr/Item?goodscode=3291898652",
+  "status": 403,
+  "old": {
+   "price": 9900,
+   "was": 13000,
+   "disc": 23
+  },
+  "error": "http 403 len 17434"
+ },
+ {
+  "id": "new-20261217-a22",
+  "source": "G마켓",
+  "cat": "키즈",
+  "url": "https://item.gmarket.co.kr/Item?goodscode=4890624616",
+  "status": 403,
+  "old": {
+   "price": 19410,
+   "was": 29850,
+   "disc": 34
+  },
+  "error": "http 403 len 17438"
+ },
+ {
+  "id": "new-20261217-a23",
+  "source": "G마켓",
+  "cat": "키즈",
+  "url": "https://item.gmarket.co.kr/Item?goodscode=3305007640",
+  "status": 403,
+  "old": {
+   "price": 40500,
+   "was": 56900,
+   "disc": 28
+  },
+  "error": "http 403 len 17437"
+ },
+ {
+  "id": "new-20261217-a35",
+  "source": "G마켓",
+  "cat": "유아용품",
+  "url": "https://item.gmarket.co.kr/Item?goodscode=4358859272",
+  "status": 403,
+  "old": {
+   "price": 38900,
+   "was": 50470,
+   "disc": 22
+  },
+  "error": "http 403 len 17438"
+ },
+ {
+  "id": "new-20261217-a44",
+  "source": "G마켓",
+  "cat": "기저귀·물티슈",
+  "url": "https://item.gmarket.co.kr/Item?goodscode=4868625835",
+  "status": 403,
+  "old": {
+   "price": 34850,
+   "was": 41000,
+   "disc": 15
+  },
+  "error": "http 403 len 17437"
+ },
+ {
+  "id": "new-20261217-a45",
+  "source": "G마켓",
+  "cat": "기저귀·물티슈",
+  "url": "https://item.gmarket.co.kr/Item?goodscode=2369017784",
+  "status": 403,
+  "old": {
+   "price": 10630,
+   "was": 15900,
+   "disc": 33
+  },
+  "error": "http 403 len 17435"
+ },
+ {
+  "id": "new-20261215-2",
+  "source": "오늘의집",
+  "cat": "기저귀·물티슈",
+  "url": "https://store.ohou.se/goods/923518",
+  "status": 200,
+  "old": {
+   "price": 52900,
+   "was": 120000,
+   "disc": 55
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "52900",
+  "regularPrice": "120000",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "49",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261216-1",
+  "source": "오늘의집",
+  "cat": "기저귀·물티슈",
+  "url": "https://store.ohou.se/goods/868752",
+  "status": 200,
+  "old": {
+   "price": 12360,
+   "was": 28720,
+   "disc": 56
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "12360",
+  "regularPrice": "28720",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "24159",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ },
+ {
+  "id": "new-20261216-2",
+  "source": "오늘의집",
+  "cat": "기저귀·물티슈",
+  "url": "https://store.ohou.se/goods/1478671",
+  "status": 200,
+  "old": {
+   "price": 34900,
+   "was": 50900,
+   "disc": 31
+  },
+  "name": null,
+  "ld_price": null,
+  "avail": "",
+  "sellingPrice": "34900",
+  "regularPrice": "50900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "29",
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null,
+  "rating": null
+ }
+]
