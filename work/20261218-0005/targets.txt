@@ -1,0 +1,27 @@
+25
+Counter({'29CM': 13, '오늘의집': 11, 'G마켓': 1})
+new-20261217-c1 G마켓 9300 41300 https://item.gmarket.co.kr/Item?goodscode=399093558
+new-20261217-c2 29CM 30900 49900 https://www.29cm.co.kr/products/3677388
+new-20261217-c3 29CM 18130 38900 https://www.29cm.co.kr/products/4308667
+new-20261217-c4 오늘의집 22500 44000 https://store.ohou.se/goods/2774520
+new-20261217-c5 오늘의집 9900 27900 https://store.ohou.se/goods/3963923
+new-20261217-c6 오늘의집 17900 25700 https://store.ohou.se/goods/3808163
+new-20261217-a1 29CM 31250 52000 https://www.29cm.co.kr/products/4335092
+new-20261217-a2 29CM 39900 63000 https://www.29cm.co.kr/products/4251470
+new-20261217-a3 29CM 33150 46000 https://www.29cm.co.kr/products/4335128
+new-20261217-a4 29CM 12600 35000 https://www.29cm.co.kr/products/4236627
+new-20261217-a5 29CM 20190 39900 https://www.29cm.co.kr/products/4144954
+new-20261217-a6 29CM 20380 32900 https://www.29cm.co.kr/products/3615547
+new-20261217-a7 29CM 50320 89000 https://www.29cm.co.kr/products/4314264
+new-20261217-a8 29CM 34900 50000 https://www.29cm.co.kr/products/4372514
+new-20261217-a9 29CM 28230 42900 https://www.29cm.co.kr/products/4146628
+new-20261217-a10 29CM 22430 49800 https://www.29cm.co.kr/products/4225474
+new-20261217-a11 29CM 59500 85000 https://www.29cm.co.kr/products/4271383
+new-20261217-b2 오늘의집 32400 43200 https://store.ohou.se/goods/3213458
+new-20261217-b3 오늘의집 25900 41160 https://store.ohou.se/goods/2476682
+new-20261217-b4 오늘의집 25900 41160 https://store.ohou.se/goods/4101907
+new-20261217-b5 오늘의집 28800 50700 https://store.ohou.se/goods/3790651
+new-20261217-b6 오늘의집 9900 16900 https://store.ohou.se/goods/2699611
+new-20261217-2 오늘의집 19900 43900 https://store.ohou.se/goods/3203455
+new-20261216-3 오늘의집 11900 22900 https://store.ohou.se/goods/2070133
+new-20261216-4 오늘의집 27240 42600 https://store.ohou.se/goods/4228283
