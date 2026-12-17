@@ -1,0 +1,337 @@
+[
+ {
+  "id": "new-20261217-c4",
+  "source": "오늘의집",
+  "cat": "유아용품",
+  "url": "https://store.ohou.se/goods/2774520",
+  "status": 200,
+  "old": {
+   "price": 22500,
+   "was": 44000,
+   "disc": 48
+  },
+  "sellingPrice": "22500",
+  "regularPrice": "44000",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "45",
+  "ratingScore": null,
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null
+ },
+ {
+  "id": "new-20261217-c5",
+  "source": "오늘의집",
+  "cat": "과일·채소",
+  "url": "https://store.ohou.se/goods/3963923",
+  "status": 200,
+  "old": {
+   "price": 9900,
+   "was": 27900,
+   "disc": 64
+  },
+  "sellingPrice": "9900",
+  "regularPrice": "27900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "5789",
+  "ratingScore": null,
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null
+ },
+ {
+  "id": "new-20261217-c6",
+  "source": "오늘의집",
+  "cat": "간식",
+  "url": "https://store.ohou.se/goods/3808163",
+  "status": 200,
+  "old": {
+   "price": 17900,
+   "was": 25700,
+   "disc": 30
+  },
+  "sellingPrice": "17900",
+  "regularPrice": "25700",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "0",
+  "ratingScore": null,
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null
+ },
+ {
+  "id": "new-20261217-b2",
+  "source": "오늘의집",
+  "cat": "간식",
+  "url": "https://store.ohou.se/goods/3213458",
+  "status": 200,
+  "old": {
+   "price": 32400,
+   "was": 43200,
+   "disc": 25
+  },
+  "sellingPrice": "32400",
+  "regularPrice": "43200",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "1",
+  "ratingScore": null,
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null
+ },
+ {
+  "id": "new-20261217-b3",
+  "source": "오늘의집",
+  "cat": "간식",
+  "url": "https://store.ohou.se/goods/2476682",
+  "status": 200,
+  "old": {
+   "price": 25900,
+   "was": 41160,
+   "disc": 37
+  },
+  "sellingPrice": "25900",
+  "regularPrice": "41160",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "596",
+  "ratingScore": null,
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null
+ },
+ {
+  "id": "new-20261217-b4",
+  "source": "오늘의집",
+  "cat": "간식",
+  "url": "https://store.ohou.se/goods/4101907",
+  "status": 200,
+  "old": {
+   "price": 25900,
+   "was": 41160,
+   "disc": 37
+  },
+  "sellingPrice": "25900",
+  "regularPrice": "41160",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "41",
+  "ratingScore": null,
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null
+ },
+ {
+  "id": "new-20261217-b5",
+  "source": "오늘의집",
+  "cat": "간식",
+  "url": "https://store.ohou.se/goods/3790651",
+  "status": 200,
+  "old": {
+   "price": 28800,
+   "was": 50700,
+   "disc": 43
+  },
+  "sellingPrice": "28800",
+  "regularPrice": "50700",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "4",
+  "ratingScore": null,
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null
+ },
+ {
+  "id": "new-20261217-b6",
+  "source": "오늘의집",
+  "cat": "간식",
+  "url": "https://store.ohou.se/goods/2699611",
+  "status": 200,
+  "old": {
+   "price": 9900,
+   "was": 16900,
+   "disc": 41
+  },
+  "sellingPrice": "9900",
+  "regularPrice": "16900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "7",
+  "ratingScore": null,
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null
+ },
+ {
+  "id": "new-20261217-2",
+  "source": "오늘의집",
+  "cat": "유아용품",
+  "url": "https://store.ohou.se/goods/3203455",
+  "status": 200,
+  "old": {
+   "price": 19900,
+   "was": 43900,
+   "disc": 54
+  },
+  "sellingPrice": "19900",
+  "regularPrice": "43900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "1",
+  "ratingScore": null,
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null
+ },
+ {
+  "id": "new-20261216-3",
+  "source": "오늘의집",
+  "cat": "기저귀·물티슈",
+  "url": "https://store.ohou.se/goods/2070133",
+  "status": 200,
+  "old": {
+   "price": 11900,
+   "was": 22900,
+   "disc": 48
+  },
+  "sellingPrice": "11900",
+  "regularPrice": "22900",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "146",
+  "ratingScore": null,
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null
+ },
+ {
+  "id": "new-20261216-4",
+  "source": "오늘의집",
+  "cat": "분유·이유식",
+  "url": "https://store.ohou.se/goods/4228283",
+  "status": 200,
+  "old": {
+   "price": 27240,
+   "was": 42600,
+   "disc": 36
+  },
+  "sellingPrice": "27240",
+  "regularPrice": "42600",
+  "isSoldOut": "false",
+  "isBuyable": "true",
+  "reviewCount": "21",
+  "ratingScore": null,
+  "isDisplay": null,
+  "isSellable": null,
+  "strike": null
+ },
+ {
+  "id": "new-20261217-c2",
+  "source": "29CM",
+  "cat": "키즈",
+  "url": "https://www.29cm.co.kr/products/3677388",
+  "status": 403,
+  "old": {
+   "price": 30900,
+   "was": 49900,
+   "disc": 38
+  },
+  "error": "http 403 len 6021"
+ },
+ {
+  "id": "new-20261217-c3",
+  "source": "29CM",
+  "cat": "키즈",
+  "url": "https://www.29cm.co.kr/products/4308667",
+  "status": 403,
+  "old": {
+   "price": 18130,
+   "was": 38900,
+   "disc": 53
+  },
+  "error": "http 403 len 6021"
+ },
+ {
+  "id": "new-20261217-a1",
+  "source": "29CM",
+  "cat": "키즈",
+  "url": "https://www.29cm.co.kr/products/4335092",
+  "status": 403,
+  "old": {
+   "price": 31250,
+   "was": 52000,
+   "disc": 40
+  },
+  "error": "http 403 len 6021"
+ },
+ {
+  "id": "new-20261217-a2",
+  "source": "29CM",
+  "cat": "키즈",
+  "url": "https://www.29cm.co.kr/products/4251470",
+  "status": 403,
+  "old": {
+   "price": 39900,
+   "was": 63000,
+   "disc": 37
+  },
+  "error": "http 403 len 6021"
+ },
+ {
+  "id": "new-20261217-a3",
+  "source": "29CM",
+  "cat": "키즈",
+  "url": "https://www.29cm.co.kr/products/4335128",
+  "status": 403,
+  "old": {
+   "price": 33150,
+   "was": 46000,
+   "disc": 28
+  },
+  "error": "http 403 len 6021"
+ },
+ {
+  "id": "new-20261217-a4",
+  "source": "29CM",
+  "cat": "키즈",
+  "url": "https://www.29cm.co.kr/products/4236627",
+  "status": 403,
+  "old": {
+   "price": 12600,
+   "was": 35000,
+   "disc": 64
+  },
+  "error": "http 403 len 6021"
+ },
+ {
+  "id": "new-20261217-a5",
+  "source": "29CM",
+  "cat": "키즈",
+  "url": "https://www.29cm.co.kr/products/4144954",
+  "status": 403,
+  "old": {
+   "price": 20190,
+   "was": 39900,
+   "disc": 49
+  },
+  "error": "http 403 len 6021"
+ },
+ {
+  "id": "new-20261217-a6",
+  "source": "29CM",
+  "cat": "키즈",
+  "url": "https://www.29cm.co.kr/products/3615547",
+  "status": 403,
+  "old": {
+   "price": 20380,
+   "was": 32900,
+   "disc": 38
+  },
+  "error": "http 403 len 6021"
+ }
+]
