@@ -1,0 +1,26 @@
+targets 25
+new-20261217-c7 1725553 OK card 14900 30900 | live 14900 30900 disc None sold false buy true rev 205 http 200 178405
+new-20261217-a12 4231939 OK card 30900 49800 | live 30900 49800 disc None sold false buy true rev 0 http 200 242424
+new-20261217-a13 4005486 OK card 49900 62500 | live 49900 62500 disc None sold false buy true rev 0 http 200 266499
+new-20261217-a14 4242632 OK card 16900 None | live 16900 16900 disc None sold false buy true rev 0 http 200 220018
+new-20261217-a15 4229318 OK card 21900 None | live 21900 21900 disc None sold false buy true rev 1 http 200 199190
+new-20261217-a16 4239717 OK card 18900 None | live 18900 18900 disc None sold false buy true rev 0 http 200 202903
+new-20261217-a17 3794148 OK card 88000 110000 | live 88000 110000 disc None sold false buy true rev 0 http 200 180219
+new-20261217-a18 3071391 OK card 9900 None | live 9900 9900 disc None sold false buy true rev 6 http 200 186018
+new-20261217-a24 3870286 OK card 15800 24000 | live 15800 24000 disc None sold false buy true rev 0 http 200 182474
+new-20261217-a25 4137025 OK card 28900 45000 | live 28900 45000 disc None sold false buy true rev 1 http 200 197274
+new-20261217-a26 3203388 OK card 15900 43900 | live 15900 43900 disc None sold false buy true rev 5 http 200 183758
+new-20261217-a27 2290739 OK card 7900 12900 | live 7900 12900 disc None sold false buy true rev 17 http 200 219206
+new-20261217-a28 3342794 OK card 18900 34000 | live 18900 34000 disc None sold false buy true rev 2 http 200 205509
+new-20261217-b7 2157677 OK card 9900 15900 | live 9900 15900 disc None sold false buy true rev 1 http 200 173998
+new-20261217-b8 2157674 OK card 9900 15900 | live 9900 15900 disc None sold false buy true rev 1 http 200 173671
+new-20261217-b9 3217302 OK card 20160 25200 | live 20160 25200 disc None sold false buy true rev 1 http 200 197066
+new-20261217-b10 3217303 OK card 18720 23400 | live 18720 23400 disc None sold false buy true rev 1 http 200 181086
+new-20261217-b11 4175128 OK card 11900 15900 | live 11900 15900 disc None sold false buy true rev 0 http 200 178833
+new-20261217-b12 2918791 OK card 29900 38900 | live 29900 38900 disc None sold false buy true rev 36 http 200 184497
+new-20261217-b13 3244076 OK card 33900 88000 | live 33900 88000 disc None sold false buy true rev 0 http 200 191690
+new-20261217-b14 4065067 OK card 49900 89760 | live 49900 89760 disc None sold false buy true rev 0 http 200 176506
+new-20261217-b15 4320404 OK card 17900 31200 | live 17900 31200 disc None sold false buy true rev 0 http 200 171796
+new-20261217-b16 3755239 DIFF card 20800 36000 | live 25900 36000 disc None sold false buy true rev 1 http 200 174438
+new-20261217-b17 3893813 OK card 16700 24000 | live 16700 24000 disc None sold false buy true rev 2 http 200 171567
+new-20261217-b18 2469709 OK card 23600 32000 | live 23600 32000 disc None sold false buy true rev 2 http 200 172835
