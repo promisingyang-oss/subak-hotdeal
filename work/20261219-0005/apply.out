@@ -1,0 +1,15 @@
+apply start 2026-12-19 00:12:48
+ohou kept 15
+gm kept 7
+max age h 51.016666666666666
+lives removed []
+preserved fields ok
+written. deals 100 lives 169 updatedAt 2026-12-19T00:12:00+09:00
+cats Counter({'키즈': 26, '기저귀·물티슈': 14, '유아용품': 14, '간식': 12, '음료·유제품': 11, '과일·채소': 8, '분유·이유식': 8, '냉동·간편식': 7})
+sources Counter({'오늘의집': 78, 'G마켓': 12, '29CM': 10})
+checked Counter({'2026-12-18 22:10': 26, '2026-12-18 21:10': 25, '2026-12-18 23:10': 25, '2026-12-19 00:12': 24})
+lives by date Counter({'2026-12-21': 48, '2026-12-22': 47, '2026-12-23': 25, '2026-12-24': 19, '2026-12-20': 14, '2026-12-19': 12, '2026-12-25': 2, '2026-12-26': 2})
+dup deal ids 0 dup deal urls 0
+dup live ids 0 dup live urls 0 no image 0
+price>=was 0
+no image deals 0
