@@ -1,0 +1,1328 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+
+
+<title>판교환경생태학습원</title>
+
+<!-- meta -->
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="format-detection" content="telephone=no,email=no,address=no" />
+<meta name="author" content="판교환경생태학습원" />
+<meta name="Keywords" content="이용안내,전시,교육,소식,학습원소식" />
+<meta name="description" content="상설전시,기획전시,단체관람 예약하기,생태환경 교육프로그램,자원봉사 교육프로그램" />
+<meta name="copyright" content="경기도 성남시 분당구 대왕판교로 645번길 21(삼평동)" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0" />
+<meta name="naver-site-verification" content="75e2ecd85341383bb2de9120f724bf816e065a4c"/>
+
+<!-- css -->
+<link type="text/css" rel="stylesheet" href="/common/css/default.css">
+<link type="text/css" rel="stylesheet" href="/common/css/owl.carousel.css">
+
+<!-- js -->
+<script src="/common/js/jquery-3.1.1.min.js"></script>
+<script src="/common/js/jquery-ui.min.js"></script>
+<script src="/common/plugin/owl.carousel.min.js"></script>
+<script src="/common/plugin/jquery.dotdotdot.min.js"></script>
+<script src="/common/plugin/jquery.placeholder.js"></script>
+<script src="/common/plugin/tooltipster.bundle.min.js"></script>
+<script src="/common/plugin/materialize.min.js"></script> <!-- 모바일웹 레프트 메뉴 -->
+
+<link type="text/css" href="//code.jquery.com/ui/1.10.3/themes/smoothness/jquery-ui.css" rel="stylesheet">
+<script src="https://ssl.daumcdn.net/dmaps/map_js_init/postcode.v2.js"></script>
+<script type="text/javascript" src="//code.jquery.com/ui/1.10.3/jquery-ui.js"></script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-90791842-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-90791842-1');
+
+  
+
+  /**
+   * 중복서브밋 방지
+   * 
+   * @returns {Boolean}
+   */
+  var doubleSubmitFlag = false;
+  function doubleSubmitCheck(){
+      if(doubleSubmitFlag){
+          return doubleSubmitFlag;
+      }else{
+          doubleSubmitFlag = true;
+          return false;
+      }
+  }
+
+  // https로 이동
+  var url = location.href;
+  if(url.replace("https://","") == url) location.href = "https://ppark.seongnam.go.kr:10013";
+  
+</script>
+
+<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+<!--[if lt IE 9]>
+  <script src="/common/js/html5shiv.min.js"></script>
+  <script src="/common/js/respond.min.js"></script>
+<![endif]-->
+
+
+
+
+<script type="text/javascript">
+$(document).ready(function() {
+	setInterval("dpTime()",1000);
+	findClimate();
+});
+
+function dpTime() {
+	var now = new Date();
+	hours = now.getHours();
+	minutes = now.getMinutes();
+	seconds = now.getSeconds();
+
+	if ((hours >= 9 && hours < 18) && '' != 'holiday' ){
+		$("#openTag").attr("class", "state open");
+		$("#openTag").html("개관중");
+	}else{
+		$("#openTag").attr("class", "state close");
+		$("#openTag").html("휴관");
+	}
+
+	if (hours > 12){ hours -= 12; ampm = "PM"; }else{ ampm = "AM"; }
+	if (hours < 10){ hours = "0" + hours; }
+	if (minutes < 10){ minutes = "0" + minutes; }
+	if (seconds < 10){ seconds = "0" + seconds; }
+
+	$("#dpTime").html(hours + ":" + minutes);
+	$("#dpAMPM").html(ampm);
+	//alert(hours);
+}
+
+(function(d, s, id) {
+    var js, fjs = d.getElementsByTagName(s)[0];
+    if (d.getElementById(id)) return;
+    js = d.createElement(s); js.id = id;
+    js.src = "//connect.facebook.net/ko_KR/sdk.js#xfbml=1&version=v2.9";
+    fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));
+
+
+function goPrevMonth(){
+	$("#curMonth").val('11');
+	$("#calFrm").submit();
+
+	$("#frm").attr("action", "/");
+ 	//$("#calList").html();
+ }
+
+function goNextMonth(){
+	$("#curMonth").val('13');
+
+	$("#frm").attr("action", "/");
+	$("#calFrm").submit();
+}
+
+function goNoticeView(idx){
+	$("#b_idx").val(idx);
+
+	$("#boardFrm").attr("action", "/community/noticeView");
+	$("#boardFrm").submit();
+}
+
+function goGalleryView(idx){
+	$("#b_idx").val(idx);
+
+	$("#boardFrm").attr("action", "/community/galleryView");
+	$("#boardFrm").submit();
+}
+
+function goWeeklyView(idx){
+	$("#b_idx").val(idx);
+
+	$("#boardFrm").attr("action", "/community/weeklyView");
+	$("#boardFrm").submit();
+}
+
+function viewExhibit(val){
+	$("#p_idx").val(val);
+	$("#calFrm").attr("action","/exhibit/resList");
+	$("#calFrm").submit();
+}
+
+function viewProgram(val){
+	$("#p_idx").val(val);
+	$("#calFrm").attr("action","/education/resStep1");
+	$("#calFrm").submit();
+}
+
+function goViewProgram(val){
+	$("#p_idx").val(val);
+	$("#calFrm").attr("action","/education/program1View");
+	$("#calFrm").submit();
+}
+
+function findClimate(){
+	$.ajax({
+		url:"/setClimateDiv",
+		type:"POST",
+		cache:false,
+		dataType:"json",
+		success:  function(data) {
+			if(data.success){
+            	switch (data.wfKor){
+	                case '맑음' : $("#curClimateIcon").attr("src", "/images/main/w_icon1.png");  break;
+	                case '구름 조금' : $("#curClimateIcon").attr("src", "/images/main/w_icon2.png"); break;
+	                case '구름 많음' : $("#curClimateIcon").attr("src", "/images/main/w_icon3.png"); break;
+	                case '흐림' : $("#curClimateIcon").attr("src", "/images/main/w_icon4.png"); break;
+	                case '비' : $("#curClimateIcon").attr("src", "/images/main/w_icon5.png"); break;
+	                case '소나기' : $("#curClimateIcon").attr("src", "/images/main/w_icon5.png"); break;
+	                case '눈/비' : $("#curClimateIcon").attr("src", "/images/main/w_icon6.png"); break;
+	                case '눈' : $("#curClimateIcon").attr("src", "/images/main/w_icon7.png"); break;
+            	}
+            	$("#curClimateIcon").attr("alt", data.wfKor);
+            	$("#curTemp").text(data.temp);
+            	$("#curClimateStr").text(data.wfKor);
+
+            	switch(data.curDustStr){
+            		case '좋음' : $("#curDustStrIcon").attr("src", "/images/main/img_weather_smile1.png"); break;
+            		case '보통' : $("#curDustStrIcon").attr("src", "/images/main/img_weather_smile2.png"); break;
+            		case '나쁨' : $("#curDustStrIcon").attr("src", "/images/main/img_weather_smile3.png"); break;
+            		case '매우나쁨' : $("#curDustStrIcon").attr("src", "/images/main/img_weather_smile4.png"); break;
+            		case '정보수집중' : $("#curDustStrIcon").attr("src", "/images/main/img_weather_smile3.png"); break;
+            	}
+            	$("#curDustStrIcon").attr("alt", data.curDustStr);
+            	$("#curDustStr").text(data.curDustStr);
+
+            	switch(data.curDust2Str){
+	        		case '좋음' : $("#curDust2StrIcon").attr("src", "/images/main/img_weather_smile1.png"); break;
+	        		case '보통' : $("#curDust2StrIcon").attr("src", "/images/main/img_weather_smile2.png"); break;
+	        		case '나쁨' : $("#curDust2StrIcon").attr("src", "/images/main/img_weather_smile3.png"); break;
+	        		case '매우나쁨' : $("#curDust2StrIcon").attr("src", "/images/main/img_weather_smile4.png"); break;
+	        		case '정보수집중' : $("#curDust2StrIcon").attr("src", "/images/main/img_weather_smile3.png"); break;
+	        	}
+            	$("#curDust2StrIcon").attr("alt", data.curDust2Str);
+	        	$("#curDust2Str").text(data.curDust2Str);
+            }
+		},
+		error: function(request, status, err) {
+			//alert('날씨 정보를 가져올수 없습니다.');
+			console.log("code:"+request.status+"\n"+"message:"+request.responseText+"\n"+"error:"+err);
+		}
+	});
+}
+
+function showDiv(day){
+    var cal = day.split("-");
+	$("#selMonth").html(cal[1]);
+	$("#selDay").html(cal[2]);
+	$("#p_date").val(day);
+
+	var selectDate = new Date(cal[0], cal[1]-1, cal[2]) ;
+    var todayDate = new Date() ;
+
+    var btDay = Math.ceil((selectDate.getTime() - todayDate.getTime())/1000/60/60/24);
+
+	$.ajax({
+		url:"/setProgramDiv",
+		type:"POST",
+		cache:false,
+		dataType:"json",
+		data: $("#calFrm").serialize(),
+		async: false,						// 서버부하 때문에 비동기 처리 하지 않는다.
+		success:  function(data) {
+            values = data.programList ; //java에서 정의한 ArrayList명을 적어준다.
+            programlist = " ";
+
+            if(data.success){
+				 $.each(values, function( index, value ) {
+                    programlist += "<li>";
+
+                    programlist += "";
+                    switch(value.p_eduType){
+                    	case "personal": programlist += "<a href='#programView' onclick=\"viewProgram('"+ value.p_detailIDX +"') \" ><p class='tit'><span class='cate1'>개인프로그램</span></p>"; break;
+                    	case "family": programlist += "<a href='#programView' onclick=\"viewProgram('"+ value.p_detailIDX +"') \" ><p class='tit'><span class='cate2'>가족프로그램</span></p>"; break;
+                    	case "groupExbition": programlist += "<a href='#programView' onclick=\"viewProgram('"+ value.p_detailIDX +"') \" ><p class='tit'><span class='cate3'>전시단체프로그램</span></p>"; break;
+                    	case "groupEducation": programlist += "<a href='#programView' onclick=\"viewProgram('"+ value.p_detailIDX +"') \" ><p class='tit'><span class='cate4'>교육단체프로그램</span></p>"; break;
+                    	case "groupViewing": programlist += "<a href='#programView' onclick=\"viewExhibit('"+ value.p_detailIDX +"') \" ><p class='tit'><span class='cate2'>전시프로그램</span></p>"; break;
+                    }
+                    programlist += "<p class='line1'>"+ value.p_programTitle +" ("+ value.p_sTime +"~"+ value.p_eTime +")</p>";
+					if(value.p_completeFlag == 'Y' || btDay <= 5){ // 5일 이전 프로그램은 모두 마감처리...
+	                    programlist += "<p class='line2'><span class='state'>마감</span> / "+ value.p_tableOfOrganization +"명 정원</p>";
+					}else{
+						if(value.p_eduType == "groupViewing"){
+		                    
+		                    programlist += "<p class='line2'><span class='state'>"+ value.p_canceledCount +"명 예약가능</span> / "+ value.p_tableOfOrganization +"명 정원</p>";
+						}else{
+		                    programlist += "<p class='line2'><span class='state'>"+ (value.p_tableOfOrganization - value.p_reservationCount + value.p_canceledCount) +"명 예약가능</span> / "+ value.p_tableOfOrganization +"명 정원</p>";
+						}
+					}
+                    programlist += "</li>";
+				 });
+				$("#dayProgramsList").html(programlist);
+			}else{
+				alert(data.message);
+			}
+		},
+		error: function(request, status, err) {
+			alert('서버와의 통신이 실패했습니다.');
+			console.log("code:"+request.status+"\n"+"message:"+request.responseText+"\n"+"error:"+err);
+		}
+	});
+}
+
+function getCookie(name){
+	var nameOfCookie = name +'=';
+	var x = 0;
+	while ( x <= document.cookie.length ){
+		var y = (x+nameOfCookie.length);
+
+		if ( document.cookie.substring( x, y ) == nameOfCookie ) {
+			if ( (endOfCookie=document.cookie.indexOf( ';', y )) == -1 )
+				endOfCookie = document.cookie.length;
+			return unescape( document.cookie.substring( y, endOfCookie ) );
+		}
+		x = document.cookie.indexOf( ' ', x ) + 1;
+		if ( x == 0 ) break;
+	}
+	return '';
+}
+
+
+	
+	function openPop116(idx){
+		
+		 var scroll = "no"; 
+		var status = "top=0, left=0, width=600, height=302,resizable=no, status=no, menubar=no, toolbar=no, scrollbars="+ scroll;
+		window.open("/common/popup?p_idx="+idx, "popup116", status);
+
+		$("#b_idx").val(idx);
+		$("#frm").attr("action", "popup116");
+		$("#frm").submit();
+	}
+
+	if ( getCookie( 'popup116' ) != 'done' ) {
+		openPop116('116');
+	}
+	
+
+
+</script>
+</head>
+
+<body class="bg_index">
+<ul id="accessibility">
+	<li><a href="#content">본문 바로가기</a></li>
+	<li><a href="#skip_lnb">메인메뉴 바로가기</a></li>
+	<li><a href="#snb_wrap">서브메뉴 바로가기</a></li>
+</ul>
+
+<div id="wrap">
+
+
+
+
+<!-- Pc header  -->
+<div id="header_wrap">
+	<header id="header">
+		<h1 class="logo">
+			<a href="/">판교환경생태학습원</a>
+		</h1>
+		<nav>
+			<div id="skip_lnb" class="lnb_wrap">
+				<ul class="lnb">
+					<li><a href="/info/info" class="menu1">이용안내</a>
+						<div id="depth1" class="lnb_depth">
+							<ul>
+								<li><a href="/info/info">이용시간 및 휴관일</a></li>
+								<li><a href="/info/guide1">단체관람 안내</a></li>
+								<li><a href="/info/guide2">교육참여 안내</a></li>
+								<li><a href="/info/faq">FAQ</a></li>
+								<li><a href="/info/location">오시는 길</a></li>
+							</ul>
+						</div></li>
+					<li><a href="/exhibit/program1List" class="menu2">전시</a>
+						<div id="depth2" class="lnb_depth">
+							<ul>
+								<li><a href="/exhibit/program1List">상설전시</a></li>
+								<li><a href="/exhibit/program2List">기획전시</a></li>
+								<li><a href="/exhibit/resList">전시관람 예약하기</a></li>
+								<li><a href="/etc/confirm">예약확인</a></li>
+							</ul>
+						</div></li>
+					<li><a href="/education/program1" class="menu3">교육</a>
+						<div id="depth3" class="lnb_depth">
+							<ul>
+								<li><a href="/education/program1">생태환경 교육프로그램</a></li>
+								<li><a href="/education/program2">환경전문봉사자 교육프로그램</a></li>
+								
+								<li><a href="/education/resStep1">교육프로그램 예약하기</a></li>
+								<li><a href="/etc/confirm">예약확인</a></li>
+								<li><a href="/education/reviewList">교육후기</a></li>
+							</ul>
+						</div></li>
+					<li><a href="/community/noticeList" class="menu4">소식</a>
+						<div id="depth4" class="lnb_depth">
+							<ul>
+								<li><a href="/community/noticeList">공지사항</a></li>
+								<!-- <li><a href="/community/newsList">언론보도</a></li> -->
+								<li><a href="/community/galleryList">갤러리</a></li>
+								
+								<li><a href="/community/freeList">자유게시판</a></li>
+								<li><a href="/community/weeklyList">위클리뉴스</a></li>
+								<!-- <li><a href="/community/plantList">식물이야기</a></li> -->
+							</ul>
+						</div></li>
+					<li><a href="/intro/intro" class="menu5">학습원 소개</a>
+						<div id="depth5" class="lnb_depth">
+							<ul>
+								<li><a href="/intro/intro">인사말</a></li>
+								<li><a href="/intro/ci">CI 및 캐릭터 소개</a></li>
+								<li><a href="/intro/vision">비전 및 주요운영</a></li>
+								<li><a href="/intro/operation">운영인력</a></li>
+								<li><a href="/intro/facility">주요시설</a></li>
+							</ul>
+						</div></li>
+				</ul>
+			</div>
+		</nav>
+
+		<div class="gnb">
+			
+			<a href="/etc/login" class="btn">로그인</a>
+			<a href="/etc/join" class="btn">회원가입</a>
+			
+
+			
+
+			<a href="//www.instagram.com/pangyoeco" class="insta" target="_blank" title="인스타그램 새창이동"><img src="/resources/images/common/icon_hd_gnb1.png" alt="인스타그램"></a>
+			<a href="//www.facebook.com/pangyoecocenter" class="fb" target="_blank"	title="페이스북 새창이동"><img src="/resources/images/common/icon_hd_gnb2.png" alt="페이스북"></a>
+			<a href="https://www.youtube.com/channel/UCS6DTeT-w2ZlaLmLmxhVvYw" class="youtube" target="_blank"	title="유튜브 새창이동"><img src="/resources/images/common/icon_hd_gnb3.png" alt="유튜브"></a>
+			<a href="/etc/confirm" class="btn_cnf">예약확인하기</a>
+		</div>
+
+	</header>
+</div>
+<!-- /Pc header  -->
+
+<!-- Mobile header  -->
+<nav id="mo_header">
+	<h2 class="skip">모바일용 메뉴</h2>
+	<div id="slide-out" class="side-nav fixed mo_menu">
+		<div class="mo_lnb">
+			<ul>
+				
+				<li><a href="/etc/login">로그인</a></li>
+				<li><a href="/etc/join">회원가입</a></li>
+				
+
+				
+				<li><a href="/etc/confirm">예약확인</a></li>
+			</ul>
+		</div>
+
+		<ul class="collapsible collapsible-accordion depth1">
+			<li><a href="#info" class="collapsible-header sub">이용안내</a>
+				<div class="collapsible-body depth2">
+					<ul>
+						<li><a href="/info/info">이용시간 및 휴관일</a></li>
+						<li><a href="/info/guide1">단체관람 안내</a></li>
+						<li><a href="/info/guide2">교육관람 안내</a></li>
+						<li><a href="/info/faq">FAQ</a></li>
+						<li><a href="/info/location">오시는 길</a></li>
+					</ul>
+				</div></li>
+			<li><a href="#exhibit" class="collapsible-header">전시</a>
+				<div class="collapsible-body depth2">
+					<ul>
+						<li><a href="/exhibit/program1List">상설전시</a></li>
+						<li><a href="/exhibit/program2List">기획전시</a></li>
+						<li><a href="/exhibit/resList">단체관람 예약하기</a></li>
+						<li><a href="/etc/confirm">예약확인</a></li>
+					</ul>
+				</div></li>
+			<li><a href="#edu" class="collapsible-header sub">교육</a>
+				<div class="collapsible-body depth2">
+					<ul>
+						<li><a href="/education/program1">생태환경 교육프로그램</a></li>
+						<li><a href="/education/program2">자원봉사 교육프로그램</a></li>
+						<li><a href="/education/resStep1">교육프로그램 예약하기</a></li>
+						<li><a href="/etc/confirm">예약확인</a></li>
+						<li><a href="/education/reviewList">교육후기</a></li>
+					</ul>
+				</div></li>
+			<li><a href="#news" class="collapsible-header sub">소식</a>
+				<div class="collapsible-body depth2">
+					<ul>
+						<li><a href="/community/noticeList">공지사항</a></li>
+						<li><a href="/community/newsList">언론보도</a></li>
+						<li><a href="/community/galleryList">갤러리</a></li>
+						<!-- <li><a href="/community/qnaList">문의게시판</a></li> -->
+						<li><a href="/community/freeList">자유게시판</a></li>
+						<li><a href="/community/weeklyList">위클리뉴스</a></li>
+						<li><a href="/community/plantList">식물이야기</a></li>
+					</ul>
+				</div></li>
+			<li><a href="#intro" class="collapsible-header sub">학습원 소개</a>
+				<div class="collapsible-body depth2">
+					<ul>
+						<li><a href="/intro/intro">인사말</a></li>
+						<li><a href="/intro/ci">CI 및 캐릭터 소개</a></li>
+						<li><a href="/intro/vision">비전 및 주요운영</a></li>
+						<li><a href="/intro/operation">운영인력</a></li>
+						<li><a href="/intro/facility">주요시설</a></li>
+					</ul>
+				</div></li>
+			<li><a href="#service" class="collapsible-header sub">홈페이지 서비스</a>
+				<div class="collapsible-body depth2">
+					<ul>
+						
+						<li><a href="/etc/login">로그인</a></li>
+						<li><a href="/etc/join">회원가입</a></li>
+						<li><a href="/etc/searchId">아이디찾기</a></li>
+						<li><a href="/etc/searchPw">비밀번호찾기</a></li>
+						
+						
+						<li><a href="/etc/priv">개인정보처리방침</a></li>
+						<li><a href="/etc/email">이메일무단수집거부</a></li>
+						<li><a href="/etc/terms">이용약관</a></li>
+					</ul>
+				</div></li>
+		</ul>
+	</div>
+	<a href="#menu" data-activates="slide-out"
+		class="button-collapse btn_menu"><i class="fa fa-bars"
+		aria-hidden="true"></i><span class="skip">전체메뉴</span></a> <a href="/"
+		class="btn_home"><i class="fa fa-home" aria-hidden="true"></i><span
+		class="skip">메인화면</span></a>
+	<h2 class="tit">판교환경생태학습원</h2>
+</nav>
+<!-- /Mobile header  -->
+
+
+<div id="mcontainer">
+  <div id="mcon1_wrap">
+    <div class="mcon1">
+      <div class="top_news">
+        <div class="cate">공 지</div>
+        <div class="tit dot3"><a href="#noticeList" onclick="goNoticeView('1168');">판교환경생태학습원 2027년 1월 단체 프로그램 예약 안내</a></div>
+        <a href="#noticeList" onclick="goNoticeView('1168');" class="more">자세히보기</a>
+      </div>
+      <div class="top_sec">
+        <div class="calrendar">
+          <div class="head">
+            <h3>2026년 12월 예약현황</h3>
+            <div class="btn">
+              <a href="#prevMonth" onclick="goPrevMonth();" class="prev"><img src="/images/main/btn_prev3.png" alt="이전달 보기"></a>
+              <a href="#nextMonth" onclick="goNextMonth();" class="next"><img src="/images/main/btn_next3.png" alt="다음달 보기"></a>
+            </div>
+          </div>
+          <div class="body">
+            <table class="tbl_main_prg">
+              <caption> 예약현황 </caption>
+              <colgroup>
+              <col style="width:auto;">
+              <col style="width:14.2%">
+              <col style="width:14.2%">
+              <col style="width:14.2%">
+              <col style="width:14.2%">
+              <col style="width:14.2%">
+              <col style="width:14.2%">
+              </colgroup>
+              <thead>
+                <tr>
+                  <th scope="col" class="sunday">일</th>
+                  <th scope="col">월</th>
+                  <th scope="col">화</th>
+                  <th scope="col">수</th>
+                  <th scope="col">목</th>
+                  <th scope="col">금</th>
+                  <th scope="col">토</th>
+                </tr>
+              </thead>
+              <tbody id="calList">
+              <tr>
+				
+				
+				<td></td>
+				
+				<td></td>
+				
+				
+
+				
+				
+				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-01')" class="program_show">1</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-02')" class="program_show">2</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-03')" class="program_show">3</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-04')" class="program_show">4</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-05')" class="program_show">5</a>
+				
+				</td>
+ 				
+ 				
+ 				</tr><tr>
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-06')" class="program_show">6</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day ">
+				
+				7
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-08')" class="program_show">8</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-09')" class="program_show">9</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-10')" class="program_show">10</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-11')" class="program_show">11</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-12')" class="program_show">12</a>
+				
+				</td>
+ 				
+ 				
+ 				</tr><tr>
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-13')" class="program_show">13</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day ">
+				
+				14
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-15')" class="program_show">15</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-16')" class="program_show">16</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-17')" class="program_show">17</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-18')" class="program_show">18</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-19')" class="program_show">19</a>
+				
+				</td>
+ 				
+ 				
+ 				</tr><tr>
+ 				
+ 				
+				
+
+				<td class="day active  today">
+				<a href="#show" onclick="showDiv('2026-12-20')" class="program_show">20</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day ">
+				
+				21
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-22')" class="program_show">22</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-23')" class="program_show">23</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-24')" class="program_show">24</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day ">
+				
+				25
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-26')" class="program_show">26</a>
+				
+				</td>
+ 				
+ 				
+ 				</tr><tr>
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-27')" class="program_show">27</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day ">
+				
+				28
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-29')" class="program_show">29</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-30')" class="program_show">30</a>
+				
+				</td>
+ 				
+ 				
+ 				
+				
+
+				<td class="day active ">
+				<a href="#show" onclick="showDiv('2026-12-31')" class="program_show">31</a>
+				
+				</td>
+ 				
+ 				
+ 				
+
+ 				
+ 				
+ 				
+ 				<td></td>
+ 				
+ 				<td></td>
+ 				
+ 				
+ 				</tr>
+
+              </tbody>
+            </table>
+          <!--
+          ※ 달력 상태값
+          유효날짜 : <td class="day">
+          오늘 : <td class="today">
+          교육이 있는 날짜 : <td class="active">
+          -->
+          </div>
+        </div>
+        <div class="btn_prg">
+          <a href="/education/resStep1" class="btn1">교육프로그램<br>예약하기</a>
+          <a href="/exhibit/resList" class="btn2">전시관람<br>예약하기</a>
+        </div>
+
+        <!-- 프로그램 상세보기 -->
+        <div id="programList" class="program_list">
+          <div class="head">
+            <h3><span id="selMonth"></span>월 <span id="selDay"></span>일 프로그램</h3>
+            <a href="#close" class="program_hide">닫기</a>
+          </div>
+          <div class="body">
+          <ul id="dayProgramsList">
+
+          </ul>
+          </div>
+        </div>
+        <!--
+        ※ 프로그램 상세보기 카테고리
+        <span class="cate1">개인프로그램</span>
+        <span class="cate2">가족프로그램</span>
+        <span class="cate3">교육단체프로그램</span>
+        <span class="cate4">전시단체프로그램</span>
+       -->
+      </div>
+    </div>
+
+    <div class="m_weather">
+      <div class="inner">
+
+        <!-- 현재 날씨(온도) -->
+        <div class="temp">
+        	<img src="/images/main/w_icon1.png" id="curClimateIcon" alt="맑음">
+          <span class="tp" id="curTemp"></span>
+          <span class="text">분당구 현재 날씨 <i id="curClimateStr"></i></span>
+        </div>
+
+        <!-- 미세먼지 -->
+        <div class="dust">
+          <ul>
+            <li>
+              <span class="text">미세먼지<i id="curDustStr"></i></span>
+              <img src="/images/main/img_weather_smile1.png" id="curDustStrIcon" alt="좋음">
+            </li>
+            <li>
+              <span class="text">초미세먼지<i id="curDust2Str"></i></span>
+              <img src="/images/main/img_weather_smile1.png" id="curDust2StrIcon" alt="좋음">
+            </li>
+          </ul>
+        </div>
+
+
+        <div class="time_box">
+          <!-- 현재시간 -->
+          <div class="time">
+            <span class="text" id="dpTime"></span>
+            <span class="etc" id="dpAMPM"></span>
+          </div>
+          <!-- 이용시간 -->
+          <div class="info">
+            <span class="state open" id="openTag">개관중</span>
+
+            <span class="txt">
+              <i>이용시간</i>
+              오전 10시~오후 5시
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 메인배너 시작 -->
+    <h2 class="skip">메인배너</h2>
+    <div class="slide_mbnnr owl-carousel owl-theme owl-loaded">
+      <div class="owl-stage-outer">
+		<div class="owl-stage">
+			
+			
+			<div class="owl-item" style="background:url('/resources/upload/ppark_MainBanner/202612/79ff7a96fbef4c988f8b9db3820d1b24.png') no-repeat center top;">
+				<a href="https://ppark.seongnam.go.kr:10013/education/resStep1" target="_blank"><span>2027년 1월 프로그램 예약 안내</span></a>
+				
+			</div>
+			
+			<div class="owl-item" style="background:url('/resources/upload/ppark_MainBanner/202612/99fb147820624d059dcd5b07a43df22e.png') no-repeat center top;">
+				
+				<span>크리스마스 특별 프로그램 안내용 배너</span>
+			</div>
+			
+			<div class="owl-item" style="background:url('/resources/upload/ppark_MainBanner/202612/b6c952f328764805bf771b7e8c7026ab.jpg') no-repeat center top;">
+				<a href="https://blog.naver.com/sntjdska123/224491363963" target="_blank"><span>성남시 수상 홍보</span></a>
+				
+			</div>
+			
+			<div class="owl-item" style="background:url('/resources/upload/ppark_MainBanner/202204/dcf9a98e605544459416a93b5630860f.jpg') no-repeat center top;">
+				
+				<span>메인배너</span>
+			</div>
+			
+			
+		</div>
+      </div>
+    </div>
+    <!-- /메인배너 끝 -->
+  </div>
+
+  <!-- 프로그램 리스트 -->
+  <iframe src="program_list" frameborder="0" scrolling="no" id="program_list" name="program_list" title="환경 교육 및 전시 프로그램 안내"></iframe>
+
+    <div id="mcon3_wrap">
+    <div class="mcon3">
+
+      <div class="notice_box">
+
+        <!-- 에코뉴스 -->
+        <div class="left_sec">
+          <div class="head">
+            <h3>
+              <span class="txt">PANGYO ECO-CENTER</span>
+              <span class="tit">WEEKLY NEWS</span>
+            </h3>
+          </div>
+          <div class="body">
+          <div class="slide_news owl-carousel owl-theme owl-loaded">
+            <div class="owl-stage-outer">
+              <ul class="owl-stage">
+              	
+				
+                <li class="owl-item">
+                	
+                	<a href="https://m.snvision.seongnam.go.kr/23738" target="_blank">
+						
+						
+                		<img src="/resources/upload/ppark_BOARD_weeklynews/202612/e210ae70d0ec4f2c917d4a921d78fd6b.jpg"  width="234" height="285" alt="비전성남_신시장_est포럼.jpg" />
+                		
+	                	<span class="tit dot3">성남 찾은 UNCRD 대표단…유엔 지속가능교통(EST) 포럼 성공 개최 협력 논의</span>
+                	</a>
+	                <a href="/community/weeklyList"><span class="more">더보기</span></a>
+                </li>
+                
+                <li class="owl-item">
+                	
+                	<a href="https://m.snvision.seongnam.go.kr/23725" target="_blank">
+						
+						
+                		<img src="/resources/upload/ppark_BOARD_weeklynews/202611/e809c28edd4e44a48c86157e5f9881b2.jpg"  width="234" height="285" alt="비전성남_신시장_자원순환.jpg" />
+                		
+	                	<span class="tit dot3">성남시, 시민 호응 속 다회용품 지원 확대… 자원순환 문화 확산</span>
+                	</a>
+	                <a href="/community/weeklyList"><span class="more">더보기</span></a>
+                </li>
+                
+                <li class="owl-item">
+                	
+                	<a href="https://m.snvision.seongnam.go.kr/23714" target="_blank">
+						
+						
+                		<img src="/resources/upload/ppark_BOARD_weeklynews/202611/ce43619610ab4c9287646342e96f36fd.jpg"  width="234" height="285" alt="비전성남_신시장수상.jpg" />
+                		
+	                	<span class="tit dot3">성남시, ‘그린 애플 어워즈’ 최고 영예인 ‘챔피언 오브 챔피언스’ 수상</span>
+                	</a>
+	                <a href="/community/weeklyList"><span class="more">더보기</span></a>
+                </li>
+                
+                
+              </ul>
+            </div>
+          </div>
+          <div class="news_ctrl">
+            <a href="#prev" class="news_prev"><img src="../images/main/btn_prev2.png" alt="이전 뉴스 보기" /></a>
+            <a href="#next" class="news_next"><img src="../images/main/btn_next2.png" alt="다음 뉴스 보기" /></a>
+          </div>
+          </div>
+
+      </div>
+      <!-- /에코뉴스 -->
+
+
+      <!-- 공지사항 -->
+      <div class="center_sec">
+        <div class="notice con_box">
+          <h3>공지사항</h3>
+			
+				
+				
+		          <div class="top_notice">
+		            <a href="#goNoticeView" onclick="goNoticeView('1169')">
+		            <span class="tit">12월 25일 크리스마스 특별 프로그램 운영 안내</span>
+		            <span class="desc dot3"></span>
+		            <span class="date">2026.12.02</span>
+		            </a>
+		          </div>
+				
+				
+				
+
+			
+				
+				<ul class="notice_list">
+				
+		            <li><a href="#goNoticeView" onclick="goNoticeView('1168')"><span class="tit">판교환경생태학습원 2027년 1월 단체 프로그램 예약 안내</span> <span class="date">2026.11.29</span></a></li>
+				
+
+			
+				
+				
+				
+		            <li><a href="#goNoticeView" onclick="goNoticeView('1167')"><span class="tit">판교환경생태학습원 2027년 1월 가족 프로그램 예약 안내</span> <span class="date">2026.11.29</span></a></li>
+				
+
+			
+				
+				
+				
+		            <li><a href="#goNoticeView" onclick="goNoticeView('1166')"><span class="tit">판교환경생태학습원 열수송관공사 안내</span> <span class="date">2026.11.17</span></a></li>
+				
+
+			
+				
+				
+				
+		            <li><a href="#goNoticeView" onclick="goNoticeView('1164')"><span class="tit">기획전시 - 판교노인종합복지관과 함께하는 생태 사진전(11월 22일까지)</span> <span class="date">2026.11.13</span></a></li>
+				
+
+			
+			</ul>
+		
+          <a href="/community/noticeList" class="more">더보기</a>
+        </div>
+
+        <!-- 이용시간 안내 -->
+        <div class="info con_box">
+          <h3>이용시간 안내</h3>
+          <dl>
+            <dt class="icon1">관람시간</dt>
+            <dd>10 ~ 17시</dd>
+            <dt class="icon2">휴관일</dt>
+            <dd>1월 1일, 설날, 추석, <br>매주 월요일
+            <p>(공휴일 또는 연휴인 경우는 그 다음날)</p>
+            </dd>
+            <dt class="icon3">입장료</dt>
+            <dd>무료</dd>
+            <dt class="icon4">문의</dt>
+            <dd>031-8016-0100</dd>
+          </dl>
+          <a href="/info/info" class="more">더보기</a>
+        </div>
+        <div class="location con_box">
+          <h3>찾아오시는 길</h3>
+          <p>판교환경생태학습원 오시는 방법에<br>대해 안내해드립니다.</p>
+          <a href="/info/location" class="btn_go">보러가기</a>
+          <a href="/info/location" class="more">더보기</a>
+        </div>
+      </div>
+
+      <!-- 갤러리,학습원 투어하기 -->
+      <div class="right_sec">
+        <div class="gallery">
+          <div class="head">
+          <h3><a href="/community/galleryList">GALLERY</a></h3>
+          <p><a href="#galleryView" onclick="goGalleryView('1897')">[교육후기] 가치찾는 에코공방 7~8월</a></p>
+          </div>
+          <div class="thumb">
+			
+			
+			<img src="/resources/upload/ppark_BOARD_gallery/202610/9eb781a1704946c48463308e93b3b61b.jpg" width="120" alt="[교육후기] 가치찾는 에코공방 7~8월" />
+			
+          <!-- <img src="/images/main/img_gallery.jpg" alt="가족과 함께하는 에코키즈 카페" /> -->
+          </div>
+        </div>
+        <div class="tour con_box">
+          <h3>판교환경생태학습원 투어하기</h3>
+          <p>360도 파노라마를 통해<br>생생한 현장을 느껴보세요!</p>
+          <a href="https://look360.kr/vr/ggtour_ppark_seongnam" class="btn_go" target="_blank" title="새창이동">보러가기</a>
+          <a href="https://look360.kr/vr/ggtour_ppark_seongnam" class="more" target="_blank" title="새창이동">더보기</a>
+        </div>
+      </div>
+
+    </div>
+    <!-- /notice_box -->
+    </div>
+  </div>
+
+  <!-- 소셜미디어 -->
+  <div id="mcon4_wrap">
+    <div class="mcon4">
+      <h3>판교갤러리</h3>
+      <div class="social">
+
+         <ul class="gallery">
+         
+			
+			
+          
+          
+			
+          <li>
+             <a href="#galleryView" onclick="goGalleryView('1896')">
+              <span class="tit">[교육후기] 안녕 숲속 친구들 7~9월</span>
+              <span class="thumb">
+			
+			
+			<img src="/resources/upload/ppark_BOARD_gallery/202610/ef6deee38f2846168f93e5598bc515b0.jpg" width="120" alt="[교육후기] 안녕 숲속 친구들 7~9월" />
+			
+              </span>
+            </a>
+          </li>
+          
+          
+          
+			
+          <li>
+             <a href="#galleryView" onclick="goGalleryView('1895')">
+              <span class="tit">[교육후기] 쓰레기통요정 7~9월</span>
+              <span class="thumb">
+			
+			
+			<img src="/resources/upload/ppark_BOARD_gallery/202610/4698fe558ded4dd6b20634a634e45f01.jpg" width="120" alt="[교육후기] 쓰레기통요정 7~9월" />
+			
+              </span>
+            </a>
+          </li>
+          
+          
+          
+			
+          <li>
+             <a href="#galleryView" onclick="goGalleryView('1894')">
+              <span class="tit">여름방학 특강 &lt;여름이 좋아&gt; 나무 아래 툭! 무엇이 떨어졌을까?</span>
+              <span class="thumb">
+			
+			
+			<img src="/resources/upload/ppark_BOARD_gallery/202609/191de0d0e548415cbc49b5ae7a5c1731.png" width="120" alt="여름방학 특강 &lt;여름이 좋아&gt; 나무 아래 툭! 무엇이 떨어졌을까?" />
+			
+              </span>
+            </a>
+          </li>
+          
+          
+          
+          
+
+          
+        </ul>
+        <div class="insta">
+          <p>판교환경생태학습원의<br>다양한 소식을 SNS를 통해<br>만나보세요!</p>
+          <div class="go_site">
+            <a href="//www.facebook.com/pangyoecocenter" target="_blank" title="페이스북 새창이동"><img src="/images/main/h3_facebook.png" alt="facebook"></a>
+            <a href="//www.instagram.com/pangyoeco" target="_blank" title="인스타그램 새창이동"><img src="/images/main/h3_instargram.png" alt="Instargram"></a>
+            <a href="https://www.youtube.com/channel/UCS6DTeT-w2ZlaLmLmxhVvYw" target="_blank" title="유튜브 새창이동"><img src="/images/main/h3_youtube.png" alt="Youtube" class="yt"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 롤배너 -->
+  <div id="mcon5_wrap">
+    <div class="mcon5">
+      <h2 class="skip">롤배너</h2>
+      <div class="slide_ftbnnr owl-carousel owl-theme owl-loaded">
+        <div class="owl-stage-outer">
+          <ul class="owl-stage">
+				
+				
+		            <li class="owl-item">
+		            	<a href="https://www.seongnam.go.kr/" target="_blank" title="새창열림">
+		            	<img src="/resources/upload/ppark_MainSiteLink/201907/4d68dcc57dc6425daaa8b8d9d564de20.png" alt="성남시청">
+		            	</a>
+		            </li>
+				
+		            <li class="owl-item">
+		            	<a href="https://mpark.seongnam.go.kr:10003/" target="_blank" title="새창열림">
+		            	<img src="/resources/upload/ppark_MainSiteLink/201907/ca9f1d93003a4f00a00d9736efdaf1f4.png" alt="맹산환경생태학습원">
+		            	</a>
+		            </li>
+				
+		            <li class="owl-item">
+		            	<a href="https://epark.seongnam.go.kr:10010/" target="_blank" title="새창열림">
+		            	<img src="/resources/upload/ppark_MainSiteLink/201907/1fbf203e60d146dfb0221b08e68b83e5.png" alt="은행식물원">
+		            	</a>
+		            </li>
+				
+		            <li class="owl-item">
+		            	<a href="https://eco.seongnam.go.kr:10024/" target="_blank" title="새창열림">
+		            	<img src="/resources/upload/ppark_MainSiteLink/201907/3c7be602f9d34306bbdaf97214568f9c.png" alt="에코성남">
+		            	</a>
+		            </li>
+				
+		            <li class="owl-item">
+		            	<a href="https://mcee.go.kr/" target="_blank" title="새창열림">
+		            	<img src="/resources/upload/ppark_MainSiteLink/202611/4ca8a33d0e494bb3b38057c9159db254.png" alt="기후에너지환경부">
+		            	</a>
+		            </li>
+				
+				
+          </ul>
+        </div>
+    </div>
+
+      <div class="ftbnnr_ctrl">
+        <a href="#play" class="ftbnnr_play"><img src="../images/main/btn_ftbnnr1.png" alt="롤배너 시작하기" /></a>
+        <a href="#stop" class="ftbnnr_stop"><img src="../images/main/btn_ftbnnr2.png" alt="롤배너 멈추기" /></a>
+        <a href="#prev" class="ftbnnr_prev"><img src="../images/main/btn_ftbnnr3.png" alt="이전 롤배너 보기" /></a>
+        <a href="#next" class="ftbnnr_next"><img src="../images/main/btn_ftbnnr4.png" alt="다음 롤배너 보기" /></a>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+
+
+
+<!-- footer -->
+<footer id="footer_wrap">
+<div class="footer">
+  <div class="ft_menu">
+    <a href="/etc/priv" class="color-red">개인정보처리방침</a>
+    <a href="/etc/email">이메일무단수집거부</a>
+    <a href="/etc/terms">이용약관</a>
+  </div>
+  <address>
+    <p class="addr"><span>경기도 성남시 분당구 대왕판교로 645번길 21 (삼평동)</span> <span>TEL 031-8016-0100</span> <span>FAX 031-8016-0550</span></p>
+    <p class="copy">COPYRIGHT(C) 2015 PANGYO ECO CENTER. ALL RIGHT RESERVED.</p>
+  </address>
+</div>
+</footer>
+<script src="/common/js/default.js"></script>
+
+
+</div>
+
+<form name="calFrm" id="calFrm" method="post" >
+<input type="hidden" name="csrf_token_foot" value="sCHUnl0t62fCuv388i_KAjxPPi3BR7oOnx9xgbmBKw0" />
+<input type="hidden" name="curYear" id="curYear" value="2026" >
+<input type="hidden" name="curMonth" id="curMonth" value="12" >
+<input type="hidden" name="p_date" id="p_date" />
+<input type="hidden" name="p_idx" id="p_idx" />
+</form>
+
+<form name="programInfoDivFrm"  id="programInfoDivFrm" method="post">
+<input type="hidden" name="csrf_token_foot" value="sCHUnl0t62fCuv388i_KAjxPPi3BR7oOnx9xgbmBKw0" />
+<input type="hidden" name="p_type" id="p_type" />
+</form>
+
+<form name="boardFrm" id="boardFrm" method="post" >
+<input type="hidden" name="csrf_token_foot" value="sCHUnl0t62fCuv388i_KAjxPPi3BR7oOnx9xgbmBKw0" />
+<input type="hidden" name="b_idx" id="b_idx"  >
+</form>
+
+</body>
+</html>

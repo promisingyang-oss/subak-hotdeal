@@ -1,0 +1,1066 @@
+
+
+
+
+
+
+
+	
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<title>
+	
+		
+		전시관 : 호수공원 &gt; 공원시설 &gt; 전시관
+	
+</title>
+<!-- customize -->
+					<link rel="stylesheet" type="text/css" href="/resources/openworks4/css/openworks4-custom.css">
+    <script type="text/javascript">var CTX_PATH="";</script>
+					<!-- jquery core -->
+					<script type="text/javascript" src="/resources/common/js/jquery-1.11.3.min.js"></script>
+					<script type="text/javascript" src="/resources/libs/jquery-ui-1.11.3.custom/jquery-ui.min.js"></script>
+
+					<!-- 설정 동기화 -->
+					<script type="text/javascript" src="/component/js/ND_globalConfig.do" ></script>
+					<script type="text/javascript" src="/component/js/ND_massageConfig.do" ></script>
+
+					<!-- Openworks 공통 메소드 -->
+					<script type="text/javascript" src="/resources/openworks4/js/openworks.global.js"></script>
+					<script type="text/javascript" src="/resources/openworks4/js/openworks.message.js"></script>
+					<script type="text/javascript" src="/resources/openworks4/js/openworks.initialize.js"></script>
+
+					<!-- 쿠키 라이브러리 -->
+					<script type="text/javascript" src="/resources/libs/js-cookie-1.5.1/js.cookie.js"></script>
+					<!-- SNS/url복사/프린트 -->
+					<script type="text/javascript" src="/resources/common/js/snsCopyPrint.js"></script>
+					<script type="text/javascript" src="/resources/common/js/jquery.mb.browser.min.js"></script>
+					<script type="text/javascript" src="/resources/common/js/jquery.printElement.min.js"></script>
+    <!-- 호수공원 스타일시트 -->
+					<link href="/resources/park/css/common.css" rel="stylesheet" type="text/css">
+					<link href="/resources/park/css/content.css" rel="stylesheet" type="text/css">
+					<link href="/resources/park/css/default.css" rel="stylesheet" type="text/css">
+					<link href="/resources/park/css/layout.css" rel="stylesheet" type="text/css">
+    <!-- 호수공원 스크립트 -->
+					<script type="text/javascript" src="/resources/www/js/jquery.easing.1.3.min.js"></script>
+					<script type="text/javascript" src="/resources/www/js/slick.min.js"></script>
+					<script type="text/javascript" src="/resources/www/js/calendar.js"></script>
+					<link rel="stylesheet" href="/resources/park/js/plugin/swiper/swiper.css">
+					<script type="text/javascript"  src="/resources/park/js/plugin/swiper/swiper.min.js"></script>
+					<link rel="stylesheet" href="/resources/park/css/layout_2023.css">
+					<link rel="stylesheet" href="/resources/park/css/main_2023.css">
+					<script type="text/javascript"  src="/resources/park/js/style.js"></script>
+    
+<script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=39df0bd65393ea8c5936262b09ad0898&libraries=services"></script>
+    <script type="text/javascript" src="/resources/libs/form-3.51.0/jquery.form.js"></script>
+    
+
+<script type="text/javascript" src="/resources/www/js/jquery.bxslider.min.js"></script>
+<link rel="stylesheet" type="text/css" href="/resources/www/css/calendar_new.css" >
+<script type="text/javascript" src="/resources/www/js/calendar_new.js"></script>
+
+<!-- 검색어입력란 위치 조정 -->
+<style type="text/css">
+	#global-search {
+		top: -52px;
+	}
+</style>
+
+
+<script type="text/javascript">
+	var CTX_PATH="";
+</script>
+
+
+<meta name="keywords" content="전시관" />
+<meta name="description" content="전시관" />
+
+
+
+
+
+<!-- 접속로그 수집영역 START --%
+<script type="text/javascript">
+	var anlzSessionId = "%=session.getId()%>";
+	var anlzClientIp = "%=request.getRemoteAddr()%>";
+	var anlzMenuCode = "{UserMenu.userMenuCode}";
+</script>
+<script type="text/javascript" src="%=request.getContextPath()%>/resources/openworks4/js/analyze/tracker.js"></script -->
+
+
+<script type="text/javascript">
+//<![CDATA[
+		(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+			(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+			m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+		})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+	ga('create', 'UA-51407050-1', 'goyang.go.kr');
+	ga('require', 'displayfeatures');
+	ga('send', 'pageview');
+	/* 시계 표시 기능 시작 */
+	var sessPageEndingDateTime = 30 * 60 * 1000;    // 30분
+	setInterval(function () {
+		sessPageEndingDateTime = sessPageEndingDateTime - 1000;
+		if (sessPageEndingDateTime > 0) {
+			var one_second = 1000;
+			var one_minute = one_second * 60;
+			var one_hour = one_minute * 60;
+			var one_day = one_hour * 24;
+			var ellipse_time = fillNumberToTwoChar(Math.floor(((sessPageEndingDateTime % one_day) % one_hour) / one_minute)) + ':' +
+			fillNumberToTwoChar(Math.floor((((sessPageEndingDateTime % one_day) % one_hour) % one_minute) / one_second));
+			// 표시영역에 시간출력
+			$(".remain-time").html(ellipse_time);
+		}
+	}, 1000);
+
+	// 분,초 1자리일경우 0붙여 2자리로 출력
+	function fillNumberToTwoChar(num) {
+		if (num < 10) {
+			return '0' + num;
+		} else {
+			return num;
+		}
+	};
+	/* 시계 표시 기능 끝 */
+
+	/* 휴면 시간 검사 기능 시작 */
+	setInterval(function() {
+		$.ajax({
+			url: '/www/user/login/ND_idleCheck.do',
+			//data: $("#dataForm").serialize(),
+			dataType: "json",
+			method: 'POST',
+			success: function(response) {
+				if (response.result == true) {
+					if (response.value == null) {
+						return;
+					}
+
+					if (response.value.noticeFlag == "0") {
+						//console.debug("안내함.");
+						$("#userNmExt").html(response.value.userNm);
+						$("#layer-extension").show();
+						return;
+					} else if ( response.value.noticeFlag == "1" ) {
+						//console.debug("로그아웃 됨");
+						$("#layer-extension").hide();
+						$("#layer-extension2").show();
+						return;
+					} else {
+						//console.debug("아무일도 안함.");
+						return;
+					}
+				}
+			},
+			error: function(){
+				//console.debug("에러남.");
+			}
+		})
+	}, 60000 );
+	/* 휴면 시간 검사 기능 끝 */
+
+	function loginExtension() {
+		$.ajax({
+			url: '/www/user/login/ND_loginExtension.do',
+			dataType: "json",
+			method: 'POST',
+			success: function(response) {
+				$("#layer-extension").hide();
+				sessPageEndingDateTime = 30 * 60 * 1000;
+				console.debug("로그인 연장 됨.");
+			},
+			error: function(){
+				console.debug("로그인 연장 실패.");
+			}
+		});
+	}
+
+	function NoLoginExtension() {
+		$(location).attr('href', '/www/user/login/ND_logoutAction.do');
+	}
+
+	function gotoLogin() {
+		$(location).attr('href', '/www/user/login/BD_loginForm.do');
+	}
+//]]>
+</script>
+<!-- blueworks 수집 -->
+<script type="text/javascript">
+	var _bwa = [];
+	_bwa.push(['setCollectorUrl', 'https://www.goyang.go.kr:8443/api/collector/goyang']);
+	_bwa.push(['setCustomerId', 'goyang']);
+	var d = document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+	g.type='text/javascript';
+	g.src='/resources/js/blueworksWebAgent-2.0-min.js';
+	g.async=g.defer=true;
+	s.parentNode.insertBefore(g,s);
+</script>
+
+</head>
+
+<body class="park-sub">
+	<header id="header">
+	<div class="park_wrap">
+		<h1 id="logo">
+			<a href="/park/index.do">
+				<img src="/resources/park/images/common/logo.png" class="default">
+				<img src="/resources/park/images/common/logo-w.png" class="main">
+				<img src="/resources/park/images/common/logo-mobile.png" class="mobile">
+				<span>일산호수공원</span>
+			</a>
+		</h1>
+
+		<div class="gnb_btn">
+			<button type="button">메뉴 열기</button>
+		</div>
+		<nav id="gnbWrap">
+				<div class="gnb_bg">&nbsp;</div>
+				<ul id="gnb">
+					
+						
+							
+								
+								
+								
+							
+
+							
+							
+								
+									
+										
+										
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+							
+
+							<li>
+								<a href="/park/park01/park01_1.jsp">공원소개</a>
+								<div class="subMenu">
+								<h3>공원소개</h3>
+								<ul>
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/park01/park01_1.jsp">인사말</a></li>
+											
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/park01/park01_2.jsp">공원현황</a></li>
+											
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/park01/park01_3.jsp">공원이용안내</a></li>
+											
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/park01/park01_5.jsp">공원금지행위</a></li>
+											
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/park01/park01_4.jsp">찾아오시는길</a></li>
+											
+										
+									</ul>
+								</div>
+							</li>
+						
+					
+						
+							
+								
+								
+								
+							
+
+							
+							
+								
+									
+										
+										
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+							
+
+							<li>
+								<a href="/park/park02/park02_1.jsp">공원시설</a>
+								<div class="subMenu">
+								<h3>공원시설</h3>
+								<ul>
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/park02/park02_1.jsp">공원명소</a></li>
+											
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/park02/park02_2.jsp">조각품</a></li>
+											
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/park02/park02_3.jsp">전시관</a></li>
+											
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/park02/park02_4.jsp">편의시설</a></li>
+											
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/park02/park02_5.jsp">산책길</a></li>
+											
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/park02/park02_6.jsp">체육시설</a></li>
+											
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/park02/park02_7.jsp">놀이터</a></li>
+											
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/park02/park02_8.jsp">노래하는분수대</a></li>
+											
+										
+									</ul>
+								</div>
+							</li>
+						
+					
+						
+							
+								
+								
+								
+							
+
+							
+							
+								
+									
+										
+										
+									
+								
+									
+								
+									
+								
+							
+
+							<li>
+								<a href="/park/user/bbs/BD_selectBbsList.do?q_bbsCode=1085">공원소식</a>
+								<div class="subMenu">
+								<h3>공원소식</h3>
+								<ul>
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/user/bbs/BD_selectBbsList.do?q_bbsCode=1085">공지사항</a></li>
+											
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/user/eventCldr/BD_selectEventCldrList.do">행사안내</a></li>
+											
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/user/bbs/BD_selectBbsList.do?q_bbsCode=1096">공원사진</a></li>
+											
+										
+									</ul>
+								</div>
+							</li>
+						
+					
+						
+							
+								
+								
+								
+							
+
+							
+							
+								
+									
+										
+										
+									
+								
+							
+
+							<li>
+								<a href="/park/park04/park04_4.jsp">공원프로그램</a>
+								<div class="subMenu">
+								<h3>공원프로그램</h3>
+								<ul>
+										
+											
+												
+													
+													
+													
+												
+												
+												
+												<li><a href="/park/park04/park04_4.jsp">작은결혼식</a></li>
+											
+										
+									</ul>
+								</div>
+							</li>
+						
+					
+				</ul>
+			</nav>
+			<ul id="util">
+				<!-- <li><a href="/park/park03/park03_5.jsp">실시간호수공원</a></li> -->
+				<li><a href="/www/index.do">고양특례시청</a></li>
+			</ul>
+		</div>
+	</header>
+
+	<aside id="breadcrumb">
+		<div class="inner">
+			<a href="#" id="btn-page-back" onclick="history.back();">뒤로가기</a>
+			
+
+
+
+
+<ol class="page-navigation">
+    
+        
+            
+                <li class="home"><a href="/park/index.do" title='일산호수공원 바로가기'>홈</a></li>
+            
+            
+        
+    
+        
+            
+            
+                
+                    
+                    
+                        
+                        
+                        
+                    
+                    
+                    
+                        
+                            
+                                
+                                
+                            
+                        
+                            
+                        
+                            
+                        
+                            
+                        
+                            
+                        
+                            
+                        
+                            
+                        
+                            
+                        
+                    
+                
+                
+                
+                <li><a href="/park/park02/park02_1.jsp" title='공원시설 바로가기'>공원시설</a></li>
+            
+        
+    
+    <li><span>전시관</span></li>
+</ol>
+
+
+
+			<dl class="page-share">
+				<dt><a href="#page-share-body" class="btn-share-open">페이지 공유 열기</a></dt>
+				<dd id="page-share-body">
+					<ul class="page-share-list">
+						<li><a href="#" onclick="fnShareSns(3);" title="네이버 밴드">밴드</a></li>
+						<li><a href="#" onclick="fnShareSns(4);" title="카카오스토리 공유">카카오스토리</a></li>
+						<li><a href="#" onclick="fnShareSns(2);" title="트위터 공유" >트위터</a></li>
+						<li><a href="#" onclick="fnShareSns(1);" title="페이스북 공유" >페이스북</a></li>
+						<li><a href="#" onclick="copyUrl(document.location.href);">주소복사</a></li>
+					</ul>
+					<button type="button" class="btn-share-close">페이지 공유 닫기</button>
+				</dd>
+			</dl>
+			<a href="#" title="컨텐츠 페이지 인쇄" class="btn-page-print">현재 컨텐츠 페이지 인쇄</a>
+			<input id="clip_target" type="text" value="" style="position:absolute;top:-9999em;" />
+		</div>
+	</aside>
+	<div id="container">
+		<aside id="sidebar">
+			<h2 id="sidebar-title">공원시설</h2>
+			<nav id="snb">
+				<ul>
+					
+						
+						<li class="">
+							
+								
+								
+								
+							
+
+							
+							
+
+							<a href="/park/park02/park02_1.jsp">공원명소</a>
+							
+						</li>
+					
+						
+						<li class="">
+							
+								
+								
+								
+							
+
+							
+							
+
+							<a href="/park/park02/park02_2.jsp">조각품</a>
+							
+						</li>
+					
+						
+						<li class="on">
+							
+								
+								
+								
+							
+
+							
+							
+
+							<a href="/park/park02/park02_3.jsp">전시관</a>
+							
+						</li>
+					
+						
+						<li class="">
+							
+								
+								
+								
+							
+
+							
+							
+
+							<a href="/park/park02/park02_4.jsp">편의시설</a>
+							
+						</li>
+					
+						
+						<li class="">
+							
+								
+								
+								
+							
+
+							
+							
+
+							<a href="/park/park02/park02_5.jsp">산책길</a>
+							
+						</li>
+					
+						
+						<li class="">
+							
+								
+								
+								
+							
+
+							
+							
+
+							<a href="/park/park02/park02_6.jsp">체육시설</a>
+							
+						</li>
+					
+						
+						<li class="">
+							
+								
+								
+								
+							
+
+							
+							
+
+							<a href="/park/park02/park02_7.jsp">놀이터</a>
+							
+						</li>
+					
+						
+						<li class="">
+							
+								
+								
+								
+							
+
+							
+							
+
+							<a href="/park/park02/park02_8.jsp">노래하는분수대</a>
+							
+						</li>
+					
+				</ul>
+			</nav>
+		</aside>
+		<article id="content">
+			<h3 id="content-title">
+				
+					
+					전시관
+				
+			</h3>
+
+			
+
+			<!-- 본문 영역 -->
+			
+	
+<div class="tab-area">
+				<ul class="tab-list">
+					<li class="on"><a href="#tab-cont1">고양꽃전시관</a></li>
+					<li><a href="#tab-cont2">해움</a></li>
+					<!-- li><a href="#tab-cont3">고양 신한류홍보관</a></li -->
+					<li><a href="#tab-cont3">플라워 북카페</a></li>
+					<li><a href="#tab-cont4">고양시 선인장 식물원</a></li>
+					<li><a href="#tab-cont5">화장실문화전시관</a></li>
+					<!--<li><a href="#tab-cont6">작은도서관</a></li>-->
+				</ul>
+				<div id="tab-cont1" class="tab-cont">
+					<div class="mb-md">
+						<img src="/resources/park/images/content/img-lake-exhibition1-1.png" alt="고양꽃전시관 위치도">
+					</div>
+					<div class="toggle-list">
+						<h4 class="toggle-title">고양꽃전시관</h4>
+						<div class="toggle-content">
+							<div>
+								<img src="/resources/park/images/content/img-lake-exhibition1-2.png" alt="고양꽃전시관">
+							</div>
+							<p class="mt-md">고양국제꽃박람회, 고양가을꽃축제를 비롯한 화훼관련 전시회 등 다양한 전시, 문화 행사 개최</p>
+							<ul class="bul-dot mt-sm">
+								<li>전화번호 : 031-908-7750</li>
+								<li>홈페이지 : <a href="https://www.gief.or.kr/" target="_blank" title="새창"><u>www.gief.or.kr</u></a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div id="tab-cont2" class="tab-cont">
+					<div class="toggle-list">
+						<h4 class="toggle-title">해움</h4>
+						<div class="toggle-content">
+							<div>
+								<img src="/resources/park/images/content/img-lake-exhibition2-2.jpg" alt="전시관-해움">
+							</div>
+							<p class="mt-md">시각예술인을 위한 창작공간(미술 레지던시)이다. ‘함께 움트다’라는 의미에 맞게 예술가와 시민간, 미술과 타 분야간의 교류를 추진하는 미술 플랫폼으로 운영한다.</p>
+							<ul class="bul-dot mt-sm">
+								<li>전화번호 : 031-906-3380</li>
+								<li>운영시간 : 11:00~17:00 (매주 월요일 휴관)</li>
+							</ul>
+							<p>※ 전시 및 프로그램 운영이 없는 경우 사무국 문의 바랍니다.</p>
+						</div>
+					</div>
+				</div>
+				<!-- div id="tab-cont3" class="tab-cont">
+					<div class="mb-md">
+						<img src="/resources/park/images/content/img-lake-exhibition3-1.png" alt="고양 신한류홍보관 위치도">
+					</div>
+					<div class="toggle-list">
+						<h4 class="toggle-title">고양 신한류홍보관</h4>
+						<div class="toggle-content">
+							<div>
+								<img src="/resources/park/images/content/img-lake-exhibition3-2.jpg" alt="고양 신한류홍보관">
+							</div>
+							<p class="mt-md">한류콘텐츠의 제작현장, 즉 고양시의 주요촬영지를 소개하고 고양시의 방송영상기업들이 만든 한류콘츠를 즐기며 체험할 수 있는 고양 신한류홍보관, 스타들의 핸드프린팅 석고판 등이 전시되어 있어 한류스타를 기억하고 함께하려는 방문객에게 잊지못할 추억을 선사한다.</p>
+							<p class="bul-dot mt-sm">운영시간 : 10:00 ~ 18:00(매주 월요일 휴관)</p>
+						</div>
+					</div>
+				</div -->
+				<div id="tab-cont3" class="tab-cont">
+					<div class="mb-md">
+						<img src="/resources/park/images/content/img-lake-exhibition1-1.png" alt="플라워 북카페 위치도">
+					</div>
+					<div class="toggle-list">
+						<h4 class="toggle-title">플라워 북카페</h4>
+						<div class="toggle-content">
+							<div>
+								<img src="/resources/park/images/content/img-lake-exhibition3-2.jpg" alt="플라워 북카페">
+							</div>
+							<p class="mt-md">고양꽃전시관 내에 위치한 플라워 북카페는 연중 꽃과 책을 즐길 수 있는 시민 힐링 공간이다.</p>
+							<ul class="bul-dot mt-sm">
+								<li>전화번호 : 031-908-7643</li>
+								<li>운영시간 : <br>
+								1F 플라워북카페(꽃,락) 10:00~18:00(매주 월요일, 명절 당일 휴관)<br>※ 전시관 운영 상황에 따라 변경될 수 있습니다.<br>
+								2F 플라워 아카데미 : 프로그램별 상이 ※ 문의 031-901-6455<br>카페테리아 : 10:00~19:00(연중무휴)
+								</li>
+								<li>홈페이지 : <a href="https://www.gief.or.kr/" target="_blank" title="새창"><u>www.gief.or.kr</u></a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div id="tab-cont4" class="tab-cont">
+					<div class="mb-md">
+						<img src="/resources/park/images/content/img-lake-exhibition4-1.png" alt="고양시 선인장 식물원 위치도">
+					</div>
+					<div class="toggle-list">
+						<h4 class="toggle-title">고양시 선인장 식물원</h4>
+						<div class="toggle-content">
+							<div>
+								<img src="/resources/park/images/content/img-lake-exhibition4-2.jpg" alt="고양시 선인장 식물원">
+							</div>
+							<p class="mt-md">대한민국 최대 규모의 선인장·다육식물 전시관으로 750품종 6,800본의 식물을 만날 수 있다.</p>
+							<ul class="bul-dot mt-sm">
+								<li>전화번호 : 031-908-4525</li>
+								<li>운영시간 : 9:30 ~ 17:30</li>
+								<li>휴 관 일 : 월요일, 설날·추석 당일, 1월 1일</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div id="tab-cont5" class="tab-cont">
+					<div class="mb-md">
+						<img src="/resources/park/images/content/img-lake-exhibition5-1.png" alt="화장실문화전시관 위치도">
+					</div>
+					<div class="toggle-list">
+						<h4 class="toggle-title">화장실문화전시관</h4>
+						<div class="toggle-content">
+							<div>
+								<img src="/resources/park/images/content/img-lake-exhibition5-2.jpg" alt="화장실문화전시관">
+							</div>
+							<p class="mt-md">동서양 화장실의 변천사, 화장실의 현재와 미래를 한눈에 볼 수 있는 화장실 전문역사문화관이다.</p>
+							<p class="bul-dot mt-sm">
+								운영시간 : 10:00~17:00 (매주 월요일, 설날·추석 당일, 1월 1일 휴관)<br/>
+								※ 운영 상황에 따라 변경될 수 있습니다.
+							</p>
+						</div>
+					</div>
+				</div>
+				<!--
+				<div id="tab-cont6" class="tab-cont">
+					<div class="mb-md">
+						<img src="/resources/park/images/content/img-lake-exhibition6-1.png" alt="작은도서관 위치도">
+					</div>
+					<div class="toggle-list">
+						<h4 class="toggle-title">작은도서관</h4>
+						<div class="toggle-content">
+							<div>
+								<img src="/resources/park/images/content/img-lake-exhibition6-2.jpg" alt="작은도서관">
+							</div>
+							<p class="mt-md">시민의 아이디어로 조성된 ‘호수공원 작은 도서관’은 아담한 규모이지만 6천여 권의 장서를 수용할 수 있는 서가와 열람석을 갖추고 있다.</p>
+							<ul class="bul-dot mt-sm">
+								<li>전화번호 : 031-901-2375</li>
+								<li>운영시간 : 10:00 ~ 19:00 (매주 일,월요일 휴관)</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				-->
+			</div>
+<p class="last-updated"><strong>최종수정일</strong> : 2026-01-27 10:12:58</p>
+	
+
+			<!-- // 본문 영역 -->
+
+			
+
+			
+				<div id="satisfy">
+			
+					
+					
+
+
+
+	
+	<div class="page-admin-info">
+		<strong>콘텐츠 관리부서</strong> : 일산공원관리과 호수공원팀 031-909-9000
+	</div>
+
+
+
+
+
+
+
+
+					
+					
+
+
+
+
+	<form id="opSatisfyForm" name="opSatisfyForm" method="post" action="/user/cms/evl/ND_insertCmsEvl.do">
+		<input type="hidden" name="domnCode" value="13" />
+		<input type="hidden" name="userMenuCode" value="park02_3" />
+
+		<fieldset>
+			<legend class="tts">만족도평가</legend>
+			<div class="satisfy-cont">
+				<p class="satisfy-msg">현재 페이지의 내용이나 사용편의성에 만족하시나요?</p>
+				<ul class="satisfy-score">
+					<li><input type="radio" name="iemNo" id="iemNo_5" value="5"><label for="iemNo_5">매우만족</label></li>
+					<li><input type="radio" name="iemNo" id="iemNo_4" value="4"><label for="iemNo_4">만족</label></li>
+					<li><input type="radio" name="iemNo" id="iemNo_3" value="3"><label for="iemNo_3">보통</label></li>
+					<li><input type="radio" name="iemNo" id="iemNo_2" value="2"><label for="iemNo_2">불만족</label></li>
+					<li><input type="radio" name="iemNo" id="iemNo_1" value="1"><label for="iemNo_1">매우불만족</label></li>
+				</ul>
+				<div class="satisfy-comment">
+					<div class="input-group">
+						<input type="text" name="opatclCn" title="만족도 평가 내용을 2,000 byte 이내로 입력하여 주세요">
+						<span class="input-addon"><button type="submit" class="btn">작성</button></span>
+					</div>
+				</div>
+			</div>
+		</fieldset>
+	</form>
+
+	<script type="text/javascript">
+	//<![CDATA[
+		/* 초기화 */
+		$(document).ready(function() {
+			$("#opSatisfyForm").submit(function() {
+				var iemNoVal = $("#opSatisfyForm input[name='iemNo']:checked").val();
+				if (!iemNoVal) {
+					opWarningMsg("만족도 항목을 선택하세요.");
+					return false;
+				}
+				$(this).ajaxSubmit({
+					url : $(this).attr("action"),
+					type : "POST",
+					dataType : "json",
+					success : function(response) {
+						if (response.result) {
+							opSuccessMsg("만족도 평가를 등록하였습니다.");
+						} else {
+							opWarningMsg(response.message);
+						}
+					}
+				});
+				return false;
+			});
+		});
+	//]]>
+	</script>
+
+
+
+			
+				</div>
+			
+
+			
+			
+
+
+
+
+
+
+
+
+		</article>
+	</div>
+
+	<footer id="footer">
+		<h2 class="tts">푸터</h2>
+		<div class="footer-body inner">
+			<!-- a href="/www/index.do" class="logo-btm" title="고양시 바로가기">고양시</a -->
+			<ul class="policy-menu">
+				<li>
+						<a href="/www/www06/www06_1/www06_1_tab1.jsp" title="개인정보처리방침 바로가기">
+							<strong>개인정보처리방침</strong>
+						</a>
+					</li>
+					<li>
+						<a href="/www/www06/www06_2.jsp" title="저작권정책 바로가기">저작권정책</a>
+					</li>
+					<li>
+						<!-- <a href="/www/bannerSite/BD_selectBannerSiteList.do?q_bannerDetailTy=1001" target="_blank" title="배너사이트">배너사이트</a> -->
+						<!-- <a href="">관련사이트</a> -->
+					</li>
+					<li>
+						<a href="/park/park01/park01_4.jsp" title="고양시 찾아오시는길 바로가기">찾아오시는길</a>
+					</li>
+			</ul>
+			<a href="http://www.webwatch.or.kr/Situation/WA_Situation.html?MenuCD=110" class="wa-mark" target="_blank" title="국가 공인 인증기관 : 웹와치" >
+				<img src="/resources/www/images/layout/img-wa-mark.png" border="0" alt="과학기술정보통신부 WEB ACCESSIBILITY 마크(웹 접근성 품질인증 마크)">
+			</a>
+			<address class="address">
+				<span class="address-item">경기도 고양시 덕양구 고양시청로10 (우) 10460</span>
+				<span class="address-item">민원콜센터(시청) : 031-909-9000</span>
+				<span class="address-item">종합안내소 : 031-8075-4347 </span>
+				<span class="copy">Copyright 2021 GOYANG SPECIAL CITY. All rights reserved.</span>
+			</address>
+		</div>
+	</footer>
+
+
+	<script type="text/javascript" src="/resources/park/js/ui-common.js"></script>
+</body>
+</html>

@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><script src="/js/iap-csrf.js?v=20261031d" data-name="csrf_test_name" data-token="e058ccbaf7b6bc4cb40fe3fd5eea96fb" data-header="X-CSRF-TOKEN"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>인천아트플랫폼 > </title>
+
+    <link rel="stylesheet" href="/plugin/fontawesome-free/css/all.min.css?ver=1.3.5"><!-- Font Awesome -->
+    <link rel="stylesheet" href="/plugin/tempusdominus-bootstrap-4/css/tempusdominus-bootstrap-4.min.css?ver=1.3.5"><!-- Tempusdominus Bootstrap 4 -->
+    <link rel="stylesheet" href="/plugin/adminlte3/css/adminlte.css?ver=1.3.5"><!-- Theme style -->
+    <link rel="stylesheet" href="/plugin/daterangepicker/daterangepicker.css?ver=1.3.5"><!-- Daterange picker -->
+    <link rel="stylesheet" href="/plugin/fullcalendar/main.css?ver=1.3.5"><!-- fullcalendar -->
+
+    <link rel="stylesheet" href="/css/jquery.scrollbar.css?ver=1.3.5">
+    <link rel="stylesheet" href="/css/swiper.min.css?ver=1.3.5">
+    <link rel="stylesheet" href="/fonts/fonts.css?ver=1.3.5">
+    <link rel="stylesheet" href="/css/colorset.css?ver=31.3.5">
+    <link rel="stylesheet" href="/css/common.css?ver=barit2330253-1.3.5">
+    <link rel="stylesheet" href="/css/board.css?ver=31.3.5">
+	
+	<link rel="stylesheet" href="/plugin/iap-vendor-20261031/summernote-bs4.min.css?ver=1.3.5"><!-- summernote -->
+
+
+    <script src="/plugin/iap-vendor-20261031/jquery.min.js?ver=1.2.0"></script>
+    <script src="/js/jquery.scrollbar.min.js?ver=1.2.0"></script>
+    <script src="/js/swiper.min.js?ver=1.2.0"></script>
+    <script src="/js/common.js?ver=1.2.0"></script>
+	<script src="/js/summernote_setting.js?ver=1.2.0"></script><!-- summernote 사용자 설정 -->
+	
+    <script src="/plugin/iap-vendor-20261031/jquery-ui.min.js?ver=1.2.0"></script><!-- jQuery UI 1.11.4 -->
+    <script src="/plugin/moment/moment.min.js?ver=1.2.0"></script><!-- moment -->
+    <script src="/plugin/moment/locale/ko.js?ver=1.2.0"></script><!-- moment 한국어 -->
+    <script src="/plugin/daterangepicker/daterangepicker.js?ver=1.2.0"></script><!-- daterangepicker -->
+    <script src="/plugin/tempusdominus-bootstrap-4/js/tempusdominus-bootstrap-4.min.js?ver=1.2.0"></script><!-- Tempusdominus Bootstrap 4 -->
+    <script src="/plugin/fullcalendar/main.js?ver=1.2.0"></script><!-- fullCalendar 2.2.5 -->
+    <script src="/plugin/fullcalendar/locales/ko.js?ver=1.2.0"></script><!-- fullCalendar 한국어 -->
+	
+	<script src="/plugin/iap-vendor-20261031/summernote-bs4.min.js"></script><!-- Summernote -->
+	<script src="/plugin/iap-vendor-20261031/lang/summernote-ko-KR.js"></script><!-- Summernote 한국어 -->
+
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRVPKDNZCN"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ZRVPKDNZCN');
+</script>
+<body>
+
+<header id="hd">
+    <div class="hd_box wid1780">
+        <h1><a href="/"><img src="/img/logo.png" alt="인천아트플랫폼" /></a></h1>
+        <nav id="gnb">
+            <ul class="menu_list">
+                <li class="dep1_li">
+                    <a href="/intro/about" class="dep1_a">인천아트플랫폼</a>
+                    <ul class="dep2_ul">
+                        <li class="dep2_li"><a href="/intro/about" class="dep2_a"><span>IAP 소개</span></a></li>
+                        <li class="dep2_li"><a href="/intro/space" class="dep2_a"><span>IAP 공간</span></a></li>
+                        <li class="dep2_li"><a href="/intro/organization" class="dep2_a"><span>IAP 조직도</span></a></li>
+                        <li class="dep2_li"><a href="/intro/ci" class="dep2_a"><span>CI 소개</span></a></li>
+                        <li class="dep2_li"><a href="/intro/location" class="dep2_a"><span>오시는 길</span></a></li>
+                        <li class="dep2_li"><a href="/intro/missionandvision" class="dep2_a"><span>미션과 비전</span></a></li>
+                    </ul>
+                </li>
+                <li class="dep1_li">
+                    <a href="/residency/intro" class="dep1_a">예술창작공간</a>
+                    <ul class="dep2_ul">
+                        <li class="dep2_li"><a href="/residency/intro" class="dep2_a"><span>예술창작공간 소개</span></a></li>
+                        <li class="dep2_li"><a href="/residency/list?sub_category=0" class="dep2_a"><span>입주작가</span></a></li>
+          
+						<li class="dep2_li"><a href="/opencall/list" class="dep2_a"><span>입주 신청</span></a></li>
+                        
+						<li class="dep2_li"><a href="/news/list" class="dep2_a"><span>입주작가 소식</span></a></li>
+                    </ul>
+                </li>
+                <li class="dep1_li">
+                    <a href="/program/list?category=B&time=now" class="dep1_a">전시</a>
+                    <ul class="dep2_ul">
+                        <li class="dep2_li"><a href="/program/list?category=B&time=now" class="dep2_a"><span>현재 전시</span></a></li>
+                        <li class="dep2_li"><a href="/program/list?category=B&time=past" class="dep2_a"><span>지난 전시</span></a></li>
+                        <li class="dep2_li"><a href="/program/list?category=N&time=all" class="dep2_a"><span>온라인 전시</span></a></li>
+                    </ul>
+                </li>
+                <li class="dep1_li">
+                    <a href="/program/list?category=F&time=now" class="dep1_a">공연</a>
+                    <ul class="dep2_ul">
+                        <li class="dep2_li"><a href="/program/list?category=F&time=now" class="dep2_a"><span>현재 공연</span></a></li>
+                        <li class="dep2_li"><a href="/program/list?category=F&time=past" class="dep2_a"><span>지난 공연</span></a></li>
+                    </ul>
+                </li>
+                <li class="dep1_li">
+                    <a href="/program/list?category=J&time=all" class="dep1_a">교육/행사</a>
+                    <ul class="dep2_ul">
+                        <li class="dep2_li"><a href="/program/list?category=K&time=all" class="dep2_a"><span>교육</span></a></li>
+                        <li class="dep2_li"><a href="/program/list?category=L&time=all" class="dep2_a"><span>행사</span></a></li>
+                        <li class="dep2_li"><a href="/program/list?category=M&time=all" class="dep2_a"><span>대관행사</span></a></li>
+                    </ul>
+                </li>
+                <li class="dep1_li">
+                    <a href="/reservation/intro" class="dep1_a">대관</a>
+                    <ul class="dep2_ul">
+                        <li class="dep2_li"><a href="/reservation/intro" class="dep2_a"><span>대관안내</span></a></li>
+                        <li class="dep2_li"><a href="/reservation/list" class="dep2_a"><span>대관신청</span></a></li>
+                        <li class="dep2_li"><a href="/reservation/buskinglist" class="dep2_a"><span>버스킹신청</span></a></li>
+                    </ul>
+                </li>
+                <li class="dep1_li">
+                    <a href="/notice/list" class="dep1_a">소식/정보</a>
+                    <ul class="dep2_ul">
+                        <li class="dep2_li"><a href="/notice/list" class="dep2_a"><span>공지사항</span></a></li>
+                        <li class="dep2_li"><a href="/reference/list" class="dep2_a"><span>IAP 자료</span></a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <div class="hd_util">
+            <ul class="hd_link">
+                <li id="hd_mypage">
+                    <a href="/mypage/mypage"><img src="/img/hd_mypage.png" alt="마이페이지" /></a>
+                    <ul>
+                        <li><a href="/member/login"><span>로그인</span></a></li>
+                    </ul>
+                </li>
+                <li><a href="/calendar/calendar"><img src="/img/hd_calendar.png" alt="일정" /></a></li>
+                <li id="hd_search">
+                    <button><img src="/img/hd_search.png" alt="검색" /></button>
+                    <div class="com_search_box">
+                        <div class="search_inner">
+                            <div>
+                                <label for="ts_text_all">검색</label>
+                                <input type="text" id="ts_text_all" name="ts_text_all" placeholder="검색어를 입력해주세요">
+                                <button id="ts_reset_all" class="reset_btn">초기화</button>
+                            </div>
+                            <button id="ts_search_all" class="search_btn">검색</button>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+            <div class="hd_lang">
+                <a href="/language/change/ko" class="ko on">KR</a>
+                <a href="/language/change/en" class="en ">EN</a>
+            </div>
+            <button id="all_open">
+                사이트맵                <span class="bar bar1"></span>
+                <span class="bar bar2"></span>
+                <span class="bar bar3"></span>
+                <span class="bar bar4"></span>
+                <span class="bar bar5"></span>
+                <span class="bar bar6"></span>
+                <span class="bar bar7"></span>
+                <span class="bar bar8"></span>
+                <span class="bar bar9"></span>
+            </button>
+        </div>
+    </div>
+
+    <div id="all_dummy"></div>
+    <div id="all_menu">
+        <div class="all_inner">
+            <div class="all_top">
+                <strong><img src="/img/all_logo.png" alt="인천아트플랫폼" /></strong>
+                <ul class="hd_link">
+                    <li><a href="/mypage/info"><img src="/img/hd_mypage2.png" alt="마이페이지" /></a></li>
+                    <li><a href="/calendar/calendar"><img src="/img/hd_calendar2.png" alt="일정" /></a></li>
+                    <li><a href="#"><img src="/img/hd_search2.png" alt="검색" /></a></li>
+                </ul>
+                <div class="all_lang">
+                    <a href="#" class="ko on">KR</a>
+                    <a href="#" class="en">EN</a>
+                </div>
+            </div>
+            <div class="grid_box clear">
+                <span class="bar bar1"></span>
+                <span class="bar bar2"></span>
+                <span class="bar bar3"></span>
+                <span class="bar bar4"></span>
+                <span class="bar bar5"></span>
+            </div>
+            <nav id="all_gnb">
+                <ul class="menu_list">
+                    <li class="dep1_li">
+                        <a href="/intro/about" class="dep1_a">인천아트플랫폼</a>
+                        <ul class="dep2_ul">
+                            <li class="dep2_li"><a href="/intro/about" class="dep2_a"><span>IAP 소개</span></a></li>
+                            <li class="dep2_li"><a href="/intro/space" class="dep2_a"><span>IAP 공간</span></a></li>
+                            <li class="dep2_li"><a href="/intro/organization" class="dep2_a"><span>IAP 조직도</span></a></li>
+                            <li class="dep2_li"><a href="/intro/ci" class="dep2_a"><span>CI 소개</span></a></li>
+                            <li class="dep2_li"><a href="/intro/location" class="dep2_a"><span>오시는 길</span></a></li>
+                        </ul>
+                    </li>
+                    <li class="dep1_li">
+                        <a href="/residency/intro" class="dep1_a">예술창작공간</a>
+                        <ul class="dep2_ul">
+                        <li class="dep2_li"><a href="/residency/intro" class="dep2_a"><span>예술창작공간 소개</span></a></li>
+                        <li class="dep2_li"><a href="/residency/list?sub_category=0" class="dep2_a"><span>입주작가</span></a></li>
+                        <li class="dep2_li"><a href="/opencall/list" class="dep2_a"><span>입주 신청</span></a></li>
+                        <li class="dep2_li"><a href="/news/list" class="dep2_a"><span>입주작가 소식</span></a></li>
+                        </ul>
+                    </li>
+                    <li class="dep1_li">
+                        <a href="/program/list/B/now" class="dep1_a">전시</a>
+                        <ul class="dep2_ul">
+                            <li class="dep2_li"><a href="/program/list?category=B&time=now" class="dep2_a"><span>현재 전시</span></a></li>
+                            <li class="dep2_li"><a href="/program/list?category=B&time=past" class="dep2_a"><span>지난 전시</span></a></li>
+                            <li class="dep2_li"><a href="/program/list?category=N&time=all" class="dep2_a"><span>온라인 전시</span></a></li>
+                        </ul>
+                    </li>
+                    <li class="dep1_li">
+                        <a href="/program/list/F/now" class="dep1_a">공연</a>
+                        <ul class="dep2_ul">
+                            <li class="dep2_li"><a href="/program/list?category=F&time=now" class="dep2_a"><span>현재 공연</span></a></li>
+                            <li class="dep2_li"><a href="/program/list?category=F&time=past" class="dep2_a"><span>지난 공연</span></a></li>
+                        </ul>
+                    </li>
+                    <li class="dep1_li">
+                        <a href="/program/list/J/now" class="dep1_a">교육/행사</a>
+                        <ul class="dep2_ul">
+                            <li class="dep2_li"><a href="/program/list?category=K&time=all" class="dep2_a"><span>교육</span></a></li>
+                            <li class="dep2_li"><a href="/program/list?category=L&time=all" class="dep2_a"><span>행사</span></a></li>
+                            <li class="dep2_li"><a href="/program/list?category=M&time=all" class="dep2_a"><span>대관행사</span></a></li>
+                        </ul>
+                    </li>
+                    <li class="dep1_li">
+                        <a href="/reservation/intro" class="dep1_a">대관</a>
+                        <ul class="dep2_ul">
+                            <li class="dep2_li"><a href="/reservation/intro" class="dep2_a"><span>대관안내</span></a></li>
+                            <li class="dep2_li"><a href="/reservation/list" class="dep2_a"><span>대관신청</span></a></li>
+                        </ul>
+                    </li>
+                    <li class="dep1_li">
+                        <a href="/notice/list" class="dep1_a">소식/정보</a>
+                        <ul class="dep2_ul">
+                            <li class="dep2_li"><a href="/notice/list" class="dep2_a"><span>공지사항</span></a></li>
+                            <li class="dep2_li"><a href="/reference/list" class="dep2_a"><span>IAP 자료</span></a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div><!--all_menu end-->
+</header><!--header end-->
+
+<script>
+    $(function() {
+        $("#ts_reset_all").click(function(e) {
+            $("#ts_text_all").val('');
+        });
+
+        $("#ts_search_all").click(function(e) {
+            ts_search_all();
+        });
+
+        $("#ts_text_all").keydown(function(e) {
+            if(e.keyCode == 13) {
+                ts_search_all();
+            }
+        });
+    });
+
+    function ts_search_all() {
+        var ts_text = $("#ts_text_all").val();
+        var ts_page = 1;
+        var ts_category = '0';
+        location.href = "/search/list?q="+ts_text+"&c="+ts_category+"&p="+ts_page;
+    }
+</script>
+<form id="frm" name="frm">
+    <input type="hidden" id="share_link" name="share_link" value="https://inartplatform.kr/program/view?no=1389">
+    <input type="hidden" id="share_image" name="share_image" value="https://inartplatform.kr/attach/view/BSIsd8cYH2f5abkmm09C6oA8aOfkGYJu">
+    <input type="hidden" id="share_title" name="share_title" value=" 2026 인천아트플랫폼 지역연계 프로젝트 &#60;IAP 아트랩&#62; 그리다 스튜디오 《그리다 크리스마스 전시회》">
+</form>
+
+    <section class="sub_top_bnr marginB160">
+        <div>
+            <h2 class="dcb">EXHIBITION</h2>
+            <small>전시</small>
+        </div>
+        <ul class="sub_path">
+            <li><a href="/"><img src="/img/sub_path_home.png" alt="Home" /></a></li>
+            <li>전시</li>
+            <li>전체 전시</li>
+        </ul>
+        <img src="/img/sub_top_bnr_text.png" alt="INCHEON ART PLATFORM" />
+    </section><!--sub_top_bnr end-->
+
+    <section id="exhibitNow_view" class="residence_view sub_container">
+        <div class="sub_tit_box marginB120">
+            <h3>전체 전시</h3>
+            <img src="/img/sub_tit_text.png" alt="" />
+        </div>
+
+        <div class="board_view_container">
+            <div class="board_view_inner">
+                <div class="view_top">
+                    <b class="view_cate">전시</b>
+                    <b class="view_cate bg_no">대관 전시</b>
+                    <h4 class="sub_tit02"> 2026 인천아트플랫폼 지역연계 프로젝트 &#60;IAP 아트랩&#62; 그리다 스튜디오 《그리다 크리스마스 전시회》</h4>
+                    <div class="view_info">
+                        <span class="date">2026-12-15(Tue) ~ 2026-12-27(Sun)</span>
+                         2026 인천아트플랫폼 지역연계 프로젝트 &#60;IAP 아트랩&#62; 그리다 스튜디오 《그리다 크리스마스 전시회》                        <div class="view_share_box">
+                            <button class="view_share_btn"><img src="/img/view_share_btn.png" alt="공유하기" /></button>
+                            <div class="view_share_inner">
+                                <strong>공유하기</strong>
+                                <ul>
+                                    <li><a id="naver_share"><img src="/img/view_share_naver.jpg" alt="네이버로 공유" /></a></li>
+                                    <li><a id="facebook_share"><img src="/img/view_share_facebook.jpg" alt="페이스북으로 공유" /></a></li>
+                                    <li><a id="kakao_share"><img src="/img/view_share_kakao.jpg" alt="카카오톡으로 공유" /></a></li>
+                                    <li><a id="link_share"><img src="/img/view_share_link.jpg" alt="링크 복사" /></a></li>
+                                </ul>
+                                <button class="view_share_close"><img src="/img/view_share_close.png" alt="닫기" /></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery_view_top">
+                    <div class="img_box"><img src="/attach/view/BSIsd8cYH2f5abkmm09C6oA8aOfkGYJu" alt=" 2026 인천아트플랫폼 지역연계 프로젝트 &#60;IAP 아트랩&#62; 그리다 스튜디오 《그리다 크리스마스 전시회》" /></div>
+                    <div class="txt_box">
+                        <ul>
+                            <li>
+                                <b>기간</b>
+                                <p>2026-12-15(Tue) ~ 2026-12-27(Sun)</p>
+                            </li>
+                            <li>
+                                <b>시간</b>
+                                <p>10:00~17:00/18:00</p>
+                            </li>
+                            <li>
+                                <b>장소</b>
+                                <p> G1~G3</p>
+                            </li>
+                            <li>
+                                <b>관람료</b>
+                                <p>무료</p>
+                            </li>
+                            <li>
+                                <b>문의</b>
+                                <p>010-2266-1354</p>
+                            </li>
+                        </ul>
+                            <a href="/program/list" class="sub_btn view" data-rolling="목록으로">
+                                <span>목록으로</span>
+                            </a>
+                    </div>
+                </div>
+
+                <h5 class="sub_tit02">전시 소개</h5>
+                <div class="view_content marginB50">
+                    <p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><img src="/attach/view/u8QCbGCs04ttYj5FPoVPnkLA7Semwtzb" width="100%"></p><p><br></p><p style="margin: 0px; line-height: 1.8; color: rgb(85, 85, 85); font-family: Pretendard, sans-serif;"><span style="color: rgb(0, 0, 0); font-size: 20px; font-family: NotoSansKR;">2026 인천아트플랫폼 지역연계 프로젝트 &lt;IAP 아트랩&gt; 아홉 번째</span><span style="color: rgb(0, 0, 0); font-size: 20px; font-family: NotoSansKR;">&nbsp;프로젝트</span></p><p style="margin: 0px; line-height: 1.8; color: rgb(85, 85, 85); font-family: Pretendard, sans-serif;"><font color="#000000"><span style="font-family: NotoSansKR; font-size: 20px;"><font face="Pretendard, sans-serif">그리다 스튜디오 《그리다 크리스마스 전시회</font></span><font face="NotoSansKR"><span style="font-size: 20px;">》</span></font></font></p><p style="margin: 0px; line-height: 1.8; color: rgb(85, 85, 85); font-family: Pretendard, sans-serif;"><br></p><p style="margin: 0px; line-height: 1.8; color: rgb(85, 85, 85); font-family: Pretendard, sans-serif;"><span style="color: rgb(0, 0, 0); font-family: NotoSansKR;">•</span><span style="font-weight: bolder; font-family: NotoSansKR;"><font color="#000000"> 전시일정</font></span></p><p style="margin: 0px; line-height: 1.8; font-family: Pretendard, sans-serif;"><font color="#424242"><span style="font-weight: bolder; font-family: NotoSansKR;"><font style="">▸ </font></span><span style="font-family: NotoSansKR;">2026. 12. 15.(화) ~ 2026. 12. 27.(일)</span></font></p><p style="margin: 0px; line-height: 1.8; font-family: Pretendard, sans-serif;"><font color="#424242"><span style="font-family: NotoSansKR; font-weight: 700;">▸ </span><span style="font-family: NotoSansKR;"><span style="font-weight: bolder;">평일</span> 10:00~17:00</span><span style="font-family: NotoSansKR;"></span></font></p><p style="margin: 0px; line-height: 1.8; font-family: Pretendard, sans-serif;"><font color="#424242"><span style="font-family: NotoSansKR; font-weight: 700;">▸ </span><span style="font-family: NotoSansKR;"><span style="font-weight: bolder;">주말</span> 10:00~18:00</span><span style="font-family: NotoSansKR;"></span></font></p><p style="margin: 0px; line-height: 1.8; font-family: Pretendard, sans-serif;"><span style="font-family: NotoSansKR;"><font color="#424242">※ 휴관일 없음</font></span></p><p style="margin: 0px; line-height: 1.8; color: rgb(85, 85, 85); font-family: Pretendard, sans-serif;"><span style="font-size: 1rem;"><font color="#000000"><br></font></span></p><p style="margin: 0px; line-height: 1.8; color: rgb(85, 85, 85); font-family: Pretendard, sans-serif;"><span style="color: rgb(0, 0, 0); font-family: NotoSansKR;">•</span><font color="#000000"><span style="font-weight: bolder; font-family: NotoSansKR;"> 전시장소</span><span style="font-family: NotoSansKR;"> </span></font><span style="color: rgb(0, 0, 0); font-weight: 700; font-family: NotoSansKR;">▸</span><span style="color: rgb(0, 0, 0); font-family: NotoSansKR;"> 인천아트플랫폼 G1~G3동</span></p><p style="margin: 0px; line-height: 1.8; color: rgb(85, 85, 85); font-family: Pretendard, sans-serif;"><span style="color: rgb(0, 0, 0); font-size: 1rem;"><br></span></p><p style="margin: 0px; line-height: 1.8; color: rgb(85, 85, 85); font-family: Pretendard, sans-serif;"><span style="color: rgb(0, 0, 0); font-family: NotoSansKR;">•</span><font color="#000000"><span style="font-weight: bolder; font-family: NotoSansKR;"> 전시소개&nbsp;</span></font></p><p style="margin: 0px; line-height: 1.8; font-family: Pretendard, sans-serif;"><span style="color: rgb(0, 0, 0); font-family: NotoSansKR; font-weight: 700; font-size: 1rem;">▸ </span><font face="Pretendard, sans-serif" style="" color="#424242"><span style="font-family: NotoSansKR;">&lt;IAP 아트랩&gt;은 인천아트플랫폼 전시장 G1~G3에서 다양한 문화예술 프로젝트를 선보이는 기획대관 공모 사업으로, 전시와 시민 참여 프로그램 등 다채로운 행사를 개최하여 시민과 예술이 만나는 새로운 경험을 만들어갑니다.&nbsp;</span></font></p><p style="margin: 0px; line-height: 1.8; font-family: Pretendard, sans-serif;"><font face="Pretendard, sans-serif" color="#424242"><span style="font-family: NotoSansKR;"><br></span></font></p><p style="margin: 0px; line-height: 1.8;"><font color="#424242"><span style="font-family: NotoSansKR;">2026년 마지막 아홉 번째 프로젝트인 《그리다 크리스마스 전시회》는&nbsp;</span><font face="NotoSansKR">한국에 도착한 산타와 루돌프가 크리스마스를 준비하는 작업실을 주제로, 전시와 체험, 포토존을 함께 즐길 수 있는 참여형 프로젝트입니다.</font></font></p><p style="margin: 0px; line-height: 1.8;"><font face="NotoSansKR" color="#424242">산타의 작업실을 모티브로 꾸며진 공간에서 크리스마스와 관련된 다양한 시각 예술 작품을 감상하고, 직접 그림을 그리고 장식하며 연말의 즐거움을 만들어 볼 수 있습니다.</font></p><div><font color="#000000" face="Pretendard, sans-serif"><span style="font-family: NotoSansKR;"><br></span></font></div><div style="line-height: 1.6;"><font color="#000000"><span style="font-family: NotoSansKR;">•</span><font style="font-family: Pretendard, sans-serif;"><span style="font-weight: bolder; font-family: NotoSansKR;"> 공간별 안내</span></font><span style="font-family: NotoSansKR; font-size: 1rem;"><br></span></font></div><div style="line-height: 1.6;"><span style="color: rgb(0, 0, 0); font-family: se-nanumgothic, arial, B098눔고딕, nanumgothic, sans-serif; font-size: 15px; white-space: break-spaces;">❆ </span><span style="font-family: NotoSansKR; font-size: 1rem;"><b style="color: rgb(0, 0, 0);">G1</b> <font color="#424242">산타의 한국 지부 작업실</font></span></div><div style="line-height: 1.6;"><div style="line-height: 1.6;"><font face="NotoSansKR" color="#424242"><br></font></div><div style="line-height: 1.6;"><font face="NotoSansKR" color="#424242">한국에 도착한 산타와 루돌프의 크리스마스 준비가 한창인 비밀 작업실! 회화, 일러스트, 미디어 아트 등 다양한 작품과 함께 크리스마스 분위기로 꾸며진 작업실을 만나보세요.</font></div><div style="font-family: NotoSansKR; line-height: 1.6;"><font color="#000000"><br></font></div><div style="font-family: NotoSansKR; line-height: 1.6;"><span style="color: rgb(0, 0, 0); font-family: se-nanumgothic, arial, B098눔고딕, nanumgothic, sans-serif; font-size: 15px; white-space: break-spaces;">❆ </span><b style="color: rgb(0, 0, 0);">G2</b><font color="#000000">&nbsp;</font><span style="font-size: 1rem;"><font color="#424242">산타의 그림 작업실 [체험공간]</font></span></div><div style="font-family: NotoSansKR; line-height: 1.6;"><span style="font-size: 1rem;"><font color="#424242"><br></font></span></div><div style="line-height: 1.6;"><div style="font-family: NotoSansKR; font-size: 1rem; line-height: 1.6;"><font color="#424242">나만의 크리스마스 소원 오너먼트를 만들고, 대형 컬러링 작품을 함께 완성해 보세요. 어린이와 가족이 직접 참여하며 크리스마스의 즐거움을 더하는 체험 공간입니다.</font></div><div style="font-family: NotoSansKR; font-size: 1rem; line-height: 1.6;"><font color="#000000"><br></font></div><div style="font-family: NotoSansKR; font-size: 1rem; line-height: 1.6;"><span style="color: rgb(0, 0, 0); font-family: se-nanumgothic, arial, B098눔고딕, nanumgothic, sans-serif; font-size: 15px; white-space: break-spaces;">❆ </span><b style="color: rgb(0, 0, 0);">G3</b><font color="#000000">&nbsp;</font><span style="font-size: 1rem;"><font color="#424242">산타 작업실의 메인 포토존</font></span></div><div style="font-family: NotoSansKR; font-size: 1rem; line-height: 1.6;"><span style="font-size: 1rem;"><font color="#424242"><br></font></span></div><div style="line-height: 1.6;"><font face="NotoSansKR" color="#424242">대형 트리와 아늑한 소품으로 꾸며진 크리스마스 포토존! 따뜻한 연말 분위기 속에서 소중한 사람들과 특별한 순간을 남겨보세요.</font></div><div style="color: rgb(33, 37, 41); font-family: NotoSansKR; font-size: 1rem;"><span style="color: rgb(0, 0, 0); font-size: 1rem;"><br></span></div></div><div style="color: rgb(0, 0, 0);"><span style="color: rgb(33, 37, 41); font-size: 1rem;"><br></span></div></div><div><br></div>                </div>
+            </div>
+
+            <div class="view_paging marginB80">
+                <a href="#" class="prev">
+                    <b>이전</b>
+                    <p class="ellipsis">글이 없습니다.</p>
+                </a>
+                <a href="#" class="next page_no">
+                    <b>다음</b>
+                    <p class="ellipsis">글이 없습니다.</p>
+                </a>
+            </div>
+
+            <div class="sub_btn_box center">
+                <a href="/program/list" class="sub_btn view" data-rolling="목록으로"><span>목록으로</span></a>
+            </div>
+        </div>
+    </section>
+
+<footer id="ft">
+    <div class="ft_menu">
+        <div class="top_box">
+            <img src="/img/ft_menu_top_img01.png" alt="INCHEON ART PLATFORM" />
+            <img src="/img/ft_menu_top_img02.png" alt="I-A-P" />
+        </div>
+        <nav class="wid1780">
+            <ul class="menu_list">
+                <li class="dep1_li">
+                    <a href="/intro/about" class="dep1_a">인천아트플랫폼</a>
+                    <ul class="dep2_ul">
+                        <li class="dep2_li"><a href="/intro/about" class="dep2_a"><span>IAP 소개</span></a></li>
+                        <li class="dep2_li"><a href="/intro/space" class="dep2_a"><span>IAP 공간</span></a></li>
+                        <li class="dep2_li"><a href="/intro/organization" class="dep2_a"><span>IAP 조직도</span></a></li>
+                        <li class="dep2_li"><a href="/intro/ci" class="dep2_a"><span>CI 소개</span></a></li>
+                        <li class="dep2_li"><a href="/intro/location" class="dep2_a"><span>오시는 길</span></a></li>
+                    </ul>
+                </li>
+                <li class="dep1_li">
+                    <a href="/residency/intro" class="dep1_a">예술창작공간</a>
+                    <ul class="dep2_ul">
+                        <li class="dep2_li"><a href="/residency/intro" class="dep2_a"><span>예술창작공간 소개</span></a></li>
+                        <li class="dep2_li"><a href="/residency/list?category=2022&sub_category=0" class="dep2_a"><span>입주작가</span></a></li>
+                        <!-- <li class="dep2_li"><a href="/residency/application" class="dep2_a"><span>입주 신청</span></a></li> -->
+                        <li class="dep2_li"><a href="/news/list" class="dep2_a"><span>입주작가 소식</span></a></li>
+                    </ul>
+                </li>
+                <li class="dep1_li">
+                    <a href="/program/list/B/now" class="dep1_a">전시</a>
+                    <ul class="dep2_ul">
+                        <li class="dep2_li"><a href="/program/list?category=B&time=now" class="dep2_a"><span>현재 전시</span></a></li>
+                        <li class="dep2_li"><a href="/program/list?category=B&time=past" class="dep2_a"><span>지난 전시</span></a></li>
+                        <li class="dep2_li"><a href="/program/list?category=N&time=all" class="dep2_a"><span>온라인 전시</span></a></li>
+                    </ul>
+                </li>
+                <li class="dep1_li">
+                    <a href="/program/list/F/now" class="dep1_a">공연</a>
+                    <ul class="dep2_ul">
+                        <li class="dep2_li"><a href="/program/list?category=F&time=now" class="dep2_a"><span>현재 공연</span></a></li>
+                        <li class="dep2_li"><a href="/program/list?category=F&time=past" class="dep2_a"><span>지난 공연</span></a></li>
+                    </ul>
+                </li>
+                <li class="dep1_li">
+                    <a href="/program/list/J/now" class="dep1_a">교육/행사</a>
+                    <ul class="dep2_ul">
+                        <li class="dep2_li"><a href="/program/list?category=K&time=all" class="dep2_a"><span>교육</span></a></li>
+                        <li class="dep2_li"><a href="/program/list?category=L&time=all" class="dep2_a"><span>행사</span></a></li>
+                        <li class="dep2_li"><a href="/program/list?category=M&time=all" class="dep2_a"><span>대관행사</span></a></li>
+                    </ul>
+                </li>
+                <li class="dep1_li">
+                    <a href="/reservation/intro" class="dep1_a">대관</a>
+                    <ul class="dep2_ul">
+                        <li class="dep2_li"><a href="/reservation/intro" class="dep2_a"><span>대관안내</span></a></li>
+                        <li class="dep2_li"><a href="/reservation/list" class="dep2_a"><span>대관신청</span></a></li>
+                    </ul>
+                </li>
+                <li class="dep1_li">
+                    <a href="/notice/list" class="dep1_a">소식/정보</a>
+                    <ul class="dep2_ul">
+                        <li class="dep2_li"><a href="/notice/list" class="dep2_a"><span>공지사항</span></a></li>
+                        <li class="dep2_li"><a href="/reference/list" class="dep2_a"><span>IAP 자료</span></a></li>
+                        <!-- <li class="dep2_li"><a href="/board/list" class="dep2_a"><span>IAP 게시판</span></a></li> -->
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <div class="ft_content">
+        <div class="ft_top">
+            <ul class="ft_link">
+                <li><a href="/document/privacy">개인정보처리방침</a></li>
+                <li><a href="/document/email">이메일무단수집거부</a></li>
+                <!--
+                <li><a href="https://ifac.or.kr/IFACBBS/page.php?hid=privacy_ft" target="_blank">개인정보처리방침</a></li>
+                <li><a href="//ifac.or.kr/IFACBBS/page.php?hid=noemail" target="_blank">이메일무단수집거부<img src="/img/ft_link_ico.png" alt="새창열림" /></a></li>
+                -->
+                <li><a href="/mailing/write">메일링 신청</a></li>
+            </ul>
+            <ul class="ft_sns">
+                <li><a href="//instagram.com/incheonartplatform" target="_blank" class="ico02">인스타그램</a></li>
+                <li><a href="//facebook.com/Inartplatform" target="_blank" class="ico01">페이스북</a></li>
+                <li><a href="//www.youtube.com/channel/UCQjJedZBKq1oyyobu0dtZVQ" target="_blank" class="ico03">유튜브</a></li>
+            </ul>
+            <div class="ft_family">
+                <button id="family_btn">패밀리사이트</button>
+                <ul>
+                    <li><a href="//ifac.or.kr" target="_blank" title="새창열림">인천문화재단</a></li>
+                    <li><a href="//artist.ifac.or.kr/" target="_blank" title="새창열림">인천예술인지원센터</a></li>
+                    <li><a href="//incheon.go.kr" target="_blank" title="새창열림">인천광역시</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="ft_btm wid1780">
+            <strong class="ft_logo"><img src="/img/ft_logo.png" alt="인천아트플랫폼" /></strong>
+            <div class="ft_compy">
+                <p>
+                    <span>(재)인천문화재단 인천아트플랫폼</span>
+                    <span>인천광역시 제물포구 제물량로 218번길 3(해안동 1가)</span>
+                </p>
+                <p>
+                    <span>Tel. 032-760-1000</span>
+                    <span>Fax. 032-760-1010</span>
+                </p>
+            </div>
+            <p class="ft_copy">Copyright @ Incheon Art Platform. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer><!--footer end-->
+<!-- IAP49_RUNTIME_DISPLAY -->
+</body>
+</html>
+
+
+<script src="//developers.kakao.com/sdk/js/kakao.js"></script>
+<script>
+    var share_link = $("#share_link").val();
+    var share_image = $("#share_image").val();
+    var share_title = $("#share_title").val();
+    $("#naver_share").click(function(e) {
+        var url = encodeURI(encodeURIComponent(share_link));
+        var title = encodeURI(share_title);
+        var shareURL = "https://share.naver.com/web/shareView?url=" + url + "&title=" + title;
+        document.location = shareURL;
+    });
+
+    $("#facebook_share").click(function(e) {
+        window.open("http://www.facebook.com/sharer.php?u="+encodeURIComponent(share_link));
+    });
+
+    $("#link_share").click(function(e) {
+        window.navigator.clipboard.writeText(share_link).then(() => {
+            alert("복사 완료!");
+        });
+    });
+
+    Kakao.init("35511ff88df06298f230a83b5c7c4250");
+    function sendLink() {
+        Kakao.Link.sendDefault({
+            objectType: 'feed',
+            content: {
+                title: share_title,
+                imageUrl: share_image,
+                link: {
+                    mobileWebUrl: share_link,
+                    webUrl: share_link,
+                },
+            },
+            buttons: [{
+                title: '웹으로 보기',
+                link: {
+                    mobileWebUrl: share_link,
+                    webUrl: share_link,
+                },
+            }],
+        })
+    }
+
+    $("#kakao_share").click(function(e) {
+        sendLink();
+    });
+</script>

@@ -1,0 +1,2735 @@
+
+
+
+
+
+    
+<!DOCTYPE html>
+<html lang="ko"> 
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="keywords" content="펀서울, FUN SEOUL,서울축제, 페스티벌서울">
+	<meta name="description" content="도심의 하늘 아래, 예술과 사람 그리고 설렘이 피어납니다. 서울의 모든 순간이 축제가 됩니다.">
+	<meta property="og:title" content="펀서울 | FUN SEOUL">
+	<meta property="og:description" content="도심의 하늘 아래, 예술과 사람 그리고 설렘이 피어납니다. 서울의 모든 순간이 축제가 됩니다.">
+	<meta property="og:image" content="https://festival.seoul.go.kr/resources/img/common/img_meta_festa2.png">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="robots" content="index,follow">
+	<title>펀서울 | FUN SEOUL</title>
+	<link rel="icon" type="image/x-icon" href="/resources/img/common/favicon.ico">
+	<link rel="stylesheet" href="/resources/css/fe-common.min.css">
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	
+	<script src="//www.seoul.go.kr/seoulgnb/gnb.js"></script>
+	
+ 	<script src="/resources/js/fe-common.min.js" defer></script>
+ 	<script src="/resources/js/ui-chatbot.js" defer></script>
+ 	<script> window.FEUI = { PATH: '/resources/' }; </script>
+ 	
+ 	<script src="/resources/js/setCookieList.js"></script>
+ 	<script src="/resources/js/ajaxUtil.js"></script>
+	
+	<!-- 2026-10-22 다국어 위젯 설정·호출 시작 (백엔드 적용 영역) -->
+	<script>
+		window.gtranslateSettings = {
+			default_language: 'ko',
+			native_language_names: true,
+			url_structure: 'sub_directory',
+			languages: ['ko', 'en', 'zh-CN', 'zh-TW', 'ja'],
+			wrapper_selector: '.gtranslate_wrapper',
+			switcher_horizontal_position: 'inline',
+			float_switcher_open_direction: 'bottom',
+			alt_flags: {
+				en: 'usa'
+			}
+		};
+	</script>
+	<script src="https://cdn.gtranslate.net/widgets/latest/float.js" defer></script>
+	<!-- 2026-10-22 다국어 위젯 설정·호출 끝 (백엔드 적용 영역) -->
+ 	
+	<script>
+		//GNB 로딩 스크립트
+		// Yjs.Gnb.init('사이트코드', 'GNB 표출영역 ID');
+		window.onload = function() {
+			Yjs.Gnb.init('S018', 'seoul-common-gnb');
+		};
+		
+		$(document).ready(function(){
+			
+			$(".btn-banner-close").on("click", function () {
+				$("#banner").hide();
+			});
+			
+			$("#popup_close").on("click", function (){
+				const checkbox = document.querySelector('.event-popup');
+
+				  // 조건문 안에서 체크 여부 사용
+				  if (checkbox.checked) {// 체크된 경우
+					var cookieId = "_eventPopup";
+					var midnight = new Date();
+						midnight.setHours(23,59,59,0);
+					
+					setBannerCookie( cookieId , 'Y', { expires: midnight});
+				  }
+
+			});
+			
+			$(".btn-close-today").on("click", function () {
+				const $popup = $(this).closest("seoul-banner");
+				var cookieId = "_TopBanner";
+				var midnight = new Date();
+					midnight.setHours(23,59,59,0);
+				
+				setBannerCookie( cookieId , 'Y', { expires: midnight});
+				$(".btn-banner-close").removeClass("active");
+				
+				// 배너 숨기기
+			    //$("#banner").hide();
+
+			});
+			
+			var PopupShow = getPopCookie( "_TopBanner" );
+			if( PopupShow == 'Y' ){
+				//$("#banner").hide();
+				$(".btn-banner-close").removeClass("active");
+			} else {
+				$(".btn-banner-close").addClass("active");
+			}
+			
+			var PopupShow2 = getPopCookie( "_eventPopup" );
+			if( PopupShow2 == 'Y' ){
+				FEUI.controlDialog.close('modal-이벤트공지');
+				/*document.addEventListener('DOMContentLoaded', () => {
+					FEUI.controlDialog.close('modal-이벤트공지');
+				}); */
+			}
+		
+		});
+		// 상단띠 배너 기간 설정
+		document.addEventListener("DOMContentLoaded", function () {
+		    var today = new Date();
+
+			var year = today.getFullYear();
+			var month = ('0' + (today.getMonth() + 1)).slice(-2);
+			var day = ('0' + today.getDate()).slice(-2);
+			var hours = ('0' + today.getHours()).slice(-2);
+			var minutes = ('0' + today.getMinutes()).slice(-2);
+			var seconds = ('0' + today.getSeconds()).slice(-2);
+			var dateTime = year + month + day + hours + minutes + seconds;
+
+		    var banner = document.getElementById("banner");
+		    if (banner) {
+		    	if(dateTime >= '20261201000000' && dateTime < '20270201000000') {
+		        banner.style.display = ""; // 다시 표시 숨김
+		      } else {
+		        banner.style.display = "none"; // 숨김
+		      }
+		    }
+		  });
+
+	</script> 
+
+	
+</head>
+<body>
+ 	<a href="#content" class="skip-navigation">본문으로 바로가기</a>
+	<!-- seoul-banner -->
+	<div class="seoul-banner" id="banner">
+		<a href="/festival/main/festivalView.do?festacode=373" target="_blank" rel="noopener noreferrer" aria-label="서울 윈터 페스티벌(새 창 열림)">
+			<img src="/resources/img/banner/seoul-banner-pc-winterfestival.png" class="pc-view-only" alt="2026 서울윈터페스티벌 2026.12.11-2027.1.31">
+			<img src="/resources/img/banner/seoul-banner-mo-winterfestival.png" class="mobile-view-only" alt="2026 서울윈터페스티벌 2026.12.11-2027.1.31">
+		</a>
+		<div class="btn-group">
+		  <div class="end">
+		    <button type="button" class="btn btn-banner-close active" data-toggle-class data-toggle-content>
+		      <i class="ico ico-mask ico-close"></i>
+		      <span>닫기</span>
+		    </button>
+		    <button type="button" class="btn btn-banner-close btn-close-today">
+		      <i class="ico ico-mask ico-close"></i>
+		      <span>오늘하루 닫기</span>
+		    </button>
+		  </div>
+		</div>
+	</div>
+	<!-- //seoul-banner -->
+	<!-- seoul-common-gnb -->
+	<div id='seoul-common-gnb' ></div>
+	<!-- wrapper(s) -->
+	<div class="wrapper" id="trans-wrap">
+		<!-- header(s)// -->
+		
+
+    
+    
+
+	<!-- header -->
+	<header class="header">
+		<!-- header-inner -->
+		<div class="header-inner">
+			<!-- logo -->
+			<h1 class="header-logo" >
+				<a href="/festival/main/festivalMain.do" data-logo-season="겨울">
+					<span class="sr-only">펀서울 | FUN SEOUL</span>
+				</a>
+			</h1>
+			<!-- //logo -->
+			<!-- header-button-wrap -->
+			<div class="header-button-wrap mobile-view-only">
+				<button type="button" class="btn btn-ico" data-modal-target="modal-축제찾기" onclick="FEUI.mobileNavigation.close(false);">
+					<i class="ico ico-mask ico-mobile-search"></i>
+					<span class="sr-only">축제 검색</span>
+				</button>
+				<button type="button" class="btn btn-ico btn-toggle-menu" data-toggle-class data-toggle-content>
+					<i class="ico ico-mask ico-mobile-menu"></i>
+					<span class="sr-only">메뉴 보이기/숨기기</span>
+				</button>
+			</div>
+			<!-- //header-button-wrap -->
+			<!-- nav -->
+			<nav class="nav" aria-label="주 메뉴">
+				<div class="nav-util-wrap mobile-view-only">
+					<!-- 2026-11-11 다국어 위젯 모바일 위치 시작 -->
+					<div class="funcity-language-slot" data-language-slot="mobile">
+						<p class="translation-warning">AI 자동번역 서비스로, 다소 부정확한 정보가 포함될 수 있습니다.</p>
+					</div>
+					<!-- 2026-11-11 다국어 위젯 모바일 위치 끝 -->
+					<button type="button" class="btn btn-shadow btn-nav-like" data-modal-target="modal-관심축제" onclick="FEUI.mobileNavigation.close(false);">
+						<i class="ico ico-heart"></i>
+						<span class="label">나의 관심 축제</span>
+						<i class="ico ico-mask ico-arrow-right"></i>
+					</button>
+					<button type="button" class="btn btn-shadow btn-nav-like" data-modal-target="modal-월간축제" onclick="FEUI.mobileNavigation.close(false);">
+						<i class="ico ico-quick-month"></i>
+						<span class="label">월간 축제</span>
+						<i class="ico ico-mask ico-arrow-right"></i>
+					</button>
+				</div>
+				<!-- Depth 1 -->
+				<ul class="nav-depth-1">
+					<li><a href="/festival/year/loadMap.do">서울축제 2026</a></li>
+					<li><a href="/festival/seasonal/list.do">계절별 축제</a></li>
+					<li><a href="/festival/regional/list.do">지역별 축제</a></li>
+					<li><a href="/festival/search/list.do">모든 축제</a></li>
+					<!-- <li>
+					  <a href="http://localhost:8080/culture/culture/cultureEvent/forInsert.do?menuNo=200044" target="_blank" rel="noopener noreferrer" aria-label="축제 홍보신청 홈페이지 바로가기(새 창 열림)">
+					    축제 홍보 신청
+					  </a>
+					</li> -->
+					<li>
+					  <a href="https://culture.seoul.go.kr" target="_blank" rel="noopener noreferrer" aria-label="서울문화포털 홈페이지 바로가기(새 창 열림)">
+					    <span class="culture-seoul-logo"><i class="sr-only">서울문화포털</i></span>
+					  </a>
+					</li>
+				</ul>
+				<!-- //Depth 1 -->
+			</nav>
+			<!-- //nav -->
+			<!-- 2026-11-11 다국어 위젯 PC 위치 시작 -->
+			<div class="funcity-language-slot" data-language-slot="desktop">
+				<div class="funcity-language gtranslate_wrapper">
+					<span class="sr-only" role="status"></span>
+				</div>
+				<p class="translation-warning">AI 자동번역 서비스로, 다소 부정확한 정보가 포함될 수 있습니다.</p>
+			</div>
+			<!-- 2026-11-11 다국어 위젯 PC 위치 끝 -->
+		</div>
+		<!-- header-inner -->
+	</header>
+	<!-- header -->
+
+		<!-- //header(e) -->
+		
+		<!-- content-wrap -->
+		<div class="content-wrap">
+			<!-- quick-menu -->
+			<aside class="quick-menu" aria-label="퀵 메뉴">
+				<div class="quick-inner">
+					<button type="button" class="btn btn-quick-like" id="btn-quick-like" data-modal-target="modal-관심축제">
+						<i class="ico ico-quick-like"></i>
+						<span class="label">관심 축제</span>
+					</button>
+					<button type="button" class="btn btn-quick-month" id="btn-quick-monthly" data-modal-target="modal-월간축제">
+						<i class="ico ico-quick-month"></i>
+						<span class="label">월간 축제</span>
+					</button>
+					<button type="button" class="btn btn-quick-search" id="btn-quick-search" data-modal-target="modal-축제찾기">
+						<i class="ico ico-quick-search"></i>
+						<span class="label">축제 검색</span>
+					</button>
+				</div>
+			</aside>
+			<!-- //quick-menu -->
+			<!-- content -->
+			<main id="content" class="content">
+				
+				
+				<!-- main include -->				
+				
+				<!-- 서울축제 2026 -->
+				
+				<!-- 계절별 축제 -->
+				
+				<!-- 지역별 축제 -->
+				
+				<!-- 모든 축제 -->
+				
+				<!-- 상세 -->
+				
+				 	
+
+
+
+
+
+
+
+<link rel="stylesheet" href="/resources/css/winterFesta.css">
+
+<!-- content-inner -->
+<div class="content-inner"><!-- sub-content -->
+	<div class="sub-content sub-detail">
+		<!-- detail-visual -->
+		<div class="detail-visual">
+			
+				<img src="/cmmn/file/getImage.do?atchFileId=91dcd7a95441470c890f807ed5cd1f82&thumb=Y" alt="[미래한강본부] 2026 한강플플 크리스마스 캔디케인 12.18.(금)~12.27.(일) 뚝섬한강공원 한강플플 (자벌레 1,3층) 크리스마스 포토존ㆍ만들기 체험·캐럴 공연·사탕 증정 이벤트 화~목 10:00~19:00/ 금·토 10:00~22:00 / 일 10:00~20:00 ※ 월요일 휴관">
+			
+			
+			<canvas class="detail-falling-canvas" data-season="연중" ></canvas>
+		</div>
+		<!-- //detail-visual -->
+		<!-- detail-top -->
+		<div class="detail-top">
+			<div class="poster-img">
+				
+					<img src="/cmmn/file/getImage.do?atchFileId=91dcd7a95441470c890f807ed5cd1f82&thumb=Y" alt="[미래한강본부] 2026 한강플플 크리스마스 캔디케인 12.18.(금)~12.27.(일) 뚝섬한강공원 한강플플 (자벌레 1,3층) 크리스마스 포토존ㆍ만들기 체험·캐럴 공연·사탕 증정 이벤트 화~목 10:00~19:00/ 금·토 10:00~22:00 / 일 10:00~20:00 ※ 월요일 휴관">
+				
+				
+			</div>
+			<div class="title-wrap">
+				<div class="badge-group">
+					<span class="badge" data-category="문화/예술">문화/예술</span>
+					<span class="badge">영등포구</span>
+				</div>
+				<h2 class="title">2026 한강플플 크리스마스 캔디케인</h2>
+			</div>
+			<div class="info">
+				<p class="date">
+					
+						
+						
+							 2026-12-18 ~ 2026-12-27
+						
+					
+				</p>
+				<p class="location">뚝섬한강공원 한강플플</p>
+			</div>
+			<div class="btn-group">
+				<div class="center">
+					
+						<a href="https://www.j-bug.co.kr/" class="btn btn-shadow btn-festival-homepage" target="_blank" rel="noopener noreferrer" aria-label="(새 창 열림)">
+							<i class="ico ico-festival-homepage"></i>
+							홈페이지
+						</a>
+					
+					
+						<a href="https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=494&amp;mid=538" class="btn btn-shadow btn-festival-reservation" target="_blank" rel="noopener noreferrer" aria-label="예약하기(새 창 열림)">
+							<i class="ico ico-festival-reservation"></i>
+							예약하기
+						</a>
+						
+					<button type="button" class="btn btn-shadow btn-like-festival" value="994" onclick="toggleValue(this.value)" data-toggle-class>
+						<i class="ico ico-like-festival"></i>
+						관심 있어요
+					</button>
+				</div>
+			</div>
+		</div>
+		<!-- //detail-top -->
+		<!-- detail-section -->
+		<section class="detail-section detail-section-1">
+			<div class="title-wrap">
+				<i class="ico ico-festival-info"></i>
+				<h3 class="title">축제 안내</h3>
+			</div>
+			<!-- section-content -->
+			<div class="section-content">
+				<h4 class="sub-title sr-only">세부정보</h4>
+				<!-- detail-info -->
+				<dl class="detail-info">
+					
+						<dt class="label">
+							<i class="ico ico-detail-duration"></i>
+							<span>기간</span>
+						</dt>
+						<dd>
+							
+								
+								
+									 2026-12-18 ~ 2026-12-27
+								
+							
+						</dd>
+					
+					
+						<dt class="label">
+							<i class="ico ico-detail-time"></i>
+							<span>시간</span>
+						</dt>
+						<dd>화-목 10:00~19:00 / 금·토 10:00~22:00 / 일·공휴일 10:00~20:00 ※ 월요일 휴관</dd>
+					
+					
+						<dt class="label">
+							<i class="ico ico-detail-location"></i>
+							<span>장소</span>
+						</dt>
+						<dd>뚝섬한강공원 한강플플</dd>
+					
+					
+						<dt class="label">
+							<i class="ico ico-detail-customer"></i>
+							<span>대상</span>
+						</dt>
+						<dd>누구나</dd>
+					
+					
+						<dt class="label">
+							<i class="ico ico-detail-price"></i>
+							<span>요금</span>
+						</dt>
+						<dd>입장 및 포토존 관람 무료</dd>
+					
+					
+						<dt class="label">
+							<i class="ico ico-detail-tel"></i>
+							<span>문의</span>
+						</dt>
+						<dd>02-3780-0517</dd>
+					
+				</dl>
+				<!-- //detail-info -->
+				
+				<!-- detail-contents -->
+				<div class="">
+                	<p><img src="/cmmn/file/editorImage/c1048db0-c5e6-4925-bc2c-fc4b0ff77827/jpg.do" alt="[미래한강본부] 2026 한강플플 크리스마스 캔디케인 12.18.(금)~12.27.(일) 뚝섬한강공원 한강플플 (자벌레 1,3층) 크리스마스 포토존ㆍ만들기 체험&middot;캐럴 공연&middot;사탕 증정 이벤트 화~목 10:00~19:00/ 금&middot;토 10:00~22:00 / 일 10:00~20:00 ※ 월요일 휴관" width="1440" /></p>
+<p>&nbsp;</p>
+<p>자벌레를 닮은 캔디케인으로 물드는 한강의 겨울! 한강플플에서 크리스마스 포토존과 참여 이벤트, 만들기 체험을 만나보세요.</p>
+<p>&nbsp;</p>
+<p>&hearts; <strong>크리스마스 포토존</strong><br />캔디케인과 반짝이는 트리, 리스로 꾸민 한강플플에서 크리스마스 사진을 남겨보세요.</p>
+<p><br />&hearts;<strong> 만들기 체험</strong><br />♡ 크리스마스 소품 만들기<br />1층 리버뷰 라운지에서 날짜별로 다른 크리스마스 소품을 만들어보세요.<br />- 12. 19.(토)&middot;24.(목) 크리스마스 무드등<br />- 12. 20.(일)&middot;25.(금) 펠트 트리<br />- 12. 26.(토) 클레이 장식<br />- 12. 27.(일) 미니 리스<br />* 체험 시작 시간(회당 40분)<br />- 12. 19.(토)~20.(일) &nbsp;12&middot;13&middot;17&middot;18시<br />- 12. 24.(목)~27.(일) &nbsp;12&middot;13&middot;15&middot;16&middot;17&middot;18시<br />* 참여 방법 : 각 회차 시작 20분 전(매시 40분)부터 현장 선착순 접수(회차별 16명)</p>
+<p>♡ 크리스마스 컬러링<br />3층 '언더 더 브릿지' 존에서 크리스마스 엽서 도안을 자유롭게 색칠해 보세요.</p>
+<p><br />&hearts;<strong> 오픈마이크(공연)</strong><br />오후 2시부터 1층 리버뷰 라운지에서 크리스마스 캐럴 공연을 즐겨보세요.<br />* 운영일 12. 19.(토)~20.(일) 14:00~16:40</p>
+<p>&nbsp;</p>
+<p>&hearts; <strong>이벤트 안내</strong><br />♡ 산타를 찾아라<br />한강플플에서 산타를 만나 함께 사진을 찍어보세요.<br />* 운영일 12. 19.(토)~20.(일), 12. 24.(목)~27.(일) 13:00~19:00</p>
+<p>♡ 카멜레온 캔디케인을 찾아라<br />한강플플 곳곳에 숨어 있는 캔디케인 7개 중 5개 이상을 찾아 사진을 찍어보세요.<br />현장 QR코드로 접속한 미션 페이지에 사진을 저장하고 1층 안내데스크에서 미션 완료 화면을 보여주시면 롤리팝 사탕을 드립니다.<br />* 운영일 12. 19.(토)~20.(일), 12. 24.(목)~27.(일) 13:00~19:00<br />※ 사탕은 이벤트별 1인 1회 증정하며, 당일 준비 수량 소진 시 종료</p>
+<p>♡ 팔로우하고 캔디케인 받자<br />한강플플 인스타그램 팔로우 화면을 1층 안내데스크에서 보여주시면 캔디케인 사탕을 드립니다.<br />* 운영일 12. 19.(토)~27.(일) 13:00~19:00 ※ 12. 21.(월) 휴관<br />※ 사탕은 이벤트별 1인 1회 증정하며, 당일 준비 수량 소진 시 종료</p>
+<p>♡ 크리스마스 인증샷 이벤트<br />한강플플에서 찍은 사진을 인스타그램 게시물이나 스토리에 올리고 @hangang_playplace를 태그해 주세요.<br />추첨을 통해 10명에게 기프티콘을 드립니다.<br />* 참여 기간 12. 18.(금)~27.(일)</p>
+<p>&nbsp;</p>
+<p>* 프로그램과 일정은 운영 상황에 따라 변경될 수 있습니다.</p>
+<p>&nbsp;</p>
+                </div>
+				<!-- //detail-contents -->
+				
+				<!-- detail-image -->
+				<div class="detail-image"><span class="sr-only">이미지 슬라이드 영역</span></div>
+				<!-- //detail-image -->
+				<!-- detail-swiper-wrap -->
+				
+			</div>
+			<!-- //section-content -->
+		</section>
+		<!-- //detail-section -->
+		
+		<!-- detail-section -->
+		<section class="detail-section detail-section-2">
+		
+			<div class="title-wrap">
+				<i class="ico ico-festival-history"></i>
+				<h3 class="title">축제 히스토리</h3>
+			</div>
+			<!-- section-content -->
+			<div class="section-content">
+				<!-- card-list-wrap -->
+				<div class="card-list-wrap">
+					<!-- card-list -->
+					<div class="card-list list-horizontal list-compact">
+						
+							<div class="main-card-type-4">
+						      <a href="/festival/main/festivalView.do?festacode=400" class="card-inner">
+						        <div class="card-img">
+						          	
+										<img src="/cmmn/file/getImage.do?atchFileId=b3ad98c440534adb89a3c0cb466c8d22&thumb=Y" alt="2026.10.17.토-10.25.일 QR코드 seoulgo.kr/festa/hangang">
+									
+									
+						        </div>
+						        <div class="card-info">
+						          <div class="badge-group">
+						            <span class="badge" data-category="문화/예술">문화/예술</span>
+						            <span class="badge">영등포구</span>
+						          </div>
+						          <p class="title">2026 한강페스티벌-가을</p>
+						          <p class="text date"><b class="label">기간</b>
+						          	
+										
+										
+											 2026-10-17 ~ 2026-10-25
+										
+									
+						          </p>
+						          <p class="text location"><b class="label">장소</b>한강 수상 및 한강공원 일대(잠원, 강서 중심)</p>
+						        </div>
+						      </a>
+						      <button type="button" class="btn btn-ico btn-like-festival" value="400" onclick="toggleValue(this.value)" data-toggle-class>
+						        <i class="ico ico-like-festival"></i>
+						        <span class="sr-only">관심 축제 등록</span>
+						      </button>
+						    </div>
+						
+							<div class="main-card-type-4">
+						      <a href="/festival/main/festivalView.do?festacode=401" class="card-inner">
+						        <div class="card-img">
+						          	
+										<img src="/cmmn/file/getImage.do?atchFileId=a6963fc1c0824a6d8b24aa802075a47d&thumb=Y" alt="한강에서 일 년 내내 누구나 즐길 수 있는 다양한 수상레포츠, 문화예술, 휴식, 생태환경 프로그램 제공">
+									
+									
+						        </div>
+						        <div class="card-info">
+						          <div class="badge-group">
+						            <span class="badge" data-category="문화/예술">문화/예술</span>
+						            <span class="badge">영등포구</span>
+						          </div>
+						          <p class="title">2026 한강페스티벌-겨울</p>
+						          <p class="text date"><b class="label">기간</b>
+						          	
+										
+										
+											 2026-12-19 ~ 2026-12-27
+										
+									
+						          </p>
+						          <p class="text location"><b class="label">장소</b>한강 수상과 4개 한강공원 일대 (여의도, 반포, 뚝섬, 망원한강공원)</p>
+						        </div>
+						      </a>
+						      <button type="button" class="btn btn-ico btn-like-festival" value="401" onclick="toggleValue(this.value)" data-toggle-class>
+						        <i class="ico ico-like-festival"></i>
+						        <span class="sr-only">관심 축제 등록</span>
+						      </button>
+						    </div>
+						
+							<div class="main-card-type-4">
+						      <a href="/festival/main/festivalView.do?festacode=1004" class="card-inner">
+						        <div class="card-img">
+						          	
+										<img src="/cmmn/file/getImage.do?atchFileId=a0f1d833299e4d869b1e01c77448cb2e&thumb=Y" alt="봄ON한강 - 2026 겨울 한강페스티벌 2026. 12. 19.(토)~12. 27. [일] 여의도한강공원 이벤트광장 https://seoul.go.kr/festa/hangang">
+									
+									
+						        </div>
+						        <div class="card-info">
+						          <div class="badge-group">
+						            <span class="badge" data-category="문화/예술">문화/예술</span>
+						            <span class="badge">영등포구</span>
+						          </div>
+						          <p class="title">봄ON한강 - 2026 겨울 한강페스티벌</p>
+						          <p class="text date"><b class="label">기간</b>
+						          	
+										
+										
+											 2026-12-19 ~ 2026-12-27
+										
+									
+						          </p>
+						          <p class="text location"><b class="label">장소</b>여의도한강공원 이벤트 광장 일대</p>
+						        </div>
+						      </a>
+						      <button type="button" class="btn btn-ico btn-like-festival" value="1004" onclick="toggleValue(this.value)" data-toggle-class>
+						        <i class="ico ico-like-festival"></i>
+						        <span class="sr-only">관심 축제 등록</span>
+						      </button>
+						    </div>
+						
+							<div class="main-card-type-4">
+						      <a href="/festival/main/festivalView.do?festacode=994" class="card-inner">
+						        <div class="card-img">
+						          	
+										<img src="/cmmn/file/getImage.do?atchFileId=91dcd7a95441470c890f807ed5cd1f82&thumb=Y" alt="[미래한강본부] 2026 한강플플 크리스마스 캔디케인 12.18.(금)~12.27.(일) 뚝섬한강공원 한강플플 (자벌레 1,3층) 크리스마스 포토존ㆍ만들기 체험·캐럴 공연·사탕 증정 이벤트 화~목 10:00~19:00/ 금·토 10:00~22:00 / 일 10:00~20:00 ※ 월요일 휴관">
+									
+									
+						        </div>
+						        <div class="card-info">
+						          <div class="badge-group">
+						            <span class="badge" data-category="문화/예술">문화/예술</span>
+						            <span class="badge">영등포구</span>
+						          </div>
+						          <p class="title">2026 한강플플 크리스마스 캔디케인</p>
+						          <p class="text date"><b class="label">기간</b>
+						          	
+										
+										
+											 2026-12-18 ~ 2026-12-27
+										
+									
+						          </p>
+						          <p class="text location"><b class="label">장소</b>뚝섬한강공원 한강플플</p>
+						        </div>
+						      </a>
+						      <button type="button" class="btn btn-ico btn-like-festival" value="994" onclick="toggleValue(this.value)" data-toggle-class>
+						        <i class="ico ico-like-festival"></i>
+						        <span class="sr-only">관심 축제 등록</span>
+						      </button>
+						    </div>
+						
+							<div class="main-card-type-4">
+						      <a href="/festival/main/festivalView.do?festacode=1005" class="card-inner">
+						        <div class="card-img">
+						          	
+										<img src="/cmmn/file/getImage.do?atchFileId=12ebb914c06446219bfc77bb38ea129f&thumb=Y" alt="2026 한강페스티벌 - 한강바람축제 소망 연 만들기 2026.12. 26.(토)~12. 27.(일) 13:00~18:00 여의도한강공원 한강버스 선착장 옆 https://seoul.go.kr/festa/hangang">
+									
+									
+						        </div>
+						        <div class="card-info">
+						          <div class="badge-group">
+						            <span class="badge" data-category="문화/예술">문화/예술</span>
+						            <span class="badge">영등포구</span>
+						          </div>
+						          <p class="title">한강바람축제 -2026 겨울 한강페스티벌</p>
+						          <p class="text date"><b class="label">기간</b>
+						          	
+										
+										
+											 2026-12-26 ~ 2026-12-27
+										
+									
+						          </p>
+						          <p class="text location"><b class="label">장소</b>여의도한강공원 한강버스 선착장 옆</p>
+						        </div>
+						      </a>
+						      <button type="button" class="btn btn-ico btn-like-festival" value="1005" onclick="toggleValue(this.value)" data-toggle-class>
+						        <i class="ico ico-like-festival"></i>
+						        <span class="sr-only">관심 축제 등록</span>
+						      </button>
+						    </div>
+						
+							<div class="main-card-type-4">
+						      <a href="/festival/main/festivalView.do?festacode=398" class="card-inner">
+						        <div class="card-img">
+						          	
+										<img src="/cmmn/file/getImage.do?atchFileId=acb4f04c330d4ab2b865c4677b0ffa66&thumb=Y" alt="한강에서 일 년 내내 누구나 즐길 수 있는 다양한 수상레포츠, 문화예술, 휴식, 생태환경 프로그램 제공">
+									
+									
+						        </div>
+						        <div class="card-info">
+						          <div class="badge-group">
+						            <span class="badge" data-category="문화/예술">문화/예술</span>
+						            <span class="badge">영등포구</span>
+						          </div>
+						          <p class="title">2026 한강페스티벌-봄</p>
+						          <p class="text date"><b class="label">기간</b>
+						          	
+										
+										
+											 2026-05-02 ~ 2026-05-10
+										
+									
+						          </p>
+						          <p class="text location"><b class="label">장소</b>한강 수상 및 11개 한강공원 전역</p>
+						        </div>
+						      </a>
+						      <button type="button" class="btn btn-ico btn-like-festival" value="398" onclick="toggleValue(this.value)" data-toggle-class>
+						        <i class="ico ico-like-festival"></i>
+						        <span class="sr-only">관심 축제 등록</span>
+						      </button>
+						    </div>
+						
+							<div class="main-card-type-4">
+						      <a href="/festival/main/festivalView.do?festacode=744" class="card-inner">
+						        <div class="card-img">
+						          	
+										<img src="/cmmn/file/getImage.do?atchFileId=304bffbc75e24058a70941f5b31a3989&thumb=Y" alt="2026 한강페스티벌-여름 2026.8.1. 토 - 8.16. 일">
+									
+									
+						        </div>
+						        <div class="card-info">
+						          <div class="badge-group">
+						            <span class="badge" data-category="문화/예술">문화/예술</span>
+						            <span class="badge">영등포구</span>
+						          </div>
+						          <p class="title">2026 한강페스티벌-여름</p>
+						          <p class="text date"><b class="label">기간</b>
+						          	
+										
+										
+											 2026-08-01 ~ 2026-08-16
+										
+									
+						          </p>
+						          <p class="text location"><b class="label">장소</b>한강 수상과 9개 한강공원 일대 (망원, 잠실, 양화, 난지 중심)</p>
+						        </div>
+						      </a>
+						      <button type="button" class="btn btn-ico btn-like-festival" value="744" onclick="toggleValue(this.value)" data-toggle-class>
+						        <i class="ico ico-like-festival"></i>
+						        <span class="sr-only">관심 축제 등록</span>
+						      </button>
+						    </div>
+						
+						
+					</div>
+					<!-- //card-list -->
+				</div>
+				<!-- //card-list-wrap -->
+			</div>
+			
+			<!-- //section-content -->
+		</section>
+		<!-- //detail-section -->
+		<!-- detail-section -->
+		
+		<section class="detail-section detail-section-3">
+   			<div class="title-wrap">
+				<i class="ico ico-traffic-info"></i>
+				<h3 class="title">교통 안내</h3>
+			</div>
+			<!-- section-content -->
+			<div class="section-content">
+				<div class="detail-traffic">
+					
+					<h4 class="sub-title">
+						<i class="ico ico-mask ico-detail-metro"></i>
+						<span>지하철</span>
+					</h4>
+					<div class="info">
+						<p>
+							<span>7호선 자양(뚝섬한강공원)역 3번 출구</span>
+						</p>
+					</div>
+					
+					
+					<h4 class="sub-title">
+						<i class="ico ico-mask ico-detail-bus"></i>
+						<span>버스</span>
+					</h4>
+					<div class="info">
+						
+						<p>	
+							<span class="badge" data-traffic-name="버스정류장">버스정류장</span>
+							<span>노유나들목 앞 정류장, 자양나들목 앞 정류장</span>
+						</p>	
+						
+						
+						
+						<p>
+							<span class="badge" data-traffic-name="지선">지선</span>
+							<span>2014, 2221, 2222, 2415</span>
+						</p>
+						
+						
+						
+						
+						
+					</div>
+					
+				</div>
+			</div>
+			<!-- //section-content -->
+		</section>
+			
+		<!-- //detail-section -->
+		
+		<!-- detail-section -->
+		<section class="detail-section detail-section-4">
+			<div class="title-wrap">
+				<i class="ico ico-location-info"></i>
+				<h3 class="title">위치 안내</h3>
+			</div>
+			<!-- section-content -->
+			<div class="section-content">
+				<div class="detail-map">
+					<div class="btn-group conType_mapBtn" data-toggle-class-group data-toggle-use-aria-current="true">
+						<div class="start">
+							<button type="button" class="btn btn_ka active" data-toggle-btn onclick="selectMap('kakao')">카카오맵</button>
+							<button type="button" class="btn btn_se" data-toggle-btn onclick="selectMap('smgis')">스마트 서울맵</button>
+						</div>
+					</div>
+					<div id="mapKakao" class="map-wrap">
+						<div id="resizer-kakao" class="resizer" data-map="kakao"></div>
+					</div>
+					<div id="mapSmgis" class="map-wrap">
+						<div id="resizer-seoul" class="resizer" data-map="seoulmap"></div>
+					</div>
+				</div>				
+			</div>
+			<!-- //section-content -->
+		</section>
+		<!-- //detail-section -->
+		
+		<!-- detail-section -->
+		
+		<section class="detail-section detail-section-6">
+			<div class="title-wrap">
+				<i class="ico ico-related-festival"></i>
+				<h3 class="title">이런 축제는 어때요?</h3>
+			</div>
+			<!-- section-content -->
+			<div class="section-content">
+				<!-- card-list -->
+				<div class="card-list-wrap">
+					<div class="card-list list-horizontal list-compact">
+						
+							<div class="main-card-type-4">
+						      <a href="/festival/main/festivalView.do?festacode=920" class="card-inner">
+						        <div class="card-img">
+						        	
+										<img src="/cmmn/file/getImage.do?atchFileId=ac44de4c6fdc437ca23dde4a40a8c399&thumb=Y" alt="[미래한강본부] 한강플플 가을운동회 2026.10.3.(토)~10.5.(월) 10:00~22:00 뚝섬한강공원 한강플플 대회 | 50m 장애물 레이스 '플플드림팀'·박 터트리기 공연 | K-POP 댄스·퓨전타악·치어리딩·야간 버스킹 체험 | 훌라후프·컵 쌓기 릴레이·컬링·림보 장터 | 푸드트럭·플리마켓·피크닉존 행사정보/사전접수 바로가기 QR https://litt.ly/hangang_playplace/">
+									
+									
+						        </div>
+						        <div class="card-info">
+						          <div class="badge-group">
+						            <span class="badge" data-category="관광/체육">관광/체육</span>
+						            <span class="badge">광진구</span>
+						          </div>
+						          <p class="title">한강플플 가을운동회</p>
+						          <p class="text date"><b class="label">기간</b>
+						          	
+										
+										
+											 2026-10-03 ~ 2026-10-05
+										
+									
+						          </p>
+						          <p class="text location"><b class="label">장소</b>뚝섬한강공원 한강플플 일원</p>
+						        </div>
+						      </a>
+						      <button type="button" class="btn btn-ico btn-like-festival" value="920" onclick="toggleValue(this.value)" data-toggle-class>
+						        <i class="ico ico-like-festival"></i>
+						        <span class="sr-only">관심 축제 등록</span>
+						      </button>
+						    </div>
+						
+							<div class="main-card-type-4">
+						      <a href="/festival/main/festivalView.do?festacode=762" class="card-inner">
+						        <div class="card-img">
+						        	
+										<img src="/cmmn/file/getImage.do?atchFileId=8383f33f72c349088b5834e8bde39eeb&thumb=Y" alt="[미래한강본부] 한강플플 북중미 월드컵 팝업 뚝섬한강공원 자벌레 상설 운영 2026.6. 12.(금)~6.28.(일) 10:00~20:00 (평일 10:00~19:00) 현장응원 이벤트 6. 12.(금) 6.19.(금) 6.25.(목) 11~13시 10~12시 10~12시 현장응원 이벤트 대한민국 경기 단체응원 사전예약 시 논알콜맥주 증정 하프타임 경품 룰렛 이벤트 캠핑의자 제공 응원용 풍선스틱 제공 축구 포토존 다양한 축구 컨셉 포토존에서 추억 한컷! 축구 체험존 축구 게임부터 만들기 체험까지 신나게 즐기자! 테이블사커 챔피언 슈터 유니폼 컬러링 축구공 키링 만들기 ★르르르 특별존 현대자동차 다니는 뚜벅이 마케터 '르르르'를 만날 수 있는 특별한 공간 ㄹㄹㄹ와 한판 축구게임 ㄹㄹㄹ포토존 SNS 인증 이벤트 굿즈스토어">
+									
+									
+						        </div>
+						        <div class="card-info">
+						          <div class="badge-group">
+						            <span class="badge" data-category="관광/체육">관광/체육</span>
+						            <span class="badge">광진구</span>
+						          </div>
+						          <p class="title">한강플플 북중미 월드컵 팝업</p>
+						          <p class="text date"><b class="label">기간</b>
+						          	
+										
+										
+											 2026-06-12 ~ 2026-06-28
+										
+									
+						          </p>
+						          <p class="text location"><b class="label">장소</b>한강플플 (뚝섬 자벌레 1,3층)</p>
+						        </div>
+						      </a>
+						      <button type="button" class="btn btn-ico btn-like-festival" value="762" onclick="toggleValue(this.value)" data-toggle-class>
+						        <i class="ico ico-like-festival"></i>
+						        <span class="sr-only">관심 축제 등록</span>
+						      </button>
+						    </div>
+						
+							<div class="main-card-type-4">
+						      <a href="/festival/main/festivalView.do?festacode=1001" class="card-inner">
+						        <div class="card-img">
+						        	
+										<img src="/cmmn/file/getImage.do?atchFileId=526cc06473ae4ea485a68ebe6781f564&thumb=Y" alt="DDP 상생마켓: 크리스마스마켓 2026.12.18.(금) - 20.(일) 12:00-20:00 @DDP 디자인 마켓">
+									
+									
+						        </div>
+						        <div class="card-info">
+						          <div class="badge-group">
+						            <span class="badge" data-category="기타">기타</span>
+						            <span class="badge">중구</span>
+						          </div>
+						          <p class="title">DDP 상생마켓: 크리스마스마켓</p>
+						          <p class="text date"><b class="label">기간</b>
+						          	
+										
+										
+											 2026-12-18 ~ 2026-12-20
+										
+									
+						          </p>
+						          <p class="text location"><b class="label">장소</b>DDP 마켓</p>
+						        </div>
+						      </a>
+						      <button type="button" class="btn btn-ico btn-like-festival" value="1001" onclick="toggleValue(this.value)" data-toggle-class>
+						        <i class="ico ico-like-festival"></i>
+						        <span class="sr-only">관심 축제 등록</span>
+						      </button>
+						    </div>
+						
+							<div class="main-card-type-4">
+						      <a href="/festival/main/festivalView.do?festacode=1000" class="card-inner">
+						        <div class="card-img">
+						        	
+										<img src="/cmmn/file/getImage.do?atchFileId=ef597e035d6e4737868041a507b1954e&thumb=Y" alt="2026 청계천의 빛 26.12.11(금) ~ 12.31(목) 매일 18:00-22:00 | 청계광장 주최 경향신문 후원 서울특별시">
+									
+									
+						        </div>
+						        <div class="card-info">
+						          <div class="badge-group">
+						            <span class="badge" data-category="자연/경관">자연/경관</span>
+						            <span class="badge">중구</span>
+						          </div>
+						          <p class="title">2026 청계천의 빛</p>
+						          <p class="text date"><b class="label">기간</b>
+						          	
+										
+										
+											 2026-12-11 ~ 2026-12-31
+										
+									
+						          </p>
+						          <p class="text location"><b class="label">장소</b>청계광장</p>
+						        </div>
+						      </a>
+						      <button type="button" class="btn btn-ico btn-like-festival" value="1000" onclick="toggleValue(this.value)" data-toggle-class>
+						        <i class="ico ico-like-festival"></i>
+						        <span class="sr-only">관심 축제 등록</span>
+						      </button>
+						    </div>
+						
+						
+					</div>
+					<!-- //card-list -->
+				</div>
+			<!-- //section-content -->
+			</div>
+		</section>
+		
+		<!-- //detail-section -->
+		
+		<!-- detail-section -->
+		<section class="detail-section detail-section-5">
+			<div class="title-wrap">
+				<i class="ico ico-comment"></i>
+				<h3 class="title">후기</h3>
+			</div>
+			<p class="text">
+				축제 행사에 대한 기대평, 참여 후기 등을 남기는 공간으로 일반 문의에 대한 답변을 제공하지 않습니다. </br>
+				축제 문의는 <span style="font-weight: bold;" >개별 홈페이지 </span>또는 <span style="font-weight: bold;">02-120</span> 으로 문의 주세요.
+			</p>
+			<!-- section-content -->
+			<div class="section-content">
+				<div class="seoul_comments">
+					<!--라이브리 프리미엄 설치코드-->
+					
+					<div id='lv-container' data-id='seoul' data-uid='MTkzNi81OTkwMS8zNjM2Mw=='>
+					 <script>
+						window.livereOptions = {
+							refer: 'festival.seoul.go.kr/festival/main/festivalView.do;jsessionid=EE0A3CA868FD6A0854CA8BE46B1C8862?festacode=994',
+							site: 'https://festival.seoul.go.kr/festival/main/festivalView.do;jsessionid=EE0A3CA868FD6A0854CA8BE46B1C8862?festacode=994'
+						};
+						(function(d,s) {
+							var j, e=d.getElementsByTagName(s)[0];
+							if (typeof LivereTower === 'function') {return;}
+							j=d.createElement(s);
+							j.src='https://cdn-city.livere.com/js/embed.dist.js';
+							j.async=true;
+							e.parentNode.insertBefore(j,e);
+						})(document,'script');
+					</script>
+					<noscript>라이브리 댓글 작성을 위해 JavaScript를 활성화해주세요</noscript>
+					</div>
+					<!--라이브리 프리미엄 설치 코드 끝-->
+         		</div>
+			</div>
+			<!-- //section-content -->
+		</section>
+		<!-- //detail-section -->
+		
+	</div>
+	<!-- //sub-content -->
+</div>
+<!-- //content-inner -->
+
+<script>
+//현재 위치 근처의 행사장 위치 데이터
+//var markerLocations = [{ title: "2026 한강플플 크리스마스 캔디케인", addr: "서울특별시 중구 세종대로 124 한국프레스센터", la:'37.52998209162527', lo:'127.06515154091703'}];
+var markerLocations = [{ title: "2026 한강플플 크리스마스 캔디케인", addr: "서울특별시 광진구 강변북로 2202", la:'37.52998209162527', lo:'127.06515154091703'}];
+</script>	
+
+<script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=08a6d5642b4285709e14b277e017f2c6&libraries=services,geometry"></script>
+<link rel="stylesheet" type="text/css" href="https://map.seoul.go.kr/openapi/v5/KEY306_611ebaba0a6d451d9791942083c3c76f/public/map/css/5.0">
+<script src="https://map.seoul.go.kr/openapi/v5/KEY306_611ebaba0a6d451d9791942083c3c76f/public/map/js/5.0"></script>
+<script src="https://map.seoul.go.kr/openapi/v5/KEY306_611ebaba0a6d451d9791942083c3c76f/public/map/base/js/5179/5.0"></script>
+<script>var smgisAppKey = 'KEY306_611ebaba0a6d451d9791942083c3c76f';</script>
+<script src="/resources/js/map.js"></script>
+
+<script>
+
+	var addr = '서울특별시 광진구 강변북로 2202';
+	
+	$( document ).ready(function() {
+		
+		if(addr.length > 0){
+			setTimeout(() => {
+				initKaKaoMap();
+				},100);
+		}else{
+			$('.detail-section-4').hide();
+		}
+	});
+
+</script>
+
+				
+			</main>
+			<!-- //content -->
+		</div>
+		<!-- //content-wrap -->
+		
+		<!-- footer(s)// -->
+		<!--  서울시 실시간웹로그 수집 및 분석 js start  -->
+<script src='//weblog.eseoul.go.kr/wlo/js/install.js' ></script>
+<!--  서울시 실시간웹로그 수집 및 분석 js end  -->
+
+<!-- footer -->
+<footer class="footer">
+	<!-- footer-inner -->
+	<div class="footer-inner">
+		<p class="footer-logo">
+			<span class="sr-only">서울문화포털(SEOUL CULTURE PORTAL)</span>
+		</p>
+		<!-- footer-info -->
+		<div class="footer-info">
+			<address>
+				우)04520 서울특별시 중구 세종대로 124 한국프레스센터 4층 서울시 문화정책과<br>
+				대표전화 : 02-120(축제 문의) 또는 02-2133-2538(축제 등록 문의)
+			</address>
+			<p>
+				축제 등록 문의는 09:00부터 18:00 까지 가능합니다. (점심시간 12:00 ~ 13:00  제외)
+			</p>
+			<!-- <p class="copyright">
+				Seoul Metropolitan Government all rights reserved
+			</p> -->
+			<p class="copyright">Seoul Metropolitan Government all rights reserved.</p>
+		</div>
+		
+		<!-- footer-info -->
+		<!-- footer-link -->
+		<div class="footer-link">
+			<ul class="sns-link">
+				<li>
+					<a href="https://www.instagram.com/seoulcity_culture/" class="btn btn-ico" target="_blank" rel="noopener noreferrer" aria-label="서울문화포털 인스타그램(새 창 열림)">
+						<i class="ico ico-mask ico-instagram"></i>
+						<span class="sr-only">서울문화포털 인스타그램</span>
+					</a>
+				</li>
+				<li>
+					<a href="https://blog.naver.com/seoul_culture" class="btn btn-ico" target="_blank" rel="noopener noreferrer" aria-label="서울문화포털 블로그(새 창 열림)">
+						<i class="ico ico-mask ico-blog"></i>
+						<span class="sr-only">서울문화포털 블로그</span>
+					</a>
+				</li>
+				<li>
+					<a href="https://www.youtube.com/@seoul_culture" class="btn btn-ico" target="_blank" rel="noopener noreferrer" aria-label="서울문화포털 유튜브(새 창 열림)">
+						<i class="ico ico-mask ico-youtube"></i>
+						<span class="sr-only">서울문화포털 유튜브</span>
+					</a>
+				</li>
+				<li>
+					<a href="https://www.facebook.com/culture.seoul.go.kr" class="btn btn-ico" target="_blank" rel="noopener noreferrer" aria-label="서울문화포털 페이스북(새 창 열림)">
+						<i class="ico ico-mask ico-facebook"></i>
+						<span class="sr-only">서울문화포털 페이스북</span>
+					</a>
+				</li>
+			</ul>
+		</div>
+		<!-- footer-link -->
+		
+		<div class="banner">
+<!-- AceCounter 배너통합관리 : [펀서울] 메인하단 (300*100) 태그 -->
+<script> window.addEventListener('DOMContentLoaded', function() {var m3_b = ''; if(document.cookie.indexOf('ACEUACS=')>-1){var m3_b=document.cookie.substr(document.cookie.indexOf('ACEUACS=') + 8, 19);}document.getElementById('99566564').src='https://delivery.acecounter.com/delivery/www/delivery/afr.php?zoneid=1279&bd='+m3_b+'&cb=INSERT_RANDOM_NUMBER_HERE';});</script>
+<iframe id='99566564' name='99566564' width='300' height='100' style='border:none' title='통합 배너 영역'></iframe><noscript><a href='https://delivery.acecounter.com/delivery/www/delivery/ck.php?n=99566564&amp;cb=INSERT_RANDOM_NUMBER_HERE' target='_blank' rel='noopener noreferrer'><img src='https://delivery.acecounter.com/delivery/www/delivery/avw.php?zoneid=1279&amp;cb=INSERT_RANDOM_NUMBER_HERE&amp;n=99566564' alt=''></a></noscript>
+		</div>
+	</div>
+	<!-- //footer-inner -->
+</footer>
+<!-- //footer -->
+		<!-- //footer(e) -->
+	</div>
+	<!-- //wrapper(e) -->
+	
+	<!-- modal 관심축제-->
+	<dialog class="modal-wrap modal-size-body modal-scroll-content" id="likesModal" data-modal-name="modal-관심축제">
+		
+
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+
+$(document).ready(function() {
+	applyActiveClass();
+	$("#likesModal .modal-close").attr("aria-label", getFestivalMessages().close);
+	var url = getFestivalLanguagePrefix() + "/festival/main/searchItem.do";
+	getItemList2(url);
+});
+
+
+//저장된 값 불러오기
+function loadValues2() {
+	let saved = localStorage.getItem("myItems");
+	let arr = saved ? JSON.parse(saved) : [];
+	
+	//list에서 새로고침해도 보이도록
+	//applyActiveClass();
+	
+	return arr; // 배열 반환
+}
+
+//배열 값과 버튼 value 비교 후 active 클래스 추가
+function applyActiveClass() {
+    const arr = loadValues2(); // 저장된 배열 가져오기
+    const buttons = document.querySelectorAll(".btn-like-festival");
+
+    buttons.forEach(btn => {
+        if (arr.includes(btn.value)) {
+            btn.classList.add("active");
+        } else {
+            btn.classList.remove("active"); // 필요하다면 기존 active 제거
+        }
+    });
+}
+
+//AJAX로 서버 조회
+function getItemList2(url) {
+	let arr = loadValues2();
+	const msg = getFestivalMessages();
+	
+	let container = $("#modalCardList");
+	
+	if (arr.length === 0) {
+		 container.append(`
+            <div class="no-item">
+                <span class="text">${msg.empty}</span>
+            </div>
+        `);
+        return;
+	}
+	
+	$.ajax({
+		 url: url,              // Controller 매핑 주소
+		 type: "POST",
+		 traditional: true,     // 배열 전달 시 필요
+		 data: { items: arr },  // 선택된 값 배열 전달
+		 success: function(response) {
+			// console.log("success :::: " + JSON.stringify(response))
+			 
+			container.empty(); // 기존 내용 제거
+		    
+			if (!response || response.length === 0) {
+		        container.append(`
+		            <div class="no-item">
+		                <span class="text">${msg.empty}</span>
+		            </div>
+		        `);
+		        return;
+		    }
+
+		    response.forEach(result => {
+		    	
+		    	let periodText = "";
+	            
+	            if (!result.strt_date || result.strt_date === "") {
+	                // 시작일이 없을 때
+	                periodText = `
+	                    ${result.period_yn === "N" ? msg.scheduled : ""}
+	                    ${result.time || ""}
+	                `;
+	            } else {
+	                // 시작일이 있을 때
+	                periodText = `
+	                    ${result.period_yn === "N" ? msg.scheduled : ""}
+	                    ${result.strt_date} ~ ${result.end_date}
+	                `;
+	            }
+	         	// 이미지 태그를 조건에 따라 미리 생성
+	            let imgTag = "";
+	         	
+	         	if (!result.main_img || result.main_img === "") {
+	         		imgTag = `
+	         			<img src="/resources/img/poster/img_ready_${result.subjcode}.png" alt="">
+	         			`;
+	         	} else{
+	         		imgTag = `
+	         			<img src="/cmmn/file/getImage.do?isThumb=Y&atchFileId=${result.main_img}" alt="${result.thumb_desc}">
+	         			`;
+	         	}
+	         	
+	         	// console.log("@imgTag@" , imgTag);
+	            
+	            // 카드 전체 HTML
+	            let html = `
+	                <div class="main-card-type-4">
+	                    <a href="${getFestivalLanguagePrefix()}/festival/main/festivalView.do?festacode=${result.festa_code}" class="card-inner">
+		                    <div class="card-img">
+		                     	${imgTag}
+			                </div>
+	                        <div class="card-info">
+	                            <div class="badge-group">
+	                                <span class="badge" data-category="${result.subjname}">${result.subjname}</span>
+	                                <span class="badge">${result.gname}</span>
+	                            </div>
+	                            <p class="title">${result.festa_name}</p>
+	                            <p class="text date"><b class="label">${msg.period}</b>${periodText}</p>
+	                            <p class="text location"><b class="label">${msg.place}</b>${result.place}</p>
+	                        </div>
+	                    </a>
+	                    <button type="button" class="btn btn-ico btn-like-festival active"
+	                            value="${result.festa_code}" onclick="toggleValue2(this.value)" data-toggle-class>
+	                        <i class="ico ico-like-festival"></i>
+	                        <span class="sr-only">${msg.save}</span>
+	                    </button>
+	                </div>`;
+
+	            // 컨테이너에 추가
+	            container.append(html);
+	            
+	            //console.log("@html@" , html);
+		    });
+		 },
+		 error: function(xhr, status, error) {
+		   console.error("AJAX 오류:", error);
+		 }
+	});
+}
+
+</script>
+
+<div class="inner"><!-- modal-info -->
+	<div class="modal-info">
+		<h2 class="title">관심 축제</h2>
+		<button type="button" class="btn btn-ico modal-close" aria-label="관심 축제 닫기">
+			<i class="ico ico-mask ico-close"></i>
+		</button>
+	</div>
+	<!-- //modal-info --><!-- modal-content -->
+	<div class="modal-content"><!-- modal-content-inner -->
+		<div class="modal-content-inner">
+			<!-- card-list-wrap -->
+			<div class="card-list-wrap">
+				<!-- card-list -->
+				<div class="card-list" id="modalCardList"></div>
+				<!-- //card-list -->
+			</div>
+			<!-- //card-list-wrap -->
+		</div>
+		<!-- //modal-content-inner -->
+	</div>
+	<!-- //modal-content -->
+		<div class="modal-bottom">
+			<ul class="list-dot list-style-1">
+				<li>관심 축제 정보는 사용 중인 브라우저에 임시로 저장됩니다.</li>
+				<li> 브라우저의 쿠키를 삭제하거나 다른 기기에서 접속할 경우, 이전에 등록한 관심 축제 정보는 유지되지 않을 수 있습니다.</li>
+			</ul>
+		</div>
+	</div>
+
+	</dialog>
+	<!-- modal 월간축제-->
+	<dialog class="modal-wrap modal-size-calendar" id="monthlyModal" data-modal-name="modal-월간축제">
+		
+
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<div class="inner">
+	<!-- modal-info -->
+	<div class="modal-info">
+		<button type="button" class="btn btn-ico modal-close" aria-label="월간 축제 캘린더 닫기">
+			<i class="ico ico-mask ico-close"></i>
+		</button>
+		<h2 class="title">월간 축제 캘린더</h2>
+	</div>
+	<!-- //modal-info -->
+	<!-- modal-content -->
+	<div class="modal-content">
+		<!-- modal-content-inner -->
+		<div class="modal-content-inner">
+			<!-- btn-group -->
+			<div class="btn-group">
+				<div class="center">
+					<button type="button" class="btn btn-ico" id="bfMonth">
+						<i class="ico ico-mask ico-arrow"></i>
+						<span class="sr-only">이전 버튼</span>
+					</button>
+					<button type="button" class="btn btn-ico" id="afMonth" disabled>
+						<i class="ico ico-mask ico-arrow"></i>
+						<span class="sr-only">다음 버튼</span>
+					</button>
+				</div>
+			</div>
+			<!-- //btn-group -->
+			<!-- event-calendar -->
+			<div class="event-calendar calendar-type-2604" id="calendar2604" style="display: none;">
+				<!-- PC -->
+				<!-- 4월 -->
+				<div class="month-calender pc-view-only">
+					<img src="/resources/img/calender/2026/04-monthly-pc.png" alt="월간 축제 캘린더 2026년 4월">
+					<div class="sr-only">
+						<h3>4월</h3>
+						<h4>기타 축제</h4>
+						<ul>
+							<li>2026 서울야외도서관(4-6월,9-10월)</li>
+							<li>책읽는 서울광장, 광화문 책마당, 책일는 맑은냇가(4-6월, 9-10월)</li>
+							<li>한강역사탐방(4.3~11.30)</li>
+						</ul>
+					</div>
+					<div class="cal-week-1">
+						<h4 class="sr-only">1주차(1일 수요일 ~ 5일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=676" data-event-order="1" data-event-start-day="3" data-event-duration="5"><b>양재천 벚꽃등축제</b>(3.30~4.19)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=587" data-event-order="5" data-event-start-day="5" data-event-duration="3"><b>여의도 봄꽃축제</b>(4.3~4.7)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=463" data-event-order="2" data-event-start-day="6" data-event-duration="2"><b>서울대공원 벚꽃축제</b>(4.4~12)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=375" data-event-order="3" data-event-start-day="6" data-event-duration="1"><b>부활절 퍼레이드</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=510" data-event-order="4" data-event-start-day="6" data-event-duration="2"><b>동대문구 봄꽃 축제</b>(4.4~5)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-2">
+						<h4 class="sr-only">2주차(6일 월요일 ~ 12일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=676" data-event-order="2" data-event-start-day="1" data-event-duration="7"><b>양재천 벚꽃등축제</b>(3.30~4.19)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=587" data-event-order="4" data-event-start-day="1" data-event-duration="2"><b>여의도 봄꽃축제</b>(4.8~12)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=463" data-event-order="3" data-event-start-day="1" data-event-duration="7"><b>서울대공원 벚꽃축제</b>(4.3~4.7)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=347" data-event-order="1" data-event-start-day="5" data-event-duration="3"><b>서울 스프링페스티벌</b>(4.10~5.5)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=348" data-event-order="4" data-event-start-day="5" data-event-duration="1"><b>한강 불빛 공연</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-3">
+						<h4 class="sr-only">3주차(13일 월요일 ~ 19일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=347" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>서울 스프링페스티벌</b>(4.10~5.5)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=676" data-event-order="2" data-event-start-day="1" data-event-duration="7"><b>양재천 벚꽃등축제</b>(3.30~4.19)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=419" data-event-order="3" data-event-start-day="6" data-event-duration="1"><b>4.19혁명 전야제</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=368" data-event-order="4" data-event-start-day="6" data-event-duration="1"><b>지구의 날 기념행사</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-4">
+						<h4 class="sr-only">4주차(20일 월요일 ~ 26일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=347" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>서울 스프링페스티벌</b>(4.10~5.5)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=438" data-event-order="2" data-event-start-day="6" data-event-duration="2"><b>서울식물원 해봄축제</b>(4.25~26)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=682" data-event-order="3" data-event-start-day="6" data-event-duration="1"><b>서울러너축제</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=348" data-event-order="4" data-event-start-day="6" data-event-duration="1"><b>한강 불빛 공연</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-5">
+						<h4 class="sr-only">5주차(27일 월요일 ~ 30일 목요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=347" data-event-order="1" data-event-start-day="1" data-event-duration="4"><b>서울 스프링페스티벌</b>(4.10~5.5)</a></li>
+						</ul>
+					</div>
+				</div>
+				<!-- //PC -->
+				<!-- Mobile -->
+				<div class="month-calender mobile-view-only">
+					<img src="/resources/img/calender/2026/04-monthly-mo.png" alt="월간 축제 캘린더 2026년 4월">
+					<div class="cal-month">
+						<h3 class="sr-only">4월(1일 수요일 ~ 30일 목요일)</h3>
+						<ul>
+							<li><span class="sr-only">3월 30일 월요일</span></li>
+							<li><span class="sr-only">3월 31일 화요일</span></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="1" data-event-code="676">1일 수요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="2" data-event-code="676">2일 목요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="3" data-event-code="676,587">3일 금요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="4" data-event-code="676,463,375,510,587">4일 토요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="5" data-event-code="676,463,510,587">5일 일요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="6" data-event-code="676,463,587">6일 월요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="7" data-event-code="676,463,587">7일 화요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="8" data-event-code="676,463">8일 수요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="9" data-event-code="676,463">9일 목요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="10" data-event-code="676,463,347,348">10일 금요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="11" data-event-code="676,463,347">11일 토요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="12" data-event-code="676,463,347">12일 일요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="13" data-event-code="676,347">13일 월요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="14" data-event-code="676,347">14일 화요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="15" data-event-code="676,347">15일 수요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="16" data-event-code="676,347">16일 목요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="17" data-event-code="676,347">17일 금요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="18" data-event-code="676,347,419,368">18일 토요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="19" data-event-code="676,347">19일 일요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="20" data-event-code="347">20일 월요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="21" data-event-code="347">21일 화요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="22" data-event-code="347">22일 수요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="23" data-event-code="347">23일 목요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="24" data-event-code="347">24일 금요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="25" data-event-code="347,348,438,682">25일 토요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="26" data-event-code="347,438">26일 일요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="27" data-event-code="347">27일 월요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="28" data-event-code="347">28일 화요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="29" data-event-code="347">29일 수요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="4" data-event-date="30" data-event-code="347">30일 목요일 1건</a></li>
+						</ul>
+					</div>
+				</div>
+				<!-- //Mobile -->
+			</div>
+			<!-- event-calendar -->
+			<div class="event-calendar calendar-type-2605" id="calendar202605">
+				<!-- PC -->
+				<!-- 5월 -->
+				<div class="month-calender pc-view-only">
+					<img src="/resources/img/calender/2026/05-monthly-pc.png" alt="월간 축제 캘린더 2026년 5월">
+					<div class="sr-only">
+						<h3>5월</h3>
+						<h4>기타 축제</h4>
+						<ul>
+							<li>국제정원박람회(5.1.~10.27.)</li>
+							<li>DDP 축제(5.2.~5.5.)</li>
+							<li>책읽는 한강공원(4.11.~5.23. 및 9~10월 - 매주 토요일)</li>
+							<li>문화가 흐르는 서울광장(5-11월 연중)</li>
+							<li>2026 차없는 잠수교 뚜벅뚜벅 축제(상반기 5.3.~6.21. 하반기 9.6.~10.25. - 매주 일요일)</li>
+							<li>한강야경투어(5.8.~6.27. 및 9.4.~10.31.)</li>
+							<li>한강 서래섬 꽃 축제(5월 및 10월 중 각 4일간)</li>
+						</ul>
+					</div>
+					<div class="cal-week-1">
+						<h4 class="sr-only">1주차(1일 금요일 ~ 3일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=347" data-event-order="1" data-event-start-day="5" data-event-duration="3"><b>서울 스프링페스티벌</b>(4.10~5.5)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=364" data-event-order="2" data-event-start-day="6" data-event-duration="2"><b>광화문 가족동행축제</b>(5.2.~5.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=398" data-event-order="3" data-event-start-day="6" data-event-duration="2"><b>2026 한강페스티벌(봄)</b>(5.2.~10.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=397" data-event-order="4" data-event-start-day="6" data-event-duration="1"><b>한강 대학가요제</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-2">
+						<h4 class="sr-only">2주차(4일 월요일 ~ 10일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=347" data-event-order="1" data-event-start-day="1" data-event-duration="2"><b>서울 스프링페스티벌</b>(4.10~5.5)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=364" data-event-order="2" data-event-start-day="1" data-event-duration="2"><b>광화문 가족동행축제</b>(5.2.~5.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=398" data-event-order="3" data-event-start-day="1" data-event-duration="7"><b>2026 한강페스티벌(봄)</b>(5.2.~10.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=381" data-event-order="5" data-event-start-day="1" data-event-duration="2"><b>서울서커스페스티벌</b>(5.4.~5.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=430" data-event-order="4" data-event-start-day="2" data-event-duration="6"><b>서울어린이정원 페스티벌</b>(5.5.~18.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=457" data-event-order="5" data-event-start-day="6" data-event-duration="2"><b>서울세계도시문화축제</b>(5.9.~10.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-3">
+						<h4 class="sr-only">3주차(11일 월요일 ~ 17일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=430" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>서울어린이정원 페스티벌</b>(5.5.~18.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=604" data-event-order="5" data-event-start-day="5" data-event-duration="3"><b>중랑장미축제</b>(5.15.~23.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=686" data-event-order="2" data-event-start-day="6" data-event-duration="2"><b>서울드럼페스티벌</b>(5.16.~17.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=341" data-event-order="3" data-event-start-day="6" data-event-duration="2"><b>사이언스 페스티벌</b>(5.16.~17.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=374" data-event-order="4" data-event-start-day="6" data-event-duration="2"><b>연등회</b>(5.16.~17.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-4">
+						<h4 class="sr-only">4주차(18일 월요일 ~ 24일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=430" data-event-order="1" data-event-start-day="1" data-event-duration="1"><b>서울어린이정원 페스티벌</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=604" data-event-order="2" data-event-start-day="1" data-event-duration="6"><b>중랑장미축제</b>(5.15.~23.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=429" data-event-order="1" data-event-start-day="5" data-event-duration="3"><b>세종썸머페스티벌</b>(5.22.~24.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-5">
+						<h4 class="sr-only">5주차(25일 월요일 ~ 31일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=464" data-event-order="1" data-event-start-day="6" data-event-duration="2"><b>서울대공원 장미원축제</b>(5.30.~6.7.)</a></li>
+						</ul>
+					</div>
+				</div>
+				<!-- //PC -->
+				<!-- Mobile -->
+				<div class="month-calender mobile-view-only">
+					<img src="/resources/img/calender/2026/05-monthly-mo.png" alt="월간 축제 캘린더 2026년 5월">
+					<div class="cal-month">
+						<h3 class="sr-only">5월(1일 수요일 ~ 30일 목요일)</h3>
+						<ul>
+							<li><span class="sr-only">4월 27일 월요일</span></li>
+							<li><span class="sr-only">4월 28일 화요일</span></li>
+							<li><span class="sr-only">4월 29일 수요일</span></li>
+							<li><span class="sr-only">4월 30일 목요일</span></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="1" data-event-code="347,431">1일 금요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="2" data-event-code="347,364,398,397,431,454">2일 토요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="3" data-event-code="347,364,431,454,398">3일 일요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="4" data-event-code="347,364,431,454,398,381">4일 월요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="5" data-event-code="347,364,431,454,398,381,430">5일 화요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="6" data-event-code="431,398,430">6일 수요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="7" data-event-code="431,398,430">7일 목요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="8" data-event-code="431,398,430">8일 금요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="9" data-event-code="431,398,430,457">9일 토요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="10" data-event-code="431,398,430,457">10일 일요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="11" data-event-code="431,430">11일 월요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="12" data-event-code="431,430">12일 화요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="13" data-event-code="431,430">13일 수요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="14" data-event-code="431,430">14일 목요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="15" data-event-code="431,430,604">15일 금요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="16" data-event-code="431,430,604,686,341,374">16일 토요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="17" data-event-code="431,430,604,686,341,374">17일 일요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="18" data-event-code="431,430,604">18일 월요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="19" data-event-code="431,604">19일 화요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="20" data-event-code="431,604">20일 수요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="21" data-event-code="431,604">21일 목요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="22" data-event-code="431,604,429">22일 금요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="23" data-event-code="431,604,429">23일 토요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="24" data-event-code="431,429">24일 일요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="25" data-event-code="431">25일 월요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="26" data-event-code="431">26일 화요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="27" data-event-code="431">27일 수요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="28" data-event-code="431">28일 목요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="29" data-event-code="431">29일 금요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="30" data-event-code="431,464">30일 토요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="5" data-event-date="31" data-event-code="431,464">31일 일요일 2건</a></li>
+						</ul>
+					</div>
+				</div>
+				<!-- //Mobile -->
+			</div>
+			<!-- //event-calendar -->
+			<!-- event-calendar -->
+			<div class="event-calendar calendar-type-2606" id="calendar202606">
+				<!-- PC -->
+				<div class="month-calender pc-view-only">
+					<img src="/resources/img/calender/2026/06-monthly-pc.png" alt="월간 축제 캘린더 2026년 6월">
+					<div class="sr-only">
+						<h3>6월</h3>
+						<h4>기타 축제</h4>
+						<ul>
+							<li>서울 거리공연 구석구석 라이브(4월 ~ 12월)</li>
+							<li>문화가 흐르는 서울광장(5-12월 연중)</li>
+						</ul>
+					</div>
+					<div class="cal-week-1">
+						<h4 class="sr-only">1주차(1일 월요일 ~ 7일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=464" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>서울대공원 장미원축제</b>(5.30.~6.7.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=679" data-event-order="2" data-event-start-day="5" data-event-duration="3"><b>제 3회 쉬엄쉬엄 한강 3종 축제</b>(6.5.~6.7.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=667" data-event-order="3" data-event-start-day="7" data-event-duration="1"><b>성북세계음식축제 누리마실</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-2">
+						<h4 class="sr-only">2주차(8일 월요일 ~ 14일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=417" data-event-order="1" data-event-start-day="5" data-event-duration="3"><b>제 10회 대한민국 곤충경진대회</b>(6.12.~6.14.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=675" data-event-order="2" data-event-start-day="5" data-event-duration="3"><b>서초 클래식 테마파크</b>(6.12.~6.14.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=536" data-event-order="3" data-event-start-day="6" data-event-duration="2"><b>제 4회 경춘선 공릉숲길 커피축제</b>(6.13.~6.14.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=701" data-event-order="4" data-event-start-day="6" data-event-duration="1"><b>강변 음악회</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-3">
+						<h4 class="sr-only">3주차(15일 월요일 ~ 21일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=540" data-event-order="1" data-event-start-day="2" data-event-duration="5"><b>도봉옛길문화제</b>(6.16.~6.20.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=689" data-event-order="2" data-event-start-day="5" data-event-duration="1"><b>2026 서울국악축제</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=327" data-event-order="2" data-event-start-day="6" data-event-duration="1"><b>제 4회 서울 퓨처랩 축제</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=568" data-event-order="3" data-event-start-day="6" data-event-duration="1"><b>프랑스 거리음악 축제</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-4">
+						<h4 class="sr-only">4주차(22일 월요일 ~ 28일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=369" data-event-order="1" data-event-start-day="4" data-event-duration="2"><b>서울 기후테크 컨퍼런스</b>(6.25.~6.26.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-5">
+						<h4 class="sr-only">5주차(29일 월요일 ~ 30일 화요일)</h4>
+						<ul><li></li></ul>
+					</div>
+				</div>
+				<!-- //PC -->
+				<!-- Mobile -->
+				<div class="month-calender mobile-view-only">
+					<img src="/resources/img/calender/2026/06-monthly-mo.png" alt="월간 축제 캘린더 2026년 6월">
+					<div class="cal-month">
+						<h3 class="sr-only">6월(1일 월요일 ~ 30일 화요일)</h3>
+						<ul>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="1" data-event-code="727,378,464">1일 월요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="2" data-event-code="727,378,464">2일 화요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="3" data-event-code="727,378,464">3일 수요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="4" data-event-code="727,378,464">4일 목요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="5" data-event-code="727,378,464,679">5일 금요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="6" data-event-code="727,378,464,679">6일 토요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="7" data-event-code="727,378,464,679,667">7일 일요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="8" data-event-code="727,378">8일 월요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="9" data-event-code="727,378">9일 화요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="10" data-event-code="727,378">10일 수요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="11" data-event-code="727,378">11일 목요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="12" data-event-code="727,378,417,675">12일 금요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="13" data-event-code="727,378,417,675,536,701">13일 토요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="14" data-event-code="727,378,417,675,536">14일 일요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="15" data-event-code="727,378">15일 월요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="16" data-event-code="727,378,540">16일 화요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="17" data-event-code="727,378,540">17일 수요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="18" data-event-code="727,378,540">18일 목요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="19" data-event-code="727,378,540,689">19일 금요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="20" data-event-code="727,378,540,327,568">20일 토요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="21" data-event-code="727,378">21일 일요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="22" data-event-code="727,378">22일 월요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="23" data-event-code="727,378">23일 화요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="24" data-event-code="727,378">24일 수요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="25" data-event-code="727,378,369">25일 목요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="26" data-event-code="727,378,369">26일 금요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="27" data-event-code="727,378">27일 토요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="28" data-event-code="727,378">28일 일요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="29" data-event-code="727,378">29일 월요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="6" data-event-date="30" data-event-code="727,378">30일 화요일 2건</a></li>
+						</ul>
+					</div>
+				</div>
+				<!-- //Mobile -->
+			</div>
+			<!-- //event-calendar -->
+			<!-- event-calendar -->
+			<div class="event-calendar calendar-type-2607" id="calendar202607">
+				<!-- PC -->
+				<div class="month-calender pc-view-only">
+					<img src="/resources/img/calender/2026/07-monthly-pc.png" alt="월간 축제 캘린더 2026년 7월">
+					<div class="sr-only">
+						<h3>7월</h3>
+						<h4>기타 축제</h4>
+						<ul>
+							<li>서울 거리공연 구석구석 라이브(4월~12월)</li>
+							<li>달빛요가(7월 1일 ~ 8월 31일)</li>
+							<li>문화가 흐르는 서울광장(5~12월 연중)</li>
+						</ul>
+					</div>
+					<div class="cal-week-1">
+						<h4 class="sr-only">1주차(1일 수요일 ~ 5일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=677" data-event-order="1" data-event-start-day="4" data-event-duration="1"><b>서초 뮤직 앤 아트 페스티벌</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=483" data-event-order="1" data-event-start-day="6" data-event-duration="1"><b>우장산 그린빛페스타</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=575" data-event-order="2" data-event-start-day="6" data-event-duration="1"><b>두모포 뮤지컬 페스티벌</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-2">
+						<h4 class="sr-only">2주차(6일 월요일 ~ 12일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=624" data-event-order="1" data-event-start-day="6" data-event-duration="2"><b>그루브 인 관악</b>(7.11.~7.12.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-3">
+						<h4 class="sr-only">3주차(13일 월요일 ~ 19일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=792" data-event-order="1" data-event-start-day="3" data-event-duration="5"><b>식물원은 미술관</b>(7.15.~7.26.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-4">
+						<h4 class="sr-only">4주차(20일 월요일 ~ 26일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=359" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>2026 서울 썸머비치</b>(7.20.~8.9.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=792" data-event-order="2" data-event-start-day="1" data-event-duration="7"><b>식물원은 미술관</b>(7.15.~7.26.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=751" data-event-order="3" data-event-start-day="4" data-event-duration="4"><b>아시테지 국제여름축제</b>(7.23.~8.2.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-5">
+						<h4 class="sr-only">5주차(27일 월요일 ~ 31일 금요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=359" data-event-order="1" data-event-start-day="1" data-event-duration="5"><b>2026 서울 썸머비치</b>(7.20.~8.9.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=342" data-event-order="2" data-event-start-day="3" data-event-duration="3"><b>한여름의 과학관</b>(7.29.~8.2.)</a></li>
+						</ul>
+					</div>
+				</div>
+				<!-- //PC -->
+				<!-- Mobile -->
+				<div class="month-calender mobile-view-only">
+					<img src="/resources/img/calender/2026/07-monthly-mo.png" alt="월간 축제 캘린더 2026년 7월">
+					<div class="cal-month">
+						<h3 class="sr-only">7월(1일 수요일 ~ 31일 금요일)</h3>
+						<ul>
+							<li><span class="sr-only">6월 29일 월요일</span></li>
+							<li><span class="sr-only">6월 30일 화요일</span></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="1" data-event-code="727,365,378" >1일 수요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="2" data-event-code="727,365,378,677">2일 목요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="3" data-event-code="727,365,378">3일 금요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="4" data-event-code="727,365,378,483,575">4일 토요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="5" data-event-code="727,365,378">5일 일요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="6" data-event-code="727,365,378">6일 월요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="7" data-event-code="727,365,378">7일 화요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="8" data-event-code="727,365,378">8일 수요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="9" data-event-code="727,365,378">9일 목요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="10" data-event-code="727,365,378">10일 금요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="11" data-event-code="727,365,378,624">11일 토요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="12" data-event-code="727,365,378,624">12일 일요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="13" data-event-code="727,365,378">13일 월요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="14" data-event-code="727,365,378">14일 화요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="15" data-event-code="727,365,378,792">15일 수요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="16" data-event-code="727,365,378,792">16일 목요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="17" data-event-code="727,365,378,792">17일 금요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="18" data-event-code="727,365,378,792">18일 토요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="19" data-event-code="727,365,378,792">19일 일요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="20" data-event-code="727,365,378,792,359">20일 월요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="21" data-event-code="727,365,378,792,359">21일 화요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="22" data-event-code="727,365,378,792,359">22일 수요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="23" data-event-code="727,365,378,792,359,751">23일 목요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="24" data-event-code="727,365,378,792,359,751">24일 금요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="25" data-event-code="727,365,378,792,359,751">25일 토요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="26" data-event-code="727,365,378,792,359,751">26일 일요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="27" data-event-code="727,365,378,359">27일 월요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="28" data-event-code="727,365,378,359">28일 화요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="29" data-event-code="727,365,378,359,342">29일 수요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="30" data-event-code="727,365,378,359,342">30일 목요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="7" data-event-date="31" data-event-code="727,365,378,359,342">31일 금요일 5건</a></li>
+						</ul>
+					</div>
+				</div>
+				<!-- //Mobile -->
+			</div>
+			<!-- //event-calendar -->
+			<!-- event-calendar -->
+			<div class="event-calendar calendar-type-2608" id="calendar202608">
+				<!-- PC -->
+				<div class="month-calender pc-view-only">
+					<img src="/resources/img/calender/2026/08-monthly-pc.png" alt="월간 축제 캘린더 2026년 8월">
+					<div class="sr-only">
+						<h3>8월</h3>
+						<h4>기타 축제</h4>
+						<ul>
+							<li>달빛요가(7월 1일 ~ 8월 31일)</li>
+							<li>서울 거리공연 구석구석 라이브(4월~12월)</li>
+							<li>문화가 흐르는 서울광장(5~12월 연중)</li>
+						</ul>
+					</div>
+					<div class="cal-week-1">
+						<h4 class="sr-only">1주차(1일 토요일 ~ 2일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=359" data-event-order="1" data-event-start-day="6" data-event-duration="2"><b>2026 서울 썸머비치</b>(7.20.~8.9.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=342" data-event-order="2" data-event-start-day="6" data-event-duration="2"><b>한여름의 과학관</b>(7.25.~8.2.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=744" data-event-order="3" data-event-start-day="6" data-event-duration="2"><b>한강페스티벌 (여름)</b>(8.1.~8.16.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=799" data-event-order="4" data-event-start-day="6" data-event-duration="2"><b>DDP 바캉스:뮤직 페스티벌</b>(7.31.~8.2.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-2">
+						<h4 class="sr-only">2주차(3일 월요일 ~ 9일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=359" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>2026 서울 썸머비치</b>(7.20.~8.9.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=744" data-event-order="2" data-event-start-day="1" data-event-duration="7"><b>한강페스티벌 (여름)</b>(8.1.~8.16.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=411" data-event-order="3" data-event-start-day="6" data-event-duration="1"><b>한강 다리밑 영화제</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=410" data-event-order="4" data-event-start-day="6" data-event-duration="1"><b>서울함 워터피크닉</b>(8.8.~8.22.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-3">
+						<h4 class="sr-only">3주차(10일 월요일 ~ 16일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=744" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>한강페스티벌 (여름)</b>(8.1.~8.16.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=567" data-event-order="2" data-event-start-day="6" data-event-duration="2"><b>서대문 독립축제</b>(8.15.~8.16.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=388" data-event-order="3" data-event-start-day="6" data-event-duration="1"><b>광복절 기념 타종행사</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=411" data-event-order="4" data-event-start-day="6" data-event-duration="1"><b>한강 다리밑 영화제</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-4">
+						<h4 class="sr-only">4주차(17일 월요일 ~ 23일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=411" data-event-order="1" data-event-start-day="6" data-event-duration="1"><b>한강 다리밑 영화제</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-5">
+						<h4 class="sr-only">5주차(24일 월요일 ~ 30일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=515" data-event-order="1" data-event-start-day="5" data-event-duration="2"><b>동대문구 맥주축제</b>(8.28.~8.29.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=393" data-event-order="2" data-event-start-day="6" data-event-duration="2"><b>서울 조각페스티벌</b>(8.29.~9.4.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=677" data-event-order="3" data-event-start-day="6" data-event-duration="2"><b>서초뮤직앤아트페스티벌</b>(8.29.~8.30.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-6">
+						<h4 class="sr-only">6주차(31일 월요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=393" data-event-order="1" data-event-start-day="1" data-event-duration="1"><b>서울 조각페스티벌</b>(8.29.~9.4.)</a></li>
+						</ul>
+					</div>
+				</div>
+				<!-- //PC -->
+				<!-- Mobile -->
+				<div class="month-calender mobile-view-only">
+					<img src="/resources/img/calender/2026/08-monthly-mo.png" alt="월간 축제 캘린더 2026년 8월">
+					<div class="cal-month">
+						<h3 class="sr-only">8월(1일 토요일 ~ 31일 월요일)</h3>
+						<ul>
+							<li><span class="sr-only">7월 27일 월요일</span></li>
+							<li><span class="sr-only">7월 28일 화요일</span></li>
+							<li><span class="sr-only">7월 29일 수요일</span></li>
+							<li><span class="sr-only">7월 30일 목요일</span></li>
+							<li><span class="sr-only">7월 31일 금요일</span></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="1" data-event-code="727,365,378,359,342,744,799">1일 토요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="2" data-event-code="727,365,378,359,342,744,799">2일 일요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="3" data-event-code="727,365,378,359,744">3일 월요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="4" data-event-code="727,365,378,359,744">4일 화요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="5" data-event-code="727,365,378,359,744">5일 수요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="6" data-event-code="727,365,378,359,744">6일 목요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="7" data-event-code="727,365,378,359,744">7일 금요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="8" data-event-code="727,365,378,359,744,410,411">8일 토요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="9" data-event-code="727,365,378,359,744">9일 일요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="10" data-event-code="727,365,378,744">10일 월요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="11" data-event-code="727,365,378,744">11일 화요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="12" data-event-code="727,365,378,744">12일 수요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="13" data-event-code="727,365,378,744">13일 목요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="14" data-event-code="727,365,378,744">14일 금요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="15" data-event-code="727,365,378,744,567,388,411">15일 토요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="16" data-event-code="727,365,378,744,567">16일 일요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="17" data-event-code="727,365,378">17일 월요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="18" data-event-code="727,365,378">18일 화요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="19" data-event-code="727,365,378">19일 수요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="20" data-event-code="727,365,378">20일 목요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="21" data-event-code="727,365,378">21일 금요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="22" data-event-code="727,365,378,411">22일 토요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="23" data-event-code="727,365,378">23일 일요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="24" data-event-code="727,365,378">24일 월요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="25" data-event-code="727,365,378">25일 화요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="26" data-event-code="727,365,378">26일 수요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="27" data-event-code="727,365,378">27일 목요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="28" data-event-code="727,365,378,515">28일 금요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="29" data-event-code="727,365,378,515,393,677">29일 토요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="30" data-event-code="727,365,378,393,677">30일 일요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="8" data-event-date="31" data-event-code="727,365,378,393">31일 월요일 4건</a></li>
+						</ul>
+					</div>
+				</div>
+				<!-- //Mobile -->
+			</div>
+			<!-- //event-calendar -->
+			<!-- event-calendar -->
+			<div class="event-calendar calendar-type-2609" id="calendar202609">
+				<!-- PC -->
+				<div class="month-calender pc-view-only">
+					<img src="/resources/img/calender/2026/09-monthly-pc.png" alt="월간 축제 캘린더 2026년 9월">
+					<div class="sr-only">
+						<h3>9월</h3>
+						<h4>기타 축제</h4>
+						<ul>
+							<li>한강 야경투어(8.28.~9.26.)</li>
+							<li>서울 거리공연 구석구석 라이브(4월~12월)</li>
+							<li>문화가 흐르는 서울광장(5~12월)</li>
+							<li>차없는 잠수교 뚜벅뚜벅 축제(9.6.~10.25.)</li>
+						</ul>
+					</div>
+					<div class="cal-week-1">
+						<h4 class="sr-only">1주차(1일 화요일 ~ 6일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=393" data-event-order="1" data-event-start-day="2" data-event-duration="4"><b>서울 조각 페스티벌</b>(8.29.~ 9.4. - 전시기간 : 8.29.~11.30.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=338" data-event-order="2" data-event-start-day="2" data-event-duration="6"><b>2026 추계 서울 패션위크</b>(9.1.~ 9.6.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=451" data-event-order="3" data-event-start-day="4" data-event-duration="4"><b>서울라이트 DDP 2026 가을</b>(9.3.~9.13.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=379" data-event-order="4" data-event-start-day="5" data-event-duration="2"><b>서울세계불꽃축제</b>(9.4. : 전야제 / 9.5. : 불꽃쇼)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-2">
+						<h4 class="sr-only">2주차(7일 월요일 ~ 13일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=451" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>서울라이트 DDP 2026 가을</b>(9.3.~9.13.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=815" data-event-order="2" data-event-start-day="3" data-event-duration="2"><b>Try Everything</b>(9.9.~ 9.10.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=390" data-event-order="2" data-event-start-day="6" data-event-duration="2"><b>서울 무형문화 축제</b>(9.12.~ 9.13.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=436" data-event-order="3" data-event-start-day="6" data-event-duration="2"><b>2026 천호공원 가을축제</b>(9.12.~ 9.13.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=691" data-event-order="4" data-event-start-day="6" data-event-duration="2"><b>서울 아트굿즈 페스티벌</b>(9.12.~ 9.13.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-3">
+						<h4 class="sr-only">3주차(14일 월요일 ~ 20일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=383" data-event-order="1" data-event-start-day="5" data-event-duration="3"><b>2026 서울 어텀 페스타</b>(9.18.~ 11.29.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=333" data-event-order="2" data-event-start-day="4" data-event-duration="4"><b>엔터테크 서울</b>(9.17.~ 9.20.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=334" data-event-order="3" data-event-start-day="5" data-event-duration="3"><b>GES 2026</b>(9.18.~ 9.20.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=382" data-event-order="4" data-event-start-day="6" data-event-duration="2"><b>서울거리예술축제</b>(9.19.~ 9.20.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=678" data-event-order="5" data-event-start-day="6" data-event-duration="2"><b>2026 서리풀 뮤직페스티벌</b>(9.19.~ 9.20.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=702" data-event-order="6" data-event-start-day="6" data-event-duration="1"><b>파크 콘서트</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=363" data-event-order="6" data-event-start-day="7" data-event-duration="1"><b>서울 걷자 페스티벌</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-4">
+						<h4 class="sr-only">4주차(21일 월요일 ~ 27일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=383" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>2026 서울 어텀 페스타</b>(9.18.~ 11.29.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=367" data-event-order="2" data-event-start-day="4" data-event-duration="4"><b>빛모락 가을축제</b>(9.24.~ 9.27.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=852" data-event-order="3" data-event-start-day="5" data-event-duration="3"><b>남산골 추석축제</b>(9.25.~ 9.27.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=468" data-event-order="4" data-event-start-day="6" data-event-duration="1"><b>한가위 한마당</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=836" data-event-order="5" data-event-start-day="6" data-event-duration="1"><b>한성백제박물관 한가위 큰잔치</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-5">
+						<h4 class="sr-only">5주차(28일 월요일 ~ 30일 수요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=383" data-event-order="1" data-event-start-day="1" data-event-duration="3"><b>2026 서울 어텀 페스타</b>(9.18.~ 11.29.)</a></li>
+						</ul>
+					</div>
+				</div>
+				<!-- //PC -->
+				<!-- Mobile -->
+				<div class="month-calender mobile-view-only">
+					<img src="/resources/img/calender/2026/09-monthly-mo.png" alt="월간 축제 캘린더 2026년 9월">
+					<div class="cal-month">
+						<h3 class="sr-only">9월(1일 화요일 ~ 30일 수요일)</h3>
+						<ul>
+							<li><span class="sr-only">8월 31일 월요일</span></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="1" data-event-code="405,727,403,378,393,338">1일 화요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="2" data-event-code="405,727,403,378,393,338">2일 수요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="3" data-event-code="405,727,403,378,393,338,451">3일 목요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="4" data-event-code="405,727,403,378,393,338,451,379">4일 금요일 8건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="5" data-event-code="405,727,403,378,338,451,379">5일 토요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="6" data-event-code="405,727,403,378,338,451">6일 일요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="7" data-event-code="405,727,403,378,451">7일 월요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="8" data-event-code="405,727,403,378,451">8일 화요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="9" data-event-code="405,727,403,378,451,815">9일 수요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="10" data-event-code="405,727,403,378,451,815">10일 목요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="11" data-event-code="405,727,403,378,451">11일 금요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="12" data-event-code="405,727,403,378,451,390,436,691">12일 토요일 8건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="13" data-event-code="405,727,403,378,451,390,436,691">13일 일요일 8건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="14" data-event-code="405,727,403,378">14일 월요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="15" data-event-code="405,727,403,378">15일 화요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="16" data-event-code="405,727,403,378">16일 수요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="17" data-event-code="405,727,403,378,333">17일 목요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="18" data-event-code="405,727,403,378,333,383,334">18일 금요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="19" data-event-code="405,727,403,378,333,383,334,382,678,702">19일 토요일 10건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="20" data-event-code="405,727,403,378,333,383,334,382,678,363">20일 일요일 10건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="21" data-event-code="405,727,403,378,383">21일 월요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="22" data-event-code="405,727,403,378,383">22일 화요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="23" data-event-code="405,727,403,378,383">23일 수요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="24" data-event-code="405,727,403,378,383,367">24일 목요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="25" data-event-code="405,727,403,378,383,367,852">25일 금요일 7건(추석)</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="26" data-event-code="405,727,403,378,383,367,852,468,836">26일 토요일 9건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="27" data-event-code="405,727,403,378,383,367,852">27일 일요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="28" data-event-code="405,727,403,378,383">28일 월요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="29" data-event-code="405,727,403,378,383">29일 화요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="9" data-event-date="30" data-event-code="405,727,403,378,383">30일 수요일 5건</a></li>
+						</ul>
+					</div>
+				</div>
+				<!-- //Mobile -->
+			</div>
+			<!-- //event-calendar -->
+			<!-- event-calendar -->
+			<div class="event-calendar calendar-type-2610" id="calendar202610">
+				<!-- PC -->
+				<div class="month-calender pc-view-only">
+					<img src="/resources/img/calender/2026/10-monthly-pc.png" alt="월간 축제 캘린더 2026년 10월">
+					<div class="sr-only">
+						<h3>10월</h3>
+						<h4>기타 축제</h4>
+						<ul>
+							<li>2026 서울국제정원박람회(5.1. ~ 10.27.)</li>
+							<li>2026 서울 어텀 페스타(9.18.~ 11.29.)</li>
+						</ul>
+					</div>
+					<div class="cal-week-1">
+						<h4 class="sr-only">1주차(1일 목요일 ~ 4일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=371" data-event-order="1" data-event-start-day="5" data-event-duration="3"><b>2026 서울라이트 한강 빛섬축제</b>(10.2.~ 10.11.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=479" data-event-order="2" data-event-start-day="5" data-event-duration="3"><b>서울한옥위크</b>(10.2.~10.11.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=610" data-event-order="3" data-event-start-day="6" data-event-duration="2"><b>강남 페스티벌</b>(10.3.~ 10.5.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=391" data-event-order="4" data-event-start-day="7" data-event-duration="1"><b>정조대왕 능행차 공동재현</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-2">
+						<h4 class="sr-only">2주차(5일 월요일 ~ 11일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=371" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>2026 서울라이트 한강 빛섬축제</b>(10.2.~ 10.11.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=479" data-event-order="2" data-event-start-day="1" data-event-duration="7"><b>서울한옥위크</b>(10.2.~10.11.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=577" data-event-order="3" data-event-start-day="1" data-event-duration="7"><b>2026 크리에이티브x성수</b>(10.5.~ 10.11.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=610" data-event-order="4" data-event-start-day="1" data-event-duration="1"><b>강남 페스티벌</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=325" data-event-order="4" data-event-start-day="2" data-event-duration="3"><b>스마트라이프위크(SLW) 2026</b>(10.6.~ 10.8.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=328" data-event-order="5" data-event-start-day="2" data-event-duration="3"><b>2026 서울AI로봇쇼</b>(10.6.~ 10.8.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=335" data-event-order="4" data-event-start-day="5" data-event-duration="2"><b>서울드라마어워즈</b>(10.9.~ 10.10.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=444" data-event-order="5" data-event-start-day="5" data-event-duration="1"><b>한글날 시민참여 행사</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=412" data-event-order="5" data-event-start-day="6" data-event-duration="1"><b>한강 종이비행기 축제</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-3">
+						<h4 class="sr-only">3주차(12일 월요일 ~ 18일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=449" data-event-order="1" data-event-start-day="3" data-event-duration="5"><b>2026 서울디자인위크</b>(10.14.~ 10.18.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=535" data-event-order="2" data-event-start-day="5" data-event-duration="3"><b>노원달빛산책</b>(10.16.~ 11.8.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=556" data-event-order="3" data-event-start-day="5" data-event-duration="3"><b>제19회 마포나루 새우젓축제</b>(10.16.~ 10.18.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=400" data-event-order="4" data-event-start-day="6" data-event-duration="2"><b>2026 한강페스티벌-가을</b>(10.17.~ 10.25.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=683" data-event-order="5" data-event-start-day="6" data-event-duration="2"><b>제25회 서울억새축제</b>(10.17.~ 10.23.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=413" data-event-order="6" data-event-start-day="6" data-event-duration="1"><b>사각사각 가을축제</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-4">
+						<h4 class="sr-only">4주차(19일 월요일 ~ 25일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=535" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>노원달빛산책</b>(10.16.~ 11.8.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=400" data-event-order="2" data-event-start-day="1" data-event-duration="7"><b>2026 한강페스티벌-가을</b>(10.17.~ 10.25.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=683" data-event-order="3" data-event-start-day="1" data-event-duration="5"><b>제25회 서울억새축제</b>(10.17.~ 10.23.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=350" data-event-order="3" data-event-start-day="6" data-event-duration="2"><b>2026 서울 바비큐 페스티벌</b>(10.24.~ 10.25.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=848" data-event-order="4" data-event-start-day="6" data-event-duration="1"><b>2026 서울뮤직페스티벌</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-5">
+						<h4 class="sr-only">5주차(26일 월요일 ~ 31일 토요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=535" data-event-order="1" data-event-start-day="1" data-event-duration="6"><b>노원달빛산책</b>(10.16.~ 11.8.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=927" data-event-order="2" data-event-start-day="3" data-event-duration="1"><b>2026 서울 문화원 엑스포</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=601" data-event-order="2" data-event-start-day="5" data-event-duration="2"><b>정동야행</b>(10.30.~ 10.31.)</a></li>
+						</ul>
+					</div>
+				</div>
+				<!-- //PC -->
+				<!-- Mobile -->
+				<div class="month-calender mobile-view-only">
+					<img src="/resources/img/calender/2026/10-monthly-mo.png" alt="월간 축제 캘린더 2026년 10월">
+					<div class="cal-month">
+						<h3 class="sr-only">10월(1일 목요일 ~ 31일 토요일)</h3>
+						<ul>
+							<li><span class="sr-only">9월 28일 월요일</span></li>
+							<li><span class="sr-only">9월 29일 화요일</span></li>
+							<li><span class="sr-only">9월 30일 수요일</span></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="1" data-event-code="431,383">1일 목요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="2" data-event-code="431,383,371,479">2일 금요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="3" data-event-code="431,383,371,479,610">3일 토요일 5건(개천절)</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="4" data-event-code="431,383,371,479,610,391">4일 일요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="5" data-event-code="431,383,371,479,610,577">5일 월요일 6건(개천절 대체휴일)</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="6" data-event-code="431,383,371,479,577,325,328">6일 화요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="7" data-event-code="431,383,371,479,577,325,328">7일 수요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="8" data-event-code="431,383,371,479,577,325,328">8일 목요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="9" data-event-code="431,383,371,479,577,335,444">9일 금요일 7건(한글날)</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="10" data-event-code="431,383,371,479,577,335,412">10일 토요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="11" data-event-code="431,383,371,479,577">11일 일요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="12" data-event-code="431,383">12일 월요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="13" data-event-code="431,383">13일 화요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="14" data-event-code="431,383,449">14일 수요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="15" data-event-code="431,383,449">15일 목요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="16" data-event-code="431,383,449,535,556">16일 금요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="17" data-event-code="431,383,449,535,556,400,683,413">17일 토요일 8건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="18" data-event-code="431,383,449,535,556,400,683">18일 일요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="19" data-event-code="431,383,535,400,683">19일 월요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="20" data-event-code="431,383,535,400,683">20일 화요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="21" data-event-code="431,383,535,400,683">21일 수요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="22" data-event-code="431,383,535,400,683">22일 목요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="23" data-event-code="431,383,535,400,683">23일 금요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="24" data-event-code="431,383,535,400,350,848">24일 토요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="25" data-event-code="431,383,535,400,350">25일 일요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="26" data-event-code="431,383,535">26일 월요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="27" data-event-code="431,383,535">27일 화요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="28" data-event-code="383,535,927">28일 수요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="29" data-event-code="383,535">29일 목요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="30" data-event-code="383,535,601">30일 금요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="10" data-event-date="31" data-event-code="383,535,601">31일 토요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="1" data-event-code="383,535">1일 일요일 2건</a></li>
+						</ul>
+					</div>
+				</div>
+				<!-- //Mobile -->
+			</div>
+			<!-- //event-calendar -->
+			<!-- event-calendar -->
+			<div class="event-calendar calendar-type-2611" id="calendar202611">
+				<!-- PC -->
+				<div class="month-calender pc-view-only">
+					<img src="/resources/img/calender/2026/11-monthly-pc.png" alt="월간 축제 캘린더 2026년 11월">
+					<div class="sr-only">
+						<h3>11월</h3>
+						<h4>기타 축제</h4>
+						<ul>
+							<li>2026 서울 어텀 페스타(9.18.~ 11.29.)</li>
+						</ul>
+					</div>
+					<div class="cal-week-1">
+						<h4 class="sr-only">1주차(10월 26일 월요일 ~ 11월 1일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=383" data-event-order="1" data-event-start-day="7" data-event-duration="1"><b>2026 서울 어텀 페스타</b>(9.18.~ 11.29.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=354" data-event-order="2" data-event-start-day="7" data-event-duration="1"><b>웰니스 트래블 위크</b>(10.29.~ 11.4.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-2">
+						<h4 class="sr-only">2주차(2일 월요일 ~ 8일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=383" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>2026 서울 어텀 페스타</b>(9.18.~ 11.29.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=354" data-event-order="2" data-event-start-day="1" data-event-duration="3"><b>웰니스 트래블 위크</b>(10.29.~ 11.4.)</a></li>
+							<li><a href="https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159945&amp;menuNo=200008" data-event-order="3" data-event-start-day="1" data-event-duration="1"><b>우리동네 실내악</b></a></li>
+							<li><a href="https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159953&amp;menuNo=200008" data-event-order="2" data-event-start-day="4" data-event-duration="1"><b>우리동네 관현악</b></a></li>
+							<li><a href="https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159955&amp;menuNo=200008" data-event-order="3" data-event-start-day="5" data-event-duration="1"><b>우리동네 관현악</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=957" data-event-order="4" data-event-start-day="5" data-event-duration="3"><b>남이장군 사당제</b>(11.6.~ 11.10.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=465" data-event-order="2" data-event-start-day="6" data-event-duration="2"><b>2026 서울대공원 가을축제</b>(11.7.~ 11.8.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=602" data-event-order="3" data-event-start-day="6" data-event-duration="1"><b>해피투개더 반려동물 축제</b></a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=437" data-event-order="5" data-event-start-day="6" data-event-duration="2"><b>매헌 시민의숲 가을 축제</b>(11.7.~ 11.8.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-3">
+						<h4 class="sr-only">3주차(9일 월요일 ~ 15일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=383" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>2026 서울 어텀 페스타</b>(9.18.~ 11.29.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=957" data-event-order="2" data-event-start-day="1" data-event-duration="2"><b>남이장군 사당제</b>(11.6.~ 11.10.)</a></li>
+							<li><a href="https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159957&amp;menuNo=200008" data-event-order="3" data-event-start-day="2" data-event-duration="1"><b>우리동네 실내악</b></a></li>
+							<li><a href="https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159980&amp;menuNo=200008" data-event-order="2" data-event-start-day="5" data-event-duration="1"><b>행복한 음악회, 함께!</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-4">
+						<h4 class="sr-only">4주차(16일 월요일 ~ 22일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=383" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>2026 서울 어텀 페스타</b>(9.18.~ 11.29.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-5">
+						<h4 class="sr-only">5주차(23일 월요일 ~ 29일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=383" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>2026 서울 어텀 페스타</b>(9.18.~ 11.29.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-6">
+						<h4 class="sr-only">6주차(30일 월요일)</h4>
+					</div>
+				</div>
+				<!-- //PC -->
+				<!-- Mobile -->
+				<div class="month-calender mobile-view-only">
+					<img src="/resources/img/calender/2026/11-monthly-mo.png" alt="월간 축제 캘린더 2026년 11월">
+					<div class="cal-month">
+						<h3 class="sr-only">11월(1일 일요일 ~ 30일 월요일)</h3>
+						<ul>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="1" data-event-code="383,354">1일 일요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="2" data-event-code="383,354">2일 월요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="3" data-event-code="383,354">3일 화요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="4" data-event-code="383,354">4일 수요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="5" data-event-code="383">5일 목요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="6" data-event-code="383,957">6일 금요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="7" data-event-code="383,957,465,602,437">7일 토요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="8" data-event-code="383,957,465,437">8일 일요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="9" data-event-code="383,957">9일 월요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="10" data-event-code="383,957">10일 화요일 2건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="11" data-event-code="383">11일 수요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="12" data-event-code="383">12일 목요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="13" data-event-code="383">13일 금요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="14" data-event-code="383">14일 토요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="15" data-event-code="383">15일 일요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="16" data-event-code="383">16일 월요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="17" data-event-code="383">17일 화요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="18" data-event-code="383">18일 수요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="19" data-event-code="383">19일 목요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="20" data-event-code="383">20일 금요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="21" data-event-code="383">21일 토요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="22" data-event-code="383">22일 일요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="23" data-event-code="383">23일 월요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="24" data-event-code="383">24일 화요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="25" data-event-code="383">25일 수요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="26" data-event-code="383">26일 목요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="27" data-event-code="383">27일 금요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="28" data-event-code="383">28일 토요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="29" data-event-code="383">29일 일요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="11" data-event-date="30" data-event-code="">30일 월요일 0건</a></li>
+						</ul>
+					</div>
+				</div>
+				<!-- //Mobile -->
+			</div>
+			<!-- //event-calendar -->
+			<!-- event-calendar -->
+			<div class="event-calendar calendar-type-2612" id="calendar202612">
+				<div class="month-calender pc-view-only">
+					<img src="/resources/img/calender/2026/12-monthly-pc.png" alt="월간 축제 캘린더 2026년 12월">
+					<div class="sr-only">
+						<h3>12월</h3>
+						<h4>기타 축제</h4>
+						<ul>
+							<li>2026 서울빛초롱축제(12.11.~27.1.31.)</li>
+							<li>2026 광화문 마켓(12.11.~27.1.10.)</li>
+						</ul>
+					</div>
+					<div class="cal-week-2">
+						<h4 class="sr-only">2주차(7일 월요일 ~ 13일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=991" data-event-order="1" data-event-start-day="1" data-event-duration="2"><b>2026 한국춤 페스티벌</b>(12.7.~12.8.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=373" data-event-order="1" data-event-start-day="5" data-event-duration="3"><b>서울윈터페스티벌</b>(12.11.~27.1.31.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=372" data-event-order="2" data-event-start-day="5" data-event-duration="3"><b>2026 서울라이트 광화문</b>(12.11.~27.1.10.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-3">
+						<h4 class="sr-only">3주차(14일 월요일 ~ 20일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=373" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>서울윈터페스티벌</b>(12.11.~27.1.31.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=372" data-event-order="2" data-event-start-day="1" data-event-duration="7"><b>2026 서울라이트 광화문</b>(12.11.~27.1.10.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=452" data-event-order="3" data-event-start-day="4" data-event-duration="4"><b>서울라이트 DDP 2026 겨울</b>(12.17.~12.31.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=355" data-event-order="4" data-event-start-day="5" data-event-duration="3"><b>서울광장스케이트장</b>(12.18.~27.2.9.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=401" data-event-order="5" data-event-start-day="6" data-event-duration="2"><b>2026 한강 페스티벌-겨울</b>(12.19.~12.27.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-4">
+						<h4 class="sr-only">4주차(21일 월요일 ~ 27일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=373" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>서울윈터페스티벌</b>(12.11.~27.1.31.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=372" data-event-order="2" data-event-start-day="1" data-event-duration="7"><b>2026 서울라이트 광화문</b>(12.11.~27.1.10.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=452" data-event-order="3" data-event-start-day="1" data-event-duration="7"><b>서울라이트 DDP 2026 겨울</b>(12.17.~12.31.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=355" data-event-order="4" data-event-start-day="1" data-event-duration="7"><b>서울광장스케이트장</b>(12.18.~27.2.9.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=401" data-event-order="5" data-event-start-day="1" data-event-duration="7"><b>2026 한강 페스티벌-겨울</b>(12.19.~12.27.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=415" data-event-order="6" data-event-start-day="4" data-event-duration="4"><b>2026 로맨틱한강 크리스마스 마켓</b>(12.24.~12.27.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-5">
+						<h4 class="sr-only">5주차(28일 월요일 ~ 31일 목요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=373" data-event-order="1" data-event-start-day="1" data-event-duration="4"><b>서울윈터페스티벌</b>(12.11.~27.1.31.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=372" data-event-order="2" data-event-start-day="1" data-event-duration="4"><b>2026 서울라이트 광화문</b>(12.11.~27.1.10.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=452" data-event-order="3" data-event-start-day="1" data-event-duration="4"><b>서울라이트 DDP 2026 겨울</b>(12.17.~12.31.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=355" data-event-order="4" data-event-start-day="1" data-event-duration="4"><b>서울광장스케이트장</b>(12.18.~27.2.9.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=336" data-event-order="5" data-event-start-day="2" data-event-duration="3"><b>서울콘</b>(12.29.~27.1.1.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=389" data-event-order="6" data-event-start-day="4" data-event-duration="1"><b>제야의종 타종행사</b></a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="month-calender mobile-view-only">
+					<img src="/resources/img/calender/2026/12-monthly-mo.png" alt="월간 축제 캘린더 2026년 12월">
+					<div class="cal-month">
+						<h3 class="sr-only">12월(1일 화요일 ~ 31일 목요일)</h3>
+						<ul>
+							<li><span class="sr-only">11월 30일 월요일</span></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="1" data-event-code="">1일 화요일 0건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="2" data-event-code="">2일 수요일 0건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="3" data-event-code="">3일 목요일 0건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="4" data-event-code="">4일 금요일 0건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="5" data-event-code="">5일 토요일 0건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="6" data-event-code="">6일 일요일 0건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="7" data-event-code="991">7일 월요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="8" data-event-code="991">8일 화요일 1건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="9" data-event-code="">9일 수요일 0건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="10" data-event-code="">10일 목요일 0건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="11" data-event-code="983,984,373,372">11일 금요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="12" data-event-code="983,984,373,372">12일 토요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="13" data-event-code="983,984,373,372">13일 일요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="14" data-event-code="983,984,373,372">14일 월요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="15" data-event-code="983,984,373,372">15일 화요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="16" data-event-code="983,984,373,372">16일 수요일 4건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="17" data-event-code="983,984,373,372,452">17일 목요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="18" data-event-code="983,984,373,372,452,355">18일 금요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="19" data-event-code="983,984,373,372,452,355,401">19일 토요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="20" data-event-code="983,984,373,372,452,355,401">20일 일요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="21" data-event-code="983,984,373,372,452,355,401">21일 월요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="22" data-event-code="983,984,373,372,452,355,401">22일 화요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="23" data-event-code="983,984,373,372,452,355,401">23일 수요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="24" data-event-code="983,984,373,372,452,355,401,415">24일 목요일 8건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="25" data-event-code="983,984,373,372,452,355,401,415">25일 금요일 8건(크리스마스)</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="26" data-event-code="983,984,373,372,452,355,401,415">26일 토요일 8건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="27" data-event-code="983,984,373,372,452,355,401,415">27일 일요일 8건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="28" data-event-code="983,984,373,372,452,355">28일 월요일 6건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="29" data-event-code="983,984,373,372,452,355,336">29일 화요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="30" data-event-code="983,984,373,372,452,355,336">30일 수요일 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="12" data-event-date="31" data-event-code="983,984,373,372,452,355,336,389">31일 목요일 8건</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<!-- //event-calendar -->
+			<!-- event-calendar -->
+			<div class="event-calendar calendar-type-2701" id="calendar202701">
+				<div class="month-calender pc-view-only">
+					<img src="/resources/img/calender/2027/01-monthly-pc.png" alt="월간 축제 캘린더 2027년 1월">
+					<div class="sr-only">
+						<h3>2027년 1월</h3>
+						<p>새해 복 많이 받으세요. 1월 1일은 신정입니다.</p>
+					</div>
+					<div class="cal-week-1">
+						<h4 class="sr-only">1주차(1일 금요일 ~ 3일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=373" data-event-order="1" data-event-start-day="5" data-event-duration="3"><b>서울윈터페스티벌</b> (12.11.~1.31.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=372" data-event-order="2" data-event-start-day="5" data-event-duration="3"><b>서울라이트 광화문</b> (12.11.~1.10.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=355" data-event-order="3" data-event-start-day="5" data-event-duration="3"><b>서울광장스케이트장</b> (12.18.~2.9.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=983" data-event-order="4" data-event-start-day="5" data-event-duration="3"><b>2026 서울빛초롱축제</b> (12.11.~1.31.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=984" data-event-order="5" data-event-start-day="5" data-event-duration="3"><b>2026 광화문 마켓</b> (12.11.~1.10.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=336" data-event-order="6" data-event-start-day="5" data-event-duration="1"><b>서울콘</b> (12.29.~1.1.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=524" data-event-order="7" data-event-start-day="5" data-event-duration="1"><b>아차산 해맞이 축제</b></a></li>
+						</ul>
+					</div>
+					<div class="cal-week-2">
+						<h4 class="sr-only">2주차(4일 월요일 ~ 10일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=373" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>서울윈터페스티벌</b> (12.11.~1.31.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=372" data-event-order="2" data-event-start-day="1" data-event-duration="7"><b>서울라이트 광화문</b> (12.11.~1.10.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=355" data-event-order="3" data-event-start-day="1" data-event-duration="7"><b>서울광장스케이트장</b> (12.18.~2.9.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=983" data-event-order="4" data-event-start-day="1" data-event-duration="7"><b>서울빛초롱축제</b> (12.11.~1.31.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=984" data-event-order="5" data-event-start-day="1" data-event-duration="7"><b>2026 광화문 마켓</b> (12.11.~1.10.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-3">
+						<h4 class="sr-only">3주차(11일 월요일 ~ 17일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=373" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>서울윈터페스티벌</b> (12.11.~1.31.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=355" data-event-order="2" data-event-start-day="1" data-event-duration="7"><b>서울광장스케이트장</b> (12.18.~2.9.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=983" data-event-order="3" data-event-start-day="1" data-event-duration="7"><b>서울빛초롱축제</b> (12.11.~1.31.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-4">
+						<h4 class="sr-only">4주차(18일 월요일 ~ 24일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=373" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>서울윈터페스티벌</b> (12.11.~1.31.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=355" data-event-order="2" data-event-start-day="1" data-event-duration="7"><b>서울광장스케이트장</b> (12.18.~2.9.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=983" data-event-order="3" data-event-start-day="1" data-event-duration="7"><b>서울빛초롱축제</b> (12.11.~1.31.)</a></li>
+						</ul>
+					</div>
+					<div class="cal-week-5">
+						<h4 class="sr-only">5주차(25일 월요일 ~ 31일 일요일)</h4>
+						<ul>
+							<li><a href="/festival/main/festivalView.do?festacode=373" data-event-order="1" data-event-start-day="1" data-event-duration="7"><b>서울윈터페스티벌</b> (12.11.~1.31.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=355" data-event-order="2" data-event-start-day="1" data-event-duration="7"><b>서울광장스케이트장</b> (12.18.~2.9.)</a></li>
+							<li><a href="/festival/main/festivalView.do?festacode=983" data-event-order="3" data-event-start-day="1" data-event-duration="7"><b>서울빛초롱축제</b> (12.11.~1.31.)</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="month-calender mobile-view-only">
+					<img src="/resources/img/calender/2027/01-monthly-mo.png" alt="월간 축제 캘린더 2027년 1월">
+					<div class="cal-month">
+						<h3 class="sr-only">2027년 1월(1일 금요일 ~ 31일 일요일)</h3>
+						<ul>
+							<li aria-hidden="true"></li>
+							<li aria-hidden="true"></li>
+							<li aria-hidden="true"></li>
+							<li aria-hidden="true"></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="1" data-event-code="373,372,355,983,984,336,524">1일 금요일 신정 7건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="2" data-event-code="373,372,355,983,984">2일 토요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="3" data-event-code="373,372,355,983,984">3일 일요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="4" data-event-code="373,372,355,983,984">4일 월요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="5" data-event-code="373,372,355,983,984">5일 화요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="6" data-event-code="373,372,355,983,984">6일 수요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="7" data-event-code="373,372,355,983,984">7일 목요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="8" data-event-code="373,372,355,983,984">8일 금요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="9" data-event-code="373,372,355,983,984">9일 토요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="10" data-event-code="373,372,355,983,984">10일 일요일 5건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="11" data-event-code="373,355,983">11일 월요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="12" data-event-code="373,355,983">12일 화요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="13" data-event-code="373,355,983">13일 수요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="14" data-event-code="373,355,983">14일 목요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="15" data-event-code="373,355,983">15일 금요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="16" data-event-code="373,355,983">16일 토요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="17" data-event-code="373,355,983">17일 일요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="18" data-event-code="373,355,983">18일 월요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="19" data-event-code="373,355,983">19일 화요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="20" data-event-code="373,355,983">20일 수요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="21" data-event-code="373,355,983">21일 목요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="22" data-event-code="373,355,983">22일 금요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="23" data-event-code="373,355,983">23일 토요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="24" data-event-code="373,355,983">24일 일요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="25" data-event-code="373,355,983">25일 월요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="26" data-event-code="373,355,983">26일 화요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="27" data-event-code="373,355,983">27일 수요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="28" data-event-code="373,355,983">28일 목요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="29" data-event-code="373,355,983">29일 금요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="30" data-event-code="373,355,983">30일 토요일 3건</a></li>
+							<li><a href="#" class="daily" data-modal-target="modal-월간축제상세" data-event-month="1" data-event-date="31" data-event-code="373,355,983">31일 일요일 3건</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<!-- //event-calendar -->
+		</div>
+		<!-- //modal-content-inner -->
+	</div>
+	<!-- //modal-content -->
+</div>
+
+<script>
+//월별 이동 및 화면 처리
+const calendars = document.querySelectorAll(".event-calendar");
+const prevBtn = document.getElementById("bfMonth");
+const nextBtn = document.getElementById("afMonth");
+
+const today = new Date();
+const currentYear = today.getFullYear();
+const currentMonth = today.getMonth() + 1;
+
+//현재 월 인덱스 (2026년 4월 부터 0시작)
+let currentIndex = Array.from(calendars).findIndex(cal => {
+    const id = cal.id.replace("calendar", "");
+    const year = parseInt(id.slice(0, 4), 10);
+    const month = parseInt(id.slice(4, 6), 10);
+    return year === currentYear && month === currentMonth;
+  });
+  
+// 못 찾으면 기본값 0(2026/04월)
+if (currentIndex === -1) currentIndex = 0;
+
+function showCalendar(index) {
+  calendars.forEach((cal, i) => {
+    cal.style.display = (i === index) ? "block" : "none";
+  });
+
+  // 버튼 활성/비활성 처리
+  prevBtn.disabled = (index === 0);
+  nextBtn.disabled = (index === calendars.length - 1);
+}
+
+prevBtn.addEventListener("click", () => {
+  if (currentIndex > 0) {
+    currentIndex--;
+    showCalendar(currentIndex);
+  }
+});
+
+nextBtn.addEventListener("click", () => {
+  if (currentIndex < calendars.length - 1) {
+    currentIndex++;
+    showCalendar(currentIndex);
+  }
+});
+
+// 현재 월 기준 화면 표시
+showCalendar(currentIndex);
+
+
+//모바일 상세 페이지 이동
+function openDaily(code, month, date) {
+	//		  e.preventDefault();
+	
+	let container = $("#modalCardList2");
+	let title = $("#dailtTitle");
+    
+    // Ajax로 리스트 데이터 불러오기
+    $.ajax({
+        url: '/festival/main/mo/monthDetailList.do',
+        type: 'POST',
+        data: { items: code },
+        success: function(response) {
+        	//console.log("success :::: " + JSON.stringify(response))
+			 
+        	title.empty();
+			container.empty(); // 기존 내용 제거
+		    
+			if (!response || response.length === 0) {
+		        container.append(`
+		            <div class="no-item">
+		                <p class="text">오늘은 축제가 없습니다.</p>
+		            </div>
+		        `);
+		        return;
+		    }
+			
+			let titleHtml = month+'월' + " " + date + "일" ;			
+			title.append(titleHtml);
+			
+		    response.forEach(result => {
+		    	
+		    	let periodText = "";
+	            
+	            if (!result.strt_date || result.strt_date === "") {
+	                // 시작일이 없을 때
+	                periodText = `
+	                    ${result.period_yn === "N" ? "(예정)" : ""}
+	                    ${result.time || ""}
+	                `;
+	            } else {
+	                // 시작일이 있을 때
+	                periodText = `
+	                    ${result.period_yn === "N" ? "(예정)" : ""}
+	                    ${result.strt_date} ~ ${result.end_date}
+	                `;
+	            }
+	         	// 이미지 태그를 조건에 따라 미리 생성
+	            let imgTag = "";
+	         	
+	         	if (!result.main_img || result.main_img === "") {
+	         		imgTag = `
+	         			<img src="/resources/img/poster/img_ready_${result.subjcode}.png" alt="">
+	         			`;
+	         	} else{
+	         		imgTag = `
+	         			<img src="/cmmn/file/getImage.do?isThumb=Y&atchFileId=${result.main_img}" alt="${result.thumb_desc}">
+	         			`;
+	         	}
+	         	
+	         	// console.log("@imgTag@" , imgTag);
+	            
+	            // 카드 전체 HTML
+	            let html = `
+	                <div class="main-card-type-4">
+	                    <a href="/festival/main/festivalView.do?festacode=${result.festa_code}" class="card-inner">
+		                    <div class="card-img">
+		                     	${imgTag}
+			                </div>
+	                        <div class="card-info">
+	                            <div class="badge-group">
+	                                <span class="badge" data-category="${result.subjname}">${result.subjname}</span>
+	                                <span class="badge">${result.gname}</span>
+	                            </div>
+	                            <p class="title">${result.festa_name}</p>
+	                            <p class="text date"><b class="label">기간</b>${periodText}</p>
+	                            <p class="text location"><b class="label">장소</b>${result.place}</p>
+	                        </div>
+	                    </a>
+	                    <button type="button" class="btn btn-ico btn-like-festival"
+	                            value="${result.festa_code}" onclick="toggleValue2(this.value)" data-toggle-class>
+	                        <i class="ico ico-like-festival"></i>
+	                        <span class="sr-only">관심 축제 등록</span>
+	                    </button>
+	                </div>`;
+
+	            // 컨테이너에 추가
+	            container.append(html);
+	            
+	          //  console.log("@html@" , html);
+		    });
+		 },
+		 error: function(xhr, status, error) {
+		   console.error("AJAX 오류:", error);
+		 }
+	});
+}
+
+document.addEventListener("DOMContentLoaded", function() {
+	document.querySelectorAll(".daily").forEach(code => {
+		code.addEventListener("click", function() {
+		  openDaily(this.dataset.eventCode, this.dataset.eventMonth, this.dataset.eventDate);
+	  });
+	});
+});	
+</script>
+	</dialog>
+	<dialog class="modal-wrap modal-scroll-content modal-calendar-detail" id="monthlyDetailModal" data-modal-name="modal-월간축제상세">
+		
+
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+	<div class="inner"><!-- modal-info -->
+		<input type="hidden" id="festaCodes" value="" />
+		<div class="modal-info">
+			<button type="button" class="btn btn-ico modal-close" aria-label="월간 축제 캘린더 상세화면 닫기">
+				<i class="ico ico-mask ico-close"></i>
+			</button>
+			<h2 class="title" id="dailtTitle"></h2>
+		</div>
+		<!-- //modal-info --><!-- modal-content -->
+		<div class="modal-content"><!-- modal-content-inner -->
+			<div class="modal-content-inner">
+				<!-- card-list-wrap -->
+				<div class="card-list-wrap">
+					<!-- card-list -->
+					<div class="card-list" id="modalCardList2"></div>
+					<!-- //card-list -->
+				</div>
+				<!-- //card-list-wrap -->
+			</div>
+			<!-- //modal-content-inner -->
+		</div>
+	<!-- //modal-content -->
+		<div class="modal-bottom">
+			<ul class="list-dot list-style-1">
+				<li>관심 축제 정보는 사용 중인 브라우저에 임시로 저장됩니다.</li>
+				<li> 브라우저의 쿠키를 삭제하거나 다른 기기에서 접속할 경우, 이전에 등록한 관심 축제 정보는 유지되지 않을 수 있습니다.</li>
+			</ul>
+		</div>
+	</div>
+	</dialog>
+	<!-- modal 축제찾기-->
+	<dialog class="modal-wrap modal-size-body modal-scroll-content" data-modal-name="modal-축제찾기">
+		
+
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<div class="inner"><!-- modal-info -->
+	<div class="modal-info">
+		<button type="button" class="btn btn-ico modal-close" aria-label="축제 찾기 닫기">
+			<i class="ico ico-mask ico-close"></i>
+		</button>
+		<h2 class="title">축제 찾기</h2>
+	</div>
+	<!-- //modal-info --><!-- modal-content -->
+	<div class="modal-content"><!-- modal-content-inner -->
+		<div class="modal-content-inner">
+			<!-- search-form -->
+			<div class="search-form">
+				<!-- <form name="frm" id="frm" method=post action="/festival/main/searchModal.do"> -->
+				<form name="searchModal" id="searchModal" method=post action="/festival/main/searchModal.do">
+					<fieldset>
+						<legend>축제 찾기</legend>
+						<!-- search-wrap -->
+						<div class="search-wrap">
+							<div class="form-group">
+								<span class="form-label">지역</span>
+								<select class="select" aria-label="지역" name="searchGcode">
+									<option value="">지역 선택</option>
+									<option value="">서울시 전체</option>
+									<option value="11680">강남구</option>
+									<option value="11740">강동구</option>
+									<option value="11305">강북구</option>
+									<option value="11500">강서구</option>
+									<option value="11620">관악구</option>
+									<option value="11215">광진구</option>
+									<option value="11530">구로구</option>
+									<option value="11545">금천구</option>
+									<option value="11350">노원구</option>
+									<option value="11320">도봉구</option>
+									<option value="11230">동대문구</option>
+									<option value="11590">동작구</option>
+									<option value="11440">마포구</option>
+									<option value="11410">서대문구</option>
+									<option value="11650">서초구</option>
+									<option value="11200">성동구</option>
+									<option value="11290">성북구</option>
+									<option value="11710">송파구</option>
+									<option value="11470">양천구</option>
+									<option value="11560">영등포구</option>
+									<option value="11170">용산구</option>
+									<option value="11380">은평구</option>
+									<option value="11110">종로구</option>
+									<option value="11140">중구</option>
+									<option value="11260">중랑구</option>
+									<option value="11000">서울외지역</option>
+								</select>
+							</div>
+							<div class="form-group">
+								<span class="form-label">기간</span>
+								<div class="form-group form-minmax">
+									<input type="date" class="textfield" name="searchStrtDate" value="" aria-label="기간, 축제 시작일">
+									<span class="form-label">~</span>
+									<input type="date" class="textfield" name="searchEndDate" value="" aria-label="기간, 축제 종료일">
+								</div>
+							</div>
+							<div class="form-group grid-span-all">
+								<span class="form-label">키워드</span>
+								<div class="form-group align-center">
+									<select class="select form-size-20p" aria-label="키워드, 분류" name="searchSubjCode">
+										<option value="">분류 선택</option>
+										<option value="">전체</option>
+										<option value="20">문화/예술</option>
+										<option value="21">자연/경관</option>
+										<option value="22">전통/역사</option>
+										<option value="24">관광/체육</option>
+										<option value="23">시민화합</option>
+										<option value="12">기타행사</option>
+									</select>	
+
+									<input type="search" class="textfield" aria-label="키워드, 축제명" name="searchKeyword" value="" placeholder="축제명을 입력해주세요.">
+									<button type="submit" class="btn btn-submit">검색</button>
+								</div>
+							</div>
+						</div>
+						<!-- //search-wrap -->
+					</fieldset>
+				</form>
+			</div>
+			<!-- //search-form -->
+			<!-- card-list-wrap -->
+			<div class="card-list-wrap">
+				<!-- card-list -->
+				<div class="card-list" id="modalResultArea"></div>
+				<!-- //card-list -->
+			</div>
+			<!-- //card-list-wrap -->
+		</div>
+		<!-- //modal-content-inner -->
+	</div>
+	<!-- //modal-content -->
+</div>
+
+<script>
+
+let html = "";
+
+$(document).ready(function() {
+	
+	  $("#searchModal").on("submit", function(e) {
+	    e.preventDefault(); // 기본 submit 막기
+	
+	    // 폼 데이터 가져오기
+	    const formData = $(this).serialize();
+	
+	    // AJAX 요청
+	    $.ajax({
+	      url: "/festival/main/searchModal.do",
+	      type: "POST",
+	      data: formData,
+	      dataType: "json",
+	      success: function(data) {
+	    	 html = "";
+	    	$("#modalResultArea").html(html);   
+	        renderSearchResult(data);
+	      },
+	      error: function() {
+
+	    	  html = `
+	    	    <div class="no-item">
+	                <p class="text">검색 결과가 없습니다.</p>
+	            </div>
+	        	`;
+	    	  $("#modalResultArea").html(html);
+	      }
+	    });
+	  });
+});
+
+
+function renderSearchResult(data) {
+
+    if (data.length > 0) {
+        data.forEach(result => {
+        	let periodText = "";
+            
+            if (!result.strt_date || result.strt_date === "") {
+                // 시작일이 없을 때
+                periodText = `
+                    ${result.period_yn === "N" ? "(예정)" : ""}
+                    ${result.time || ""}
+                `;
+            } else {
+                // 시작일이 있을 때
+                periodText = `
+                    ${result.period_yn === "N" ? "(예정)" : ""}
+                    ${result.strt_date} ~ ${result.end_date}
+                `;
+            }
+
+
+            html += `
+            	<div class="main-card-type-4">
+	            <a href="/festival/main/festivalView.do?festacode=${result.festa_code}" class="card-inner">
+	                <div class="card-img">
+	                    ${result.main_img 
+	                        ? `<img src="/cmmn/file/getImage.do?atchFileId=${result.main_img}&thumb=Y" alt="${result.thumb_desc}">`
+	                        : `<img src="/resources/img/poster/img_ready_${result.subjcode}.png" alt="">`}
+	                </div>
+	                <div class="card-info">
+	                    <div class="badge-group">
+	                        <span class="badge" data-category="${result.subjname}">${result.subjname}</span>
+	                        <span class="badge">${result.gname}</span>
+	                    </div>
+	                    <p class="title">${result.festa_name}</p>
+	                    <p class="text date"><b class="label">기간</b>
+	                    ${periodText}
+	                    </p>
+	                    <p class="text location"><b class="label">장소</b>${result.place}</p>
+	                </div>
+	            </a>
+	            <button type="button" class="btn btn-ico btn-like-festival" 
+	                    value="${result.festa_code}" onclick="toggleValue2(this.value)" data-toggle-class>
+	                <i class="ico ico-like-festival"></i>
+	                <span class="sr-only">관심 축제 등록</span>
+	            </button>
+	        </div>`;
+        });
+    } else {
+        html = `
+            <div class="no-item">
+                <p class="text">검색 결과가 없습니다.</p>
+            </div>
+        `;
+    }
+
+    $("#modalResultArea").html(html);
+}
+
+
+</script>
+	
+	</dialog>
+	
+	<script>
+
+		const modal = document.getElementById("btn-quick-like");
+	
+		// 모달 열기 버튼 클릭 시
+		document.getElementById("btn-quick-like").addEventListener("click", () => {
+		    var url = getFestivalLanguagePrefix() + "/festival/main/searchItem.do";
+		    getItemList(url);   // 데이터 호출
+		    //openModal("likesModal"); // 모달 열기
+		});
+
+	</script>
+</body>
+</html>
