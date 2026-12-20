@@ -1,0 +1,134 @@
+[
+ {
+  "id": "new-20261220-a1",
+  "url": "https://www.29cm.co.kr/products/4236191",
+  "old": {
+   "price": 8400,
+   "was": 35000,
+   "disc": 76
+  },
+  "imp": "chrome110",
+  "len": 595038,
+  "price_raw": "8,400원",
+  "price_block": "class=\"text-xxl-extrabold text-primary desktop:text-title-s-extrabold\" data-stn-id=\"6b11b44f\">8,400 원",
+  "strike": [
+   "35,000원"
+  ],
+  "soldout": false,
+  "soldout_ctx": []
+ },
+ {
+  "id": "new-20261220-a2",
+  "url": "https://www.29cm.co.kr/products/4327895",
+  "old": {
+   "price": 65000,
+   "was": 159000,
+   "disc": 59
+  },
+  "imp": "chrome110",
+  "len": 505989,
+  "price_raw": "65,000원",
+  "price_block": "class=\"text-xxl-extrabold text-primary desktop:text-title-s-extrabold\" data-stn-id=\"6b11b44f\">65,000 원",
+  "strike": [
+   "159,000원"
+  ],
+  "soldout": false,
+  "soldout_ctx": []
+ },
+ {
+  "id": "new-20261220-a3",
+  "url": "https://www.29cm.co.kr/products/4144972",
+  "old": {
+   "price": 33900,
+   "was": 77800,
+   "disc": 56
+  },
+  "imp": "chrome110",
+  "len": 569747,
+  "price_raw": "33,900원",
+  "price_block": "class=\"text-xxl-extrabold text-primary desktop:text-title-s-extrabold\" data-stn-id=\"6b11b44f\">33,900 원",
+  "strike": [
+   "77,800원"
+  ],
+  "soldout": false,
+  "soldout_ctx": []
+ },
+ {
+  "id": "new-20261220-a4",
+  "url": "https://www.29cm.co.kr/products/4309995",
+  "old": {
+   "price": 39870,
+   "was": 79000,
+   "disc": 50
+  },
+  "imp": "chrome110",
+  "len": 521342,
+  "price_raw": "39,870원",
+  "price_block": "class=\"text-xxl-extrabold text-primary desktop:text-title-s-extrabold\" data-stn-id=\"6b11b44f\">39,870 원",
+  "strike": [
+   "79,000원"
+  ],
+  "soldout": false,
+  "soldout_ctx": []
+ },
+ {
+  "id": "new-20261220-a5",
+  "url": "https://www.29cm.co.kr/products/4261167",
+  "old": {
+   "price": 55590,
+   "was": 109000,
+   "disc": 49
+  },
+  "imp": "chrome110",
+  "len": 529016,
+  "price_raw": "55,590원",
+  "price_block": "class=\"text-xxl-extrabold text-primary desktop:text-title-s-extrabold\" data-stn-id=\"6b11b44f\">55,590 원",
+  "strike": [
+   "109,000원"
+  ],
+  "soldout": true,
+  "soldout_ctx": [
+   "onId\\\":54643325,\\\"optionStatusTypeName\\\":\\\"SOLD_OUT\\\",\\\"optionStatusTypeDescription\\\":\\\"일시품절\\\",\\\"isSoldOut\\\":true,\\\"isVisible\\\":tr",
+   "onId\\\":54643325,\\\"optionStatusTypeName\\\":\\\"SOLD_OUT\\\",\\\"optionStatusTypeDescription\\\":\\\"일시품절\\\",\\\"isSoldOut\\\":true,\\\"isVisible\\\":tr"
+  ]
+ },
+ {
+  "id": "new-20261220-a6",
+  "url": "https://www.29cm.co.kr/products/3880805",
+  "old": {
+   "price": 21680,
+   "was": 39800,
+   "disc": 46
+  },
+  "imp": "chrome110",
+  "len": 563361,
+  "price_raw": "21,680원",
+  "price_block": "class=\"text-xxl-extrabold text-primary desktop:text-title-s-extrabold\" data-stn-id=\"6b11b44f\">21,680 원",
+  "strike": [
+   "39,800원"
+  ],
+  "soldout": false,
+  "soldout_ctx": []
+ },
+ {
+  "id": "new-20261220-a7",
+  "url": "https://www.29cm.co.kr/products/4260291",
+  "old": {
+   "price": 12900,
+   "was": 23000,
+   "disc": 44
+  },
+  "imp": "chrome110",
+  "len": 525951,
+  "price_raw": "12,900원",
+  "price_block": "class=\"text-xxl-extrabold text-primary desktop:text-title-s-extrabold\" data-stn-id=\"6b11b44f\">12,900 원",
+  "strike": [
+   "23,000원"
+  ],
+  "soldout": true,
+  "soldout_ctx": [
+   "onId\\\":54601380,\\\"optionStatusTypeName\\\":\\\"SOLD_OUT\\\",\\\"optionStatusTypeDescription\\\":\\\"일시품절\\\",\\\"isSoldOut\\\":true,\\\"isVisible\\\":tr",
+   "onId\\\":54601380,\\\"optionStatusTypeName\\\":\\\"SOLD_OUT\\\",\\\"optionStatusTypeDescription\\\":\\\"일시품절\\\",\\\"isSoldOut\\\":true,\\\"isVisible\\\":tr"
+  ]
+ }
+]
