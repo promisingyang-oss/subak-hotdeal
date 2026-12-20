@@ -1,0 +1,1883 @@
+{
+ "3217301": {
+  "ok": true,
+  "status": 200,
+  "len": 199385,
+  "has_main": true,
+  "name": "한손에 쏙 롱떡뻥 6개세트 유아과자",
+  "brand": "아이배냇",
+  "price": 20160,
+  "was": 25000,
+  "reviewAvg": 4,
+  "reviewCount": 5,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 15:00까지 결제시",
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohou.se/apne2/any/uploads/productions/v1-312775726596096.jpg",
+  "categories": [
+   "식품",
+   "간식·과자·떡",
+   "과자"
+  ],
+  "interestFree": 6,
+  "point": 21,
+  "disc": 19,
+  "shipMin": 0,
+  "shipMax": 4000,
+  "textlen": 1238,
+  "hits": []
+ },
+ "3449050": {
+  "ok": true,
+  "status": 200,
+  "len": 197113,
+  "has_main": true,
+  "name": "아넬라 유기농 아기쌀과자 롱떡뻥 6봉 외 6종",
+  "brand": "아넬라",
+  "price": 17900,
+  "was": 22200,
+  "reviewAvg": 4,
+  "reviewCount": 2,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-440811706417280.jpg",
+  "categories": [
+   "식품",
+   "간식·과자·떡",
+   "과자"
+  ],
+  "interestFree": 6,
+  "point": 18,
+  "disc": 19,
+  "shipMin": 0,
+  "shipMax": 6000,
+  "textlen": 1298,
+  "hits": []
+ },
+ "3370623": {
+  "ok": true,
+  "status": 200,
+  "len": 177235,
+  "has_main": true,
+  "name": "국내산 복숭아 하나를 통째로 담은 엄마만점 설아복숭아칩 무설탕 과일칩",
+  "brand": "영글어",
+  "price": 9980,
+  "was": 16800,
+  "reviewAvg": 4,
+  "reviewCount": 2,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": null,
+  "expDateFull": "2026-12-23",
+  "image": "https://prs.ohou.se/apne2/any/uploads/productions/v1-340996620542080.jpg",
+  "categories": [
+   "식품",
+   "과일·정육·수산",
+   "과일"
+  ],
+  "interestFree": 6,
+  "point": 10,
+  "disc": 40,
+  "shipMin": 0,
+  "shipMax": 5000,
+  "textlen": 1272,
+  "hits": []
+ },
+ "3787703": {
+  "ok": true,
+  "status": 200,
+  "len": 343470,
+  "has_main": true,
+  "name": "왓더파머스 제로과자 20봉 골라담기(고구마칩/감자/두부과자/옥수수/현미/카사바)",
+  "brand": "왓더파머스",
+  "price": 28900,
+  "was": 51800,
+  "reviewAvg": 4,
+  "reviewCount": 94,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 92,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "38",
+    "12/22(화)"
+   ],
+   [
+    "92",
+    "12/23(수)"
+   ],
+   [
+    "92",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-572055543050368.jpg",
+  "categories": [
+   "식품",
+   "간식·과자·떡",
+   "과자"
+  ],
+  "interestFree": 6,
+  "point": 29,
+  "disc": 44,
+  "shipMin": 0,
+  "shipMax": 5000,
+  "textlen": 1294,
+  "hits": []
+ },
+ "3791396": {
+  "ok": true,
+  "status": 200,
+  "len": 193900,
+  "has_main": true,
+  "name": "첨가물없는 순수 밤 100% 간편하게 즐기는 달달맛밤 무려 10봉세트",
+  "brand": "욜로부로",
+  "price": 10900,
+  "was": 17900,
+  "reviewAvg": 4,
+  "reviewCount": 221,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": null,
+  "expPct": 90,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "25",
+    "12/22(화)"
+   ],
+   [
+    "90",
+    "12/23(수)"
+   ],
+   [
+    "98",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-24",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-428075320246272.jpg",
+  "categories": [
+   "식품",
+   "간식·과자·떡",
+   "육포·견과·말랭이"
+  ],
+  "interestFree": 6,
+  "point": 11,
+  "disc": 39,
+  "textlen": 1358,
+  "hits": []
+ },
+ "3951517": {
+  "ok": true,
+  "status": 200,
+  "len": 196409,
+  "has_main": true,
+  "name": "고구마의 맛있는 반전! 간편하게 즐기는 바삭 달콤 고구마 맛탕칩 10봉",
+  "brand": "욜로부로",
+  "price": 12900,
+  "was": 20900,
+  "reviewAvg": 4,
+  "reviewCount": 8,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 99,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "11",
+    "12/22(화)"
+   ],
+   [
+    "99",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-24",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-466980115050560.jpg",
+  "categories": [
+   "식품",
+   "간식·과자·떡",
+   "과자"
+  ],
+  "interestFree": 6,
+  "point": 13,
+  "disc": 38,
+  "textlen": 1315,
+  "hits": [
+   "간편하게 로그인하기앱으로 보기집구경쇼핑인테리어/생활로그인회원가입고객센터글쓰기쇼핑홈카테고리카테고리 펼치기랭킹오늘의딜단독상품오늘의고백오마트원하는날도착오!쇼룸기획전 1코너행거식품간식·과자·떡과자욜로부로고구마의 맛있는 반전!"
+  ]
+ },
+ "3755348": {
+  "ok": true,
+  "status": 200,
+  "len": 186623,
+  "has_main": true,
+  "name": "길거리 리얼붕어빵 앙금함량 50% 국가대표 K 붕어빵(팥/슈크림) 630G X 2팩",
+  "brand": "욜로부로",
+  "price": 18900,
+  "was": 25900,
+  "reviewAvg": 4,
+  "reviewCount": 56,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": null,
+  "expDateFull": "2026-12-24",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-415995351871552.jpg",
+  "categories": [
+   "식품",
+   "간식·과자·떡",
+   "과자"
+  ],
+  "interestFree": 6,
+  "point": 19,
+  "disc": 27,
+  "textlen": 1305,
+  "hits": []
+ },
+ "2427580": {
+  "ok": true,
+  "status": 200,
+  "len": 200962,
+  "has_main": true,
+  "name": "초콜릿 건빵 초코건 20봉",
+  "brand": "산과들에",
+  "price": 13500,
+  "was": 25900,
+  "reviewAvg": 4,
+  "reviewCount": 1143,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 13:00까지 결제시",
+  "expPct": 91,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "53",
+    "12/22(화)"
+   ],
+   [
+    "91",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohou.se/apne2/any/uploads/productions/v1-330685953933312.jpg",
+  "categories": [
+   "식품",
+   "간식·과자·떡",
+   "쿠키·크래커"
+  ],
+  "interestFree": 6,
+  "point": 14,
+  "disc": 47,
+  "shipMin": 0,
+  "shipMax": 4000,
+  "textlen": 1328,
+  "hits": []
+ },
+ "3790219": {
+  "ok": true,
+  "status": 200,
+  "len": 184824,
+  "has_main": true,
+  "name": "소소락 저당 쑥찹쌀떡 1kg (50g*20개입) 국내산 찹쌀, 해풍쑥, 개별포장.",
+  "brand": "소소락",
+  "price": 11500,
+  "was": 19900,
+  "reviewAvg": 4,
+  "reviewCount": 19,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": null,
+  "expPct": 97,
+  "expDate": "12/24(목)",
+  "expAll": [
+   [
+    "78",
+    "12/23(수)"
+   ],
+   [
+    "97",
+    "12/24(목)"
+   ],
+   [
+    "99",
+    "12/28(월)"
+   ]
+  ],
+  "expDateFull": "2026-12-23",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-427761137127488.jpg",
+  "categories": [
+   "식품",
+   "간식·과자·떡",
+   "떡·전통간식"
+  ],
+  "interestFree": 6,
+  "point": 12,
+  "disc": 42,
+  "shipMin": 0,
+  "shipMax": 6000,
+  "textlen": 1363,
+  "hits": [
+   "소소락 저당 쑥찹쌀떡 1kg (50g*20개입) 국내산 찹쌀, 해풍쑥, 개별포장."
+  ]
+ },
+ "3399548": {
+  "ok": true,
+  "status": 200,
+  "len": 190877,
+  "has_main": true,
+  "name": "비스코프 비스킷 2Px6 93g*12개 1박스",
+  "brand": "로투스",
+  "price": 10900,
+  "was": 63600,
+  "reviewAvg": 4,
+  "reviewCount": 12,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 89,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "40",
+    "12/22(화)"
+   ],
+   [
+    "89",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/17695531/1741135110937.jpg",
+  "categories": [
+   "식품",
+   "간식·과자·떡",
+   "쿠키·크래커"
+  ],
+  "interestFree": 6,
+  "point": 11,
+  "disc": 82,
+  "textlen": 1265,
+  "hits": []
+ },
+ "4008857": {
+  "ok": true,
+  "status": 200,
+  "len": 189232,
+  "has_main": true,
+  "name": "신제품/상하목장 유기농 어린이 고칼슘치즈  170g 60매",
+  "brand": "매일유업",
+  "price": 25900,
+  "was": 45900,
+  "reviewAvg": 4,
+  "reviewCount": 8,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 99,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "57",
+    "12/22(화)"
+   ],
+   [
+    "99",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-504446861459584.jpg",
+  "categories": [
+   "식품",
+   "우유·유제품",
+   "치즈·버터·유가공품"
+  ],
+  "interestFree": 6,
+  "point": 26,
+  "disc": 43,
+  "shipMin": 0,
+  "shipMax": 5000,
+  "textlen": 1290,
+  "hits": []
+ },
+ "4102017": {
+  "ok": true,
+  "status": 200,
+  "len": 189224,
+  "has_main": true,
+  "name": "*아몬드브리즈 오리지널 190ml 48팩",
+  "brand": "매일유업",
+  "price": 40900,
+  "was": 62400,
+  "reviewAvg": 5,
+  "reviewCount": 8,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 99,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "68",
+    "12/22(화)"
+   ],
+   [
+    "99",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-544875470078080.jpg",
+  "categories": [
+   "식품",
+   "우유·유제품",
+   "우유·두유"
+  ],
+  "interestFree": 6,
+  "point": 41,
+  "disc": 34,
+  "shipMin": 0,
+  "shipMax": 5000,
+  "textlen": 1289,
+  "hits": []
+ },
+ "4101884": {
+  "ok": true,
+  "status": 200,
+  "len": 197283,
+  "has_main": true,
+  "name": "*신제품/매일두유 99.9 서리태 190ml 24팩",
+  "brand": "매일유업",
+  "price": 19900,
+  "was": 33600,
+  "reviewAvg": 4,
+  "reviewCount": 34,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 87,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "58",
+    "12/22(화)"
+   ],
+   [
+    "87",
+    "12/23(수)"
+   ],
+   [
+    "97",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-576329236586496.jpg",
+  "categories": [
+   "식품",
+   "우유·유제품",
+   "우유·두유"
+  ],
+  "interestFree": 6,
+  "point": 20,
+  "disc": 40,
+  "shipMin": 0,
+  "shipMax": 5000,
+  "textlen": 1317,
+  "hits": []
+ },
+ "3453312": {
+  "ok": true,
+  "status": 200,
+  "len": 178165,
+  "has_main": true,
+  "name": "유기농 무첨가 과채주스 100ml*40팩(감귤/사과/포도/딸기/청포도)",
+  "brand": "오가닉디노",
+  "price": 45900,
+  "was": 76000,
+  "reviewAvg": 4,
+  "reviewCount": 12,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": null,
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-561150517178432.jpg",
+  "categories": [
+   "식품",
+   "생수·음료",
+   "과일·야채음료"
+  ],
+  "interestFree": 6,
+  "point": 46,
+  "disc": 39,
+  "shipMin": 0,
+  "shipMax": 6000,
+  "textlen": 1271,
+  "hits": []
+ },
+ "3873354": {
+  "ok": true,
+  "status": 200,
+  "len": 186828,
+  "has_main": true,
+  "name": "서울우유 오렌지나무 150mlx24개",
+  "brand": "서울우유",
+  "price": 11500,
+  "was": 16900,
+  "reviewAvg": 4,
+  "reviewCount": 5,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expDateFull": "2026-12-22",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/26457462/1788255280729.jpg",
+  "categories": [
+   "식품",
+   "생수·음료",
+   "과일·야채음료"
+  ],
+  "interestFree": 6,
+  "point": 12,
+  "disc": 31,
+  "shipMin": 0,
+  "shipMax": 7000,
+  "textlen": 1255,
+  "hits": []
+ },
+ "2477482": {
+  "ok": true,
+  "status": 200,
+  "len": 175852,
+  "has_main": true,
+  "name": "피크닉 청포도 200ml 24팩",
+  "brand": "매일유업",
+  "price": 12600,
+  "was": 19900,
+  "reviewAvg": 4,
+  "reviewCount": 6,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": false,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": null,
+  "expDateFull": "2026-12-22",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/productions/170199484682705673.jpg",
+  "categories": [
+   "식품",
+   "생수·음료",
+   "과일·야채음료"
+  ],
+  "interestFree": 6,
+  "point": 13,
+  "disc": 36,
+  "shipMin": 0,
+  "shipMax": 8000,
+  "textlen": 1246,
+  "hits": []
+ },
+ "3987594": {
+  "ok": true,
+  "status": 200,
+  "len": 174037,
+  "has_main": true,
+  "name": "매일야채 고농축 호박의 힘 125ml 24팩",
+  "brand": "매일유업",
+  "price": 22900,
+  "was": 34200,
+  "reviewAvg": 4,
+  "reviewCount": 6,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": null,
+  "expDateFull": "2026-12-24",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-504445410263104.jpg",
+  "categories": [
+   "식품",
+   "생수·음료",
+   "과일·야채음료"
+  ],
+  "interestFree": 6,
+  "point": 23,
+  "disc": 33,
+  "shipMin": 0,
+  "shipMax": 5000,
+  "textlen": 1258,
+  "hits": []
+ },
+ "3739448": {
+  "ok": true,
+  "status": 200,
+  "len": 197237,
+  "has_main": true,
+  "name": "뽀로로 음료(보리차/밀크/딸기/사과 등) 10종 15+15 골라담기",
+  "brand": "팔도",
+  "price": 28800,
+  "was": 39900,
+  "reviewAvg": 5,
+  "reviewCount": 86,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 94,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "31",
+    "12/22(화)"
+   ],
+   [
+    "94",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-413213907210368.jpg",
+  "categories": [
+   "식품",
+   "생수·음료",
+   "과일·야채음료"
+  ],
+  "interestFree": 6,
+  "point": 29,
+  "disc": 27,
+  "textlen": 1283,
+  "hits": []
+ },
+ "4041878": {
+  "ok": true,
+  "status": 200,
+  "len": 195164,
+  "has_main": true,
+  "name": "하루의시작 유기농 ABC주스 145ml* 24팩",
+  "brand": "파이토메이드",
+  "price": 13800,
+  "was": 26600,
+  "reviewAvg": 4,
+  "reviewCount": 8,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 13:00까지 결제시",
+  "expPct": 89,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "67",
+    "12/22(화)"
+   ],
+   [
+    "89",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-490309389074496.jpg",
+  "categories": [
+   "식품",
+   "생수·음료",
+   "과일·야채음료"
+  ],
+  "interestFree": 6,
+  "point": 14,
+  "disc": 48,
+  "shipMin": 0,
+  "shipMax": 7000,
+  "textlen": 1288,
+  "hits": []
+ },
+ "2841746": {
+  "ok": true,
+  "status": 200,
+  "len": 181611,
+  "has_main": true,
+  "name": "매일 바이오 ZERO 190ML 24팩",
+  "brand": "매일유업",
+  "price": 17300,
+  "was": 24000,
+  "reviewAvg": 4,
+  "reviewCount": 299,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": null,
+  "expPct": 99,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "33",
+    "12/22(화)"
+   ],
+   [
+    "99",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-24",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-479323181895744.jpg",
+  "categories": [
+   "식품",
+   "우유·유제품",
+   "요거트·요구르트"
+  ],
+  "interestFree": 6,
+  "point": 18,
+  "disc": 27,
+  "shipMin": 0,
+  "shipMax": 5000,
+  "textlen": 1236,
+  "hits": []
+ },
+ "3869109": {
+  "ok": true,
+  "status": 200,
+  "len": 185819,
+  "has_main": true,
+  "name": "서울우유 리이브 사과 190mlx24개",
+  "brand": "서울우유",
+  "price": 12900,
+  "was": 18900,
+  "reviewAvg": 5,
+  "reviewCount": 1,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expDateFull": "2026-12-22",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/26457462/1788255145443.jpg",
+  "categories": [
+   "식품",
+   "생수·음료",
+   "과일·야채음료"
+  ],
+  "interestFree": 6,
+  "point": 13,
+  "disc": 31,
+  "shipMin": 0,
+  "shipMax": 7000,
+  "textlen": 1247,
+  "hits": []
+ },
+ "2950065": {
+  "ok": true,
+  "status": 200,
+  "len": 251584,
+  "has_main": true,
+  "name": "[햇수확] 정품 김천 샤인머스켓 2kg x 총 4수 / 국내산 프리미엄 씨없는 청포도",
+  "brand": "산해직송",
+  "price": 15900,
+  "was": 72000,
+  "reviewAvg": 4,
+  "reviewCount": 282,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 15:00까지 결제시",
+  "expPct": 96,
+  "expDate": "12/24(목)",
+  "expAll": [
+   [
+    "68",
+    "12/23(수)"
+   ],
+   [
+    "96",
+    "12/24(목)"
+   ],
+   [
+    "99",
+    "12/28(월)"
+   ]
+  ],
+  "expDateFull": "2026-12-28",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/21037770/1720396852425.png",
+  "categories": [
+   "식품",
+   "과일·정육·수산",
+   "과일"
+  ],
+  "interestFree": 6,
+  "point": 16,
+  "disc": 77,
+  "shipMin": 0,
+  "shipMax": 5000,
+  "textlen": 1328,
+  "hits": []
+ },
+ "3967622": {
+  "ok": true,
+  "status": 200,
+  "len": 197841,
+  "has_main": true,
+  "name": "[산지직송] 아삭달큰한 햇 신고배 4.5kg 중소과 외 사이즈 션택가능",
+  "brand": "늘신선",
+  "price": 10900,
+  "was": 31900,
+  "reviewAvg": 4,
+  "reviewCount": 174,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": null,
+  "expDateFull": "2026-12-28",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-497386506936448.png",
+  "categories": [
+   "식품",
+   "과일·정육·수산",
+   "과일"
+  ],
+  "interestFree": 6,
+  "point": 11,
+  "disc": 65,
+  "textlen": 1336,
+  "hits": []
+ },
+ "3933372": {
+  "ok": true,
+  "status": 200,
+  "len": 180946,
+  "has_main": true,
+  "name": "[산지직송] 고흥 골드 키위 2kg /3kg 크기별선택",
+  "brand": "감동몰",
+  "price": 9900,
+  "was": 21900,
+  "reviewAvg": 5,
+  "reviewCount": 8,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": null,
+  "expPct": 93,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "27",
+    "12/22(화)"
+   ],
+   [
+    "93",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-23",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-564623681273984.jpg",
+  "categories": [
+   "식품",
+   "과일·정육·수산",
+   "과일"
+  ],
+  "interestFree": 6,
+  "point": 10,
+  "disc": 54,
+  "textlen": 1771,
+  "hits": []
+ },
+ "4018472": {
+  "ok": true,
+  "status": 200,
+  "len": 275219,
+  "has_main": true,
+  "name": "[한정수량] 프리미엄 토망고 500g x 4팩 GAP 청포도/망고향 로얄과 엄선",
+  "brand": "늘신선",
+  "price": 11490,
+  "was": 29900,
+  "reviewAvg": 4,
+  "reviewCount": 5687,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 10:00까지 결제시",
+  "expPct": 96,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "57",
+    "12/22(화)"
+   ],
+   [
+    "96",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-538867618865152.png",
+  "categories": [
+   "식품",
+   "과일·정육·수산",
+   "쌀·채소"
+  ],
+  "interestFree": 6,
+  "point": 12,
+  "disc": 61,
+  "textlen": 1449,
+  "hits": []
+ },
+ "3937760": {
+  "ok": true,
+  "status": 200,
+  "len": 273055,
+  "has_main": true,
+  "name": "[익산] 산지에서 바로오는 햇 양파 5kg / 3kg / 10kg 실중량 농협선별",
+  "brand": "늘신선",
+  "price": 6600,
+  "was": 20000,
+  "reviewAvg": 4,
+  "reviewCount": 826,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 11:00까지 결제시",
+  "expPct": 92,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "22",
+    "12/22(화)"
+   ],
+   [
+    "92",
+    "12/23(수)"
+   ],
+   [
+    "98",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-497393733484608.png",
+  "categories": [
+   "식품",
+   "과일·정육·수산",
+   "쌀·채소"
+  ],
+  "interestFree": 6,
+  "point": 7,
+  "disc": 67,
+  "shipMin": 0,
+  "shipMax": 1000,
+  "textlen": 1351,
+  "hits": [
+   "늘신선 [익산] 산지에서 바로오는 햇 양파 5kg / 3kg / 10kg 실중량 농협선별 "
+  ]
+ },
+ "4090111": {
+  "ok": true,
+  "status": 200,
+  "len": 259578,
+  "has_main": true,
+  "name": "[부여] 무농약 GAP 유러피안 샐러드 채소 1kg",
+  "brand": "늘신선",
+  "price": 8300,
+  "was": 20900,
+  "reviewAvg": 4,
+  "reviewCount": 1302,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": null,
+  "expPct": 82,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "35",
+    "12/22(화)"
+   ],
+   [
+    "82",
+    "12/23(수)"
+   ],
+   [
+    "97",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-24",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-527978548834304.png",
+  "categories": [
+   "식품",
+   "과일·정육·수산",
+   "쌀·채소"
+  ],
+  "interestFree": 6,
+  "point": 9,
+  "disc": 60,
+  "textlen": 1544,
+  "hits": [
+   "최대한 빠른 섭취 권장드립니다.세부 품목군별 표시사항해당 없음수입 농수축산물해당사항 없음상품구성샐러드 3-6종보관방법 또는 취급방법1.물기 제거 -씻었다면 물기를 최대한 빼주세요."
+  ]
+ },
+ "4041706": {
+  "ok": true,
+  "status": 200,
+  "len": 215903,
+  "has_main": true,
+  "name": "앱솔루트 명작 2FL(HMO) 분유 2단계(6~12개월) 800g 3캔",
+  "brand": "매일유업",
+  "price": 67500,
+  "was": 89700,
+  "reviewAvg": 4,
+  "reviewCount": 3,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 17:00까지 결제시",
+  "expPct": 90,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "69",
+    "12/22(화)"
+   ],
+   [
+    "90",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/productions/170061452067724691.jpg",
+  "categories": [
+   "유아·아동",
+   "분유"
+  ],
+  "interestFree": 6,
+  "point": 68,
+  "disc": 24,
+  "shipMin": 0,
+  "shipMax": 5000,
+  "textlen": 1327,
+  "hits": []
+ },
+ "4228283": {
+  "ok": true,
+  "status": 200,
+  "len": 213842,
+  "has_main": true,
+  "name": "첫 100일 분유 산양/ 아이엠마더/ 임페리얼OX 택1 360g 3개입",
+  "brand": "남양유업",
+  "price": 27240,
+  "was": 42600,
+  "reviewAvg": 5,
+  "reviewCount": 23,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 80,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "47",
+    "12/22(화)"
+   ],
+   [
+    "80",
+    "12/23(수)"
+   ],
+   [
+    "98",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/27831695/1789536631021.jpg",
+  "categories": [
+   "유아·아동",
+   "분유"
+  ],
+  "interestFree": 6,
+  "point": 28,
+  "disc": 36,
+  "textlen": 6348,
+  "hits": [
+   "남양유업 첫 100일 분유 산양/ 아이엠마더/ 임페리얼OX 택1 360g 3개입 "
+  ]
+ },
+ "4227548": {
+  "ok": true,
+  "status": 200,
+  "len": 201654,
+  "has_main": true,
+  "name": "유기농 산양분유 800g 1단계 2단계 3단계 3개입",
+  "brand": "남양유업",
+  "price": 137580,
+  "was": 174150,
+  "reviewAvg": 5,
+  "reviewCount": 3,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 91,
+  "expDate": "12/24(목)",
+  "expAll": [
+   [
+    "78",
+    "12/23(수)"
+   ],
+   [
+    "91",
+    "12/24(목)"
+   ],
+   [
+    "99",
+    "12/28(월)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/27831695/1789468814046.jpg",
+  "categories": [
+   "유아·아동",
+   "분유"
+  ],
+  "interestFree": 6,
+  "point": 138,
+  "disc": 20,
+  "textlen": 5054,
+  "hits": [
+   "남양유업 유기농 산양분유 800g 1단계 2단계 3단계 3개입 "
+  ]
+ },
+ "4278424": {
+  "ok": true,
+  "status": 200,
+  "len": 177944,
+  "has_main": true,
+  "name": "트루맘 초유밀 플러스 90g 3캔",
+  "brand": "일동후디스",
+  "price": 43000,
+  "was": 68400,
+  "reviewAvg": 5,
+  "reviewCount": 42,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": null,
+  "expDateFull": "2026-12-24",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-541325132132480.jpg",
+  "categories": [
+   "유아·아동",
+   "분유"
+  ],
+  "interestFree": 6,
+  "point": 43,
+  "disc": 37,
+  "textlen": 1216,
+  "hits": []
+ },
+ "3505717": {
+  "ok": true,
+  "status": 200,
+  "len": 173696,
+  "has_main": true,
+  "name": "냉장이유식 초기 미음 (5개월부터)",
+  "brand": "짱죽",
+  "price": 3400,
+  "was": 6000,
+  "reviewAvg": 0,
+  "reviewCount": 0,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": false,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": null,
+  "expDateFull": "2026-12-23",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-360874741956608.jpg",
+  "categories": [
+   "식품",
+   "밀키트·간편식",
+   "죽·수프·카레·짜장",
+   "죽"
+  ],
+  "interestFree": 6,
+  "point": 4,
+  "disc": 43,
+  "shipMin": 0,
+  "shipMax": 3000,
+  "textlen": 1304,
+  "hits": []
+ },
+ "3476580": {
+  "ok": true,
+  "status": 200,
+  "len": 174438,
+  "has_main": true,
+  "name": "냉장이유식 후기 진밥(11개월부터)",
+  "brand": "짱죽",
+  "price": 5200,
+  "was": 6500,
+  "reviewAvg": 5,
+  "reviewCount": 14,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": false,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": null,
+  "expDateFull": "2026-12-23",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-361540358832128.jpg",
+  "categories": [
+   "식품",
+   "밀키트·간편식",
+   "죽·수프·카레·짜장",
+   "죽"
+  ],
+  "interestFree": 6,
+  "point": 6,
+  "disc": 20,
+  "shipMin": 0,
+  "shipMax": 3000,
+  "textlen": 1305,
+  "hits": []
+ },
+ "3477564": {
+  "ok": true,
+  "status": 200,
+  "len": 195012,
+  "has_main": true,
+  "name": "냉장이유식 어린이 반찬 19종",
+  "brand": "짱죽",
+  "price": 5200,
+  "was": 6500,
+  "reviewAvg": 4,
+  "reviewCount": 35,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": false,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 99,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "0",
+    "12/22(화)"
+   ],
+   [
+    "99",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-361571428806784.jpg",
+  "categories": [
+   "식품",
+   "밀키트·간편식",
+   "죽·수프·카레·짜장",
+   "죽"
+  ],
+  "interestFree": 6,
+  "point": 6,
+  "disc": 20,
+  "shipMin": 0,
+  "shipMax": 3000,
+  "textlen": 1342,
+  "hits": []
+ },
+ "2067772": {
+  "ok": true,
+  "status": 200,
+  "len": 204095,
+  "has_main": true,
+  "name": "닭가슴살 볶음밥 6종 혼합 10팩",
+  "brand": "아임닭",
+  "price": 14500,
+  "was": 41000,
+  "reviewAvg": 4,
+  "reviewCount": 1470,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": false,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 97,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "64",
+    "12/22(화)"
+   ],
+   [
+    "97",
+    "12/23(수)"
+   ],
+   [
+    "97",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-360415594545216.jpg",
+  "categories": [
+   "식품",
+   "밀키트·간편식",
+   "즉석밥·볶음밥",
+   "볶음밥·덮밥"
+  ],
+  "interestFree": 6,
+  "point": 15,
+  "disc": 64,
+  "textlen": 1528,
+  "hits": []
+ },
+ "4055976": {
+  "ok": true,
+  "status": 200,
+  "len": 200413,
+  "has_main": true,
+  "name": "비비고 왕교자 1.05kg x2개+김치 왕교자 1.05kg x2개",
+  "brand": "CJ제일제당",
+  "price": 37900,
+  "was": 51900,
+  "reviewAvg": 4,
+  "reviewCount": 114,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 99,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "58",
+    "12/22(화)"
+   ],
+   [
+    "99",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/1635921/1762245211085.jpg",
+  "categories": [
+   "식품",
+   "밀키트·간편식",
+   "만두·치킨·돈까스",
+   "만두"
+  ],
+  "interestFree": 6,
+  "point": 38,
+  "disc": 26,
+  "shipMin": 0,
+  "shipMax": 7000,
+  "textlen": 1301,
+  "hits": []
+ },
+ "3947100": {
+  "ok": true,
+  "status": 200,
+  "len": 198001,
+  "has_main": true,
+  "name": "한우물 참치김치 구운주먹밥 100g*5개 + 한우물 참치마요 구운주먹밥 100g*5개",
+  "brand": "한우물(Hanumul)",
+  "price": 12100,
+  "was": 22900,
+  "reviewAvg": 4,
+  "reviewCount": 15,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 82,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "36",
+    "12/22(화)"
+   ],
+   [
+    "82",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-465508669120512.jpg",
+  "categories": [
+   "식품",
+   "밀키트·간편식",
+   "즉석밥·볶음밥",
+   "주먹밥"
+  ],
+  "interestFree": 6,
+  "point": 13,
+  "disc": 47,
+  "textlen": 1415,
+  "hits": []
+ },
+ "4014953": {
+  "ok": true,
+  "status": 200,
+  "len": 233804,
+  "has_main": true,
+  "name": "[3+3] 고메 소바바 순살 210g 3+3 황금홀릭/소이허니/양념/레드핫/마쏘킥 골라담기",
+  "brand": "CJ제일제당",
+  "price": 27500,
+  "was": 40900,
+  "reviewAvg": 4,
+  "reviewCount": 110,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 94,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "27",
+    "12/22(화)"
+   ],
+   [
+    "94",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-24",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-550276511842368.jpg",
+  "categories": [
+   "식품",
+   "밀키트·간편식",
+   "만두·치킨·돈까스",
+   "치킨"
+  ],
+  "interestFree": 6,
+  "point": 28,
+  "disc": 32,
+  "shipMin": 0,
+  "shipMax": 7000,
+  "textlen": 1341,
+  "hits": []
+ },
+ "1674960": {
+  "ok": true,
+  "status": 200,
+  "len": 274118,
+  "has_main": true,
+  "name": "수제통등심돈까스 10장(1팩에 2개/총5팩)/소스없음",
+  "brand": "유혜광돈까스",
+  "price": 19900,
+  "was": 26500,
+  "reviewAvg": 4,
+  "reviewCount": 4315,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 95,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "58",
+    "12/22(화)"
+   ],
+   [
+    "95",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-516892355588096.png",
+  "categories": [
+   "식품",
+   "밀키트·간편식",
+   "만두·치킨·돈까스",
+   "돈까스"
+  ],
+  "interestFree": 6,
+  "point": 20,
+  "disc": 24,
+  "textlen": 1463,
+  "hits": [
+   "유혜광돈까스 수제통등심돈까스 10장(1팩에 2개/총5팩)/소스없음 "
+  ]
+ },
+ "2247011": {
+  "ok": true,
+  "status": 200,
+  "len": 207439,
+  "has_main": true,
+  "name": "냉동 피자 14종 골라담기 (이딸리아나/크러스트/콤비네이션/불고기 등)",
+  "brand": "오뚜기",
+  "price": 26950,
+  "was": 40500,
+  "reviewAvg": 4,
+  "reviewCount": 3982,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 95,
+  "expDate": "12/24(목)",
+  "expAll": [
+   [
+    "78",
+    "12/23(수)"
+   ],
+   [
+    "95",
+    "12/24(목)"
+   ],
+   [
+    "99",
+    "12/28(월)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-487476624826368.jpg",
+  "categories": [
+   "식품",
+   "밀키트·간편식",
+   "핫도그·피자"
+  ],
+  "interestFree": 6,
+  "point": 27,
+  "disc": 33,
+  "textlen": 1413,
+  "hits": []
+ },
+ "4230087": {
+  "ok": true,
+  "status": 200,
+  "len": 185722,
+  "has_main": true,
+  "name": "팔도진미 수원식 뼈없는 순살 왕 갈비탕 500g X 4팩",
+  "brand": "욜로부로",
+  "price": 15900,
+  "was": 22900,
+  "reviewAvg": 4,
+  "reviewCount": 10,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": false,
+  "goodsStatus": "ON_SALE",
+  "depText": null,
+  "expPct": 95,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "35",
+    "12/22(화)"
+   ],
+   [
+    "95",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-24",
+  "image": "https://prs.ohouse.com/apne2/any/uploads/productions/v1-544864643911680.jpg",
+  "categories": [
+   "식품",
+   "밀키트·간편식",
+   "국·탕·찌개"
+  ],
+  "interestFree": 6,
+  "point": 16,
+  "disc": 30,
+  "textlen": 1302,
+  "hits": []
+ },
+ "4227547": {
+  "ok": true,
+  "status": 200,
+  "len": 214289,
+  "has_main": true,
+  "name": "초유성분 아이엠마더 800g 1단계 2단계 3단계 6개입",
+  "brand": "남양유업",
+  "price": 204140,
+  "was": 236000,
+  "reviewAvg": 4,
+  "reviewCount": 80,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": true,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 92,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "68",
+    "12/22(화)"
+   ],
+   [
+    "92",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/27831695/1789468810106.jpg",
+  "categories": [
+   "유아·아동",
+   "분유"
+  ],
+  "interestFree": 6,
+  "point": 205,
+  "disc": 13,
+  "textlen": 7007,
+  "hits": [
+   "남양유업 초유성분 아이엠마더 800g 1단계 2단계 3단계 6개입 "
+  ]
+ },
+ "2581153": {
+  "ok": true,
+  "status": 200,
+  "len": 197175,
+  "has_main": true,
+  "name": "맛있는 두부 볶음밥 200g 4종 12팩",
+  "brand": "아임닭",
+  "price": 18900,
+  "was": 49200,
+  "reviewAvg": 4,
+  "reviewCount": 17,
+  "isSoldOut": false,
+  "isBuyable": true,
+  "isSelling": true,
+  "isFreeDelivery": false,
+  "isDepartureToday": true,
+  "goodsStatus": "ON_SALE",
+  "depText": "평일 12:00까지 결제시",
+  "expPct": 99,
+  "expDate": "12/23(수)",
+  "expAll": [
+   [
+    "50",
+    "12/22(화)"
+   ],
+   [
+    "99",
+    "12/23(수)"
+   ],
+   [
+    "99",
+    "12/24(목)"
+   ]
+  ],
+  "expDateFull": "2026-12-22",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/18529401/1706592084287.jpg",
+  "categories": [
+   "식품",
+   "밀키트·간편식",
+   "즉석밥·볶음밥",
+   "볶음밥·덮밥"
+  ],
+  "interestFree": 6,
+  "point": 19,
+  "disc": 61,
+  "textlen": 1591,
+  "hits": []
+ }
+}
