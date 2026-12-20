@@ -1,0 +1,62 @@
+{
+ "gangnameyes": {
+  "url": "https://gangnameyes.com/event/festival",
+  "status": 200,
+  "og": "/og-thumbnail.png"
+ },
+ "hangang_sled": {
+  "url": "https://hangang.seoul.go.kr/www/contents/757.do?mid=5",
+  "status": 200,
+  "og": "https://hangang.seoul.go.kr/resources/zeroCMS/site/www/images/default_img.jpg"
+ },
+ "romantic": {
+  "url": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=415",
+  "status": 200,
+  "og": "https://festival.seoul.go.kr/resources/img/common/img_meta_festa2.png"
+ },
+ "starfield_anseong": {
+  "url": "https://www.starfield.co.kr/anseong/eventBenefit/events/EV202610220936533039",
+  "status": 200,
+  "og": "https://www.starfield.co.kr/cdn/starfield_07/evt/20261112/IM20261112031529902750.jpg"
+ },
+ "jajak": {
+  "url": "https://www.yijajak.com/",
+  "status": 200,
+  "og": "https://www.yijajak.com/thum_img/tp785/og_img/kakao_og_img_12001750327031.png"
+ },
+ "hyundai_pangyo": {
+  "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00148000&category=event&evntCrdCd=E4802611515090",
+  "status": 200,
+  "og": "http://www.ehyundai.com/images/webhome/k_logo.png"
+ },
+ "moka": {
+  "url": "https://www.hmoka.org/exhibitions/current/view.do?seq=221&st_cd=480",
+  "status": 200,
+  "og": "https://www.hmoka.org/images/webhome/common/facebook_share.jpg"
+ },
+ "inmm_child": {
+  "url": "https://www.inmm.or.kr/page/ko/selectPage.do?menuSeq=3577&pageSeq=5603",
+  "status": 200,
+  "og": "/resources/wis-layout/images/common/ogimage.png"
+ },
+ "sky184": {
+  "url": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD26121010442371837",
+  "status": 200,
+  "og": "/common/viewImg.do?imgId=DBM26121010455157571"
+ },
+ "songdo_maru": {
+  "url": "https://www.ysfac.or.kr/user/cultural/events_view.php?sq=424",
+  "status": 200,
+  "og": "http://www.ysfac.or.kr/user/images/opengraph.png"
+ },
+ "incheon_science": {
+  "url": "https://www.insiseol.or.kr/culture/icsmuseum/bbs/bbsMsgDetail.do?bcd=ics_perfor&msg_seq=39&pgno=1",
+  "status": 200,
+  "og": "/culture/icsmuseum/img/inc/og_img.gif"
+ },
+ "gcm": {
+  "url": "https://gcm.ggcf.kr/boards/news/articles/948",
+  "status": 200,
+  "og": "/userContent/images/common/logo_menu.png"
+ }
+}

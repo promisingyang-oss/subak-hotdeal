@@ -1,0 +1,771 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, user-scalable=yes"/>
+	<meta name="format-detection" content="telephone=no, address=no, email=no">
+
+	<!-- Meta Tag -->
+	<meta property="keywords" content="연수문화재단, 연수구">
+	<meta property="title" content="[전시] 송도문화마루 개관기념 인터랙티브 미디어아트 전시 <목소리 음악대>">
+		<meta property="description" content="연수문화재단 - 공연·전시·축제">
+
+	<!-- Sns -->
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="[전시] 송도문화마루 개관기념 인터랙티브 미디어아트 전시 <목소리 음악대>" />
+	<meta property="og:description" content="
+
+&nbsp;
+
+&nbsp;
+
+송도문화마루 개관기념 인터랙티브 미디어아트 전시
+
+&lt;목소리 음악대&gt;
+
+&nbsp;
+
+&quot;당신의 목소리로 문화마루를 연주해보세요!&quot;
+
+주민들의 목소리가 모여,
+우리 동네를 깨끗하게 하는 시설은 땅 아래에,
+그 위에는 모두가 즐길 수 있는 송도문화마루가 탄생했답니다.
+
+" />
+	<meta property="og:site_name" content="연수문화재단">
+	<meta property="og:url" content="http://www.ysfac.or.kr/user/cultural/events_view.php?sq=424">
+
+	<meta property="og:image" content="http://www.ysfac.or.kr/user/images/opengraph.png" >
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta property="og:image:alt" content="연수문화재단" />
+
+	<title>연수문화재단 - 공연·전시·축제</title>
+
+	<!-- Favicon -->
+	<link rel="shortcut icon" href="http://www.ysfac.or.kr/user/images/favicon.ico" type="image/x-icon" />
+	<link rel="icon" href="http://www.ysfac.or.kr/user/images/favicon.ico" type="image/x-icon" />
+
+	
+<script src="/lib/jquery/jquery.min.js"></script>
+<script src="/lib/jquery/jquery-ui.min.js"></script>
+
+<script src="https://ssl.daumcdn.net/dmaps/map_js_init/postcode.v2.js?autoload=false"></script>
+<script src="/lib/js/script.js"></script>
+<!--[if lt IE 9]> <script src="/lib/js/selectivizr-min.js"></script> <![endif]-->
+<!--[if lt IE 9]> <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script> <![endif]-->
+
+
+<script>
+	$(document).ready(function(){
+		//formList 처리
+		var formList = $("#formList");
+		if ($("#formList").length>0) {
+			copyValueMapToForm(formList, {'sq' : ''});
+		}
+	})
+
+	/* form clear 함수 */
+	$.fn.clearForm = function() {
+/*
+		return this.each(function(){
+			this.reset();
+		});
+*/
+		return this.each(function() {
+	    	var type = this.type
+	    	var tag = this.tagName.toLowerCase()
+	    	var name = $(this).attr("name");
+	        if (tag === 'form'){
+	            return $(':input',this).clearForm();
+	        }
+	        if (type === 'text' || type === 'password' || tag === 'textarea'){
+	            if (name == 'currentPage') {
+	            	this.value = '1';
+	            } else if (name != 'condition') {
+	            	this.value = '';
+	            }
+	        }else if (type === 'checkbox' || type === 'radio'){
+	            this.checked = false;
+	        }else if (tag === 'select'){
+	            this.selectedIndex = 0;
+	        }
+	    });
+	};
+
+	String.prototype.lpad = function(padLength, padString){
+	    var s = this;
+	    while(s.length < padLength)
+	        s = padString + s;
+	    return s;
+	}
+</script>
+	<!-- Css -->
+	<link rel="stylesheet" type="text/css" href="/user/lib/css/fonts.css"/>
+	<link rel="stylesheet" type="text/css" href="/user/lib/css/reset.css"/>
+	<link rel="stylesheet" type="text/css" href="/user/lib/css/jquery-ui.min.css"/>
+	<link rel="stylesheet" type="text/css" href="/user/lib/css/swiper-bundle.min.css"/>
+	<link rel="stylesheet" type="text/css" href="/user/lib/css/magnific-popup.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+	<link rel="stylesheet" type="text/css" href="/user/lib/css/common.css?ver=1797804281"/>
+	<link rel="stylesheet" type="text/css" href="/user/lib/css/style.css?ver=1797804281"/>
+	<link rel="stylesheet" type="text/css" href="/user/lib/css/responsive.css?ver=1797804281"/>
+
+	<!-- Js -->
+	<script src="/user/lib/js/swiper-bundle.min.js"></script>
+	<script src="/user/lib/js/jquery.magnific-popup.min.js"></script>
+	<script src="/user/lib/js/jquery.fitvids.js"></script>
+	<script src="/user/lib/js/script.js?ver=1797804281"></script>
+
+	<script type="application/ld+json">
+		{
+			"@context": "http://schema.org",
+			"@type": "Person",
+			"name": "연수문화재단",
+			"url": "http://ysfac.or.kr",
+			"sameAs": [
+				"https://blog.naver.com/ysfac",
+				"https://www.instagram.com/ysfac.or.kr/",
+				"https://www.facebook.com/ysfac.or.kr/"
+			]
+		}
+	</script>
+</head>
+<body>
+	<div id="skipNavi">
+		<a href="#container">본문 바로가기</a>
+	</div>
+
+	<div id="wrap">
+		<!-- header -->
+		<header id="header">
+			<div class="header_inner inner2">
+				<h1 class="logo"><a href="/user/index.php" class="st_ir">연수문화재단</a></h1>
+				<!-- gnb -->
+				<nav class="gnb">
+					<ul class="gnb_menu">
+											<li>
+							<a href="/user/contents.php?sq=159"><span>사업소개</span></a>
+
+															<ul>
+																																							<li class="">
+											<a href="/user/contents.php?sq=159" target="_self"><span>도시문화정책활성화</span></a>
+																					</li>
+																																							<li class="">
+											<a href="/user/contents.php?sq=160" target="_self"><span>문화예술 생태계 활성화</span></a>
+																					</li>
+																																							<li class="">
+											<a href="/user/contents.php?sq=161" target="_self"><span>일상 속 문화예술 향유</span></a>
+																					</li>
+																	</ul>
+													</li>
+											<li>
+							<a href="/user/contents.php?sq=104"><span>문화시설</span></a>
+
+															<ul>
+																																							<li class="sub_menu">
+											<a href="/user/contents.php?sq=104" target="_self"><span>공간안내</span></a>
+																							<ul class="sub_menu2">
+																											<li>
+															<a href="/user/contents.php?sq=104"><span>진달래 생활문화센터</span></a>
+														</li>
+																											<li>
+															<a href="/user/contents.php?sq=105"><span>507문화벙커 생활문화센터</span></a>
+														</li>
+																											<li>
+															<a href="/user/contents.php?sq=113"><span>아트플러그 연수</span></a>
+														</li>
+																											<li>
+															<a href="/user/contents.php?sq=136"><span>청학문화센터</span></a>
+														</li>
+																											<li>
+															<a href="/user/contents.php?sq=141"><span>구 송도역사</span></a>
+														</li>
+																											<li>
+															<a href="/user/contents.php?sq=158"><span>안골마을 창작플랫폼</span></a>
+														</li>
+																											<li>
+															<a href="/user/contents.php?sq=162"><span>송도문화마루</span></a>
+														</li>
+																									</ul>
+																					</li>
+																																							<li class="sub_menu">
+											<a href="/user/cultural-space/section/cost" target="_self"><span>대관안내</span></a>
+																							<ul class="sub_menu2">
+																											<li>
+															<a href="/user/cultural-space/section/cost"><span>대관안내</span></a>
+														</li>
+																											<li>
+															<a href="/user/cultural-space/section/schedule"><span>대관일정</span></a>
+														</li>
+																											<li>
+															<a href="/user/cultural-space/rental/create"><span>대관신청‧관리</span></a>
+														</li>
+																									</ul>
+																					</li>
+																	</ul>
+													</li>
+											<li>
+							<a href="/user/board/list.php?board_code=announcement"><span>열린마당</span></a>
+
+															<ul>
+																																							<li class="">
+											<a href="/user/board/list.php?board_code=announcement" target="_self"><span>재단소식</span></a>
+																					</li>
+																																							<li class="">
+											<a href="/user/report/list.php" target="_self"><span>언론보도</span></a>
+																					</li>
+																																							<li class="">
+											<a href="/user/board/list.php?board_code=qna" target="_self"><span>고객의 소리</span></a>
+																					</li>
+																																							<li class="">
+											<a href="/user/board/list.php?board_code=other" target="_self"><span>타기관소식</span></a>
+																					</li>
+																																							<li class="">
+											<a href="/user/cultural/iq_culture.php" target="_self"><span>인천시 문화정보</span></a>
+																					</li>
+																	</ul>
+													</li>
+											<li>
+							<a href="/user/board/list.php?board_code=report"><span>정보공유</span></a>
+
+															<ul>
+																																							<li class="">
+											<a href="/user/board/list.php?board_code=report" target="_self"><span>연수문화재단 아카이브</span></a>
+																					</li>
+																																							<li class="sub_menu">
+											<a href="/user/cultural/artist_list.php" target="_self"><span>연수문화예술DB</span></a>
+																							<ul class="sub_menu2">
+																											<li>
+															<a href="/user/cultural/artist_list.php"><span>문화예술인 DB</span></a>
+														</li>
+																											<li>
+															<a href="/user/cultural/group_list.php"><span>문화예술단체 DB</span></a>
+														</li>
+																									</ul>
+																					</li>
+																																							<li class="">
+											<a href="/user/cultural/living_list.php" target="_self"><span>연수생활문화 DB</span></a>
+																					</li>
+																	</ul>
+													</li>
+											<li>
+							<a href="/user/contents.php?sq=23"><span>재단소개</span></a>
+
+															<ul>
+																																							<li class="">
+											<a href="/user/contents.php?sq=23" target="_self"><span>인사말</span></a>
+																					</li>
+																																							<li class="sub_menu">
+											<a href="/user/contents.php?sq=24" target="_self"><span>열린경영</span></a>
+																							<ul class="sub_menu2">
+																											<li>
+															<a href="/user/contents.php?sq=24"><span>연혁</span></a>
+														</li>
+																											<li>
+															<a href="/user/contents.php?sq=46"><span>이사회 명단</span></a>
+														</li>
+																											<li>
+															<a href="/user/board/list.php?board_code=admin_info"><span>조례/정관</span></a>
+														</li>
+																											<li>
+															<a href="/user/contents.php?sq=25"><span>비전 및 목표</span></a>
+														</li>
+																											<li>
+															<a href="/user/contents.php?sq=33"><span>CI</span></a>
+														</li>
+																									</ul>
+																					</li>
+																																							<li class="sub_menu">
+											<a href="/user/contents.php?sq=34" target="_self"><span>조직 및 업무담당</span></a>
+																							<ul class="sub_menu2">
+																											<li>
+															<a href="/user/contents.php?sq=34"><span>조직도</span></a>
+														</li>
+																											<li>
+															<a href="/user/contents.php?sq=35"><span>업무별 담당 안내</span></a>
+														</li>
+																									</ul>
+																					</li>
+																																							<li class="">
+											<a href="/user/contents.php?sq=22" target="_self"><span>오시는길</span></a>
+																					</li>
+																																							<li class="">
+											<a href="/user/board/list.php?board_code=operation" target="_self"><span>경영공시</span></a>
+																					</li>
+																																							<li class="sub_menu">
+											<a href="/user/contents.php?sq=39" target="_self"><span>책임경영</span></a>
+																							<ul class="sub_menu2">
+																											<li>
+															<a href="/user/contents.php?sq=163"><span>책임경영 선언문</span></a>
+														</li>
+																											<li>
+															<a href="/user/board/list.php?board_code=operation&c_code=002004025"><span>책임경영공시</span></a>
+														</li>
+																											<li>
+															<a href="/user/contents.php?sq=40"><span>클린신고센터</span></a>
+														</li>
+																									</ul>
+																					</li>
+																	</ul>
+													</li>
+										</ul>
+				</nav>
+				<!-- //gnb -->
+				<div class="util">
+					<ul class="header_sns">
+						<li>
+							<a href="https://pf.kakao.com/_ximPxes" class="header_sns_link" target="_blank" rel="noopener noreferrer" title="카카오톡">
+								<img src="/user/images/common/icon_sns_kakao_color.svg" alt="카카오톡">
+							</a>
+						</li>
+						<li>
+							<a href="https://www.instagram.com/ysfac.or.kr" class="header_sns_link" target="_blank" rel="noopener noreferrer" title="인스타그램">
+								<img src="/user/images/common/icon_sns_instagram_color.svg" alt="인스타그램">
+							</a>
+						</li>
+						<li>
+							<a href="https://blog.naver.com/ysfac" class="header_sns_link" target="_blank" rel="noopener noreferrer" title="네이버 블로그">
+								<img src="/user/images/common/icon_sns_blog_color.svg" alt="네이버 블로그">
+							</a>
+						</li>
+					</ul>
+					<a href="javascript:;" class="side_btn st_ir" onclick="siteMap('open');">전체메뉴</a>
+					<div class="site_map">
+						<div class="inner">
+							<nav class="site_map_gnb">
+								<ul class="site_map_gnb_menu">
+																	<li>
+										<a href="/user/contents.php?sq=159"><span>사업소개</span></a>
+
+																					<ul>
+																																																			<li class="">
+														<a href="/user/contents.php?sq=159" target="_self"><span>도시문화정책활성화</span></a>
+																											</li>
+																																																			<li class="">
+														<a href="/user/contents.php?sq=160" target="_self"><span>문화예술 생태계 활성화</span></a>
+																											</li>
+																																																			<li class="">
+														<a href="/user/contents.php?sq=161" target="_self"><span>일상 속 문화예술 향유</span></a>
+																											</li>
+																							</ul>
+																			</li>
+																	<li>
+										<a href="/user/contents.php?sq=104"><span>문화시설</span></a>
+
+																					<ul>
+																																																			<li class="sub_menu">
+														<a href="/user/contents.php?sq=104" target="_self"><span>공간안내</span></a>
+																													<ul class="sub_menu2">
+																															<li>
+																	<a href="/user/contents.php?sq=104"><span>진달래 생활문화센터</span></a>
+																</li>
+																															<li>
+																	<a href="/user/contents.php?sq=105"><span>507문화벙커 생활문화센터</span></a>
+																</li>
+																															<li>
+																	<a href="/user/contents.php?sq=113"><span>아트플러그 연수</span></a>
+																</li>
+																															<li>
+																	<a href="/user/contents.php?sq=136"><span>청학문화센터</span></a>
+																</li>
+																															<li>
+																	<a href="/user/contents.php?sq=141"><span>구 송도역사</span></a>
+																</li>
+																															<li>
+																	<a href="/user/contents.php?sq=158"><span>안골마을 창작플랫폼</span></a>
+																</li>
+																															<li>
+																	<a href="/user/contents.php?sq=162"><span>송도문화마루</span></a>
+																</li>
+																														</ul>
+																											</li>
+																																																			<li class="sub_menu">
+														<a href="/user/cultural-space/section/cost" target="_self"><span>대관안내</span></a>
+																													<ul class="sub_menu2">
+																															<li>
+																	<a href="/user/cultural-space/section/cost"><span>대관안내</span></a>
+																</li>
+																															<li>
+																	<a href="/user/cultural-space/section/schedule"><span>대관일정</span></a>
+																</li>
+																															<li>
+																	<a href="/user/cultural-space/rental/create"><span>대관신청‧관리</span></a>
+																</li>
+																														</ul>
+																											</li>
+																							</ul>
+																			</li>
+																	<li>
+										<a href="/user/board/list.php?board_code=announcement"><span>열린마당</span></a>
+
+																					<ul>
+																																																			<li class="">
+														<a href="/user/board/list.php?board_code=announcement" target="_self"><span>재단소식</span></a>
+																											</li>
+																																																			<li class="">
+														<a href="/user/report/list.php" target="_self"><span>언론보도</span></a>
+																											</li>
+																																																			<li class="">
+														<a href="/user/board/list.php?board_code=qna" target="_self"><span>고객의 소리</span></a>
+																											</li>
+																																																			<li class="">
+														<a href="/user/board/list.php?board_code=other" target="_self"><span>타기관소식</span></a>
+																											</li>
+																																																			<li class="">
+														<a href="/user/cultural/iq_culture.php" target="_self"><span>인천시 문화정보</span></a>
+																											</li>
+																							</ul>
+																			</li>
+																	<li>
+										<a href="/user/board/list.php?board_code=report"><span>정보공유</span></a>
+
+																					<ul>
+																																																			<li class="">
+														<a href="/user/board/list.php?board_code=report" target="_self"><span>연수문화재단 아카이브</span></a>
+																											</li>
+																																																			<li class="sub_menu">
+														<a href="/user/cultural/artist_list.php" target="_self"><span>연수문화예술DB</span></a>
+																													<ul class="sub_menu2">
+																															<li>
+																	<a href="/user/cultural/artist_list.php"><span>문화예술인 DB</span></a>
+																</li>
+																															<li>
+																	<a href="/user/cultural/group_list.php"><span>문화예술단체 DB</span></a>
+																</li>
+																														</ul>
+																											</li>
+																																																			<li class="">
+														<a href="/user/cultural/living_list.php" target="_self"><span>연수생활문화 DB</span></a>
+																											</li>
+																							</ul>
+																			</li>
+																	<li>
+										<a href="/user/contents.php?sq=23"><span>재단소개</span></a>
+
+																					<ul>
+																																																			<li class="">
+														<a href="/user/contents.php?sq=23" target="_self"><span>인사말</span></a>
+																											</li>
+																																																			<li class="sub_menu">
+														<a href="/user/contents.php?sq=24" target="_self"><span>열린경영</span></a>
+																													<ul class="sub_menu2">
+																															<li>
+																	<a href="/user/contents.php?sq=24"><span>연혁</span></a>
+																</li>
+																															<li>
+																	<a href="/user/contents.php?sq=46"><span>이사회 명단</span></a>
+																</li>
+																															<li>
+																	<a href="/user/board/list.php?board_code=admin_info"><span>조례/정관</span></a>
+																</li>
+																															<li>
+																	<a href="/user/contents.php?sq=25"><span>비전 및 목표</span></a>
+																</li>
+																															<li>
+																	<a href="/user/contents.php?sq=33"><span>CI</span></a>
+																</li>
+																														</ul>
+																											</li>
+																																																			<li class="sub_menu">
+														<a href="/user/contents.php?sq=34" target="_self"><span>조직 및 업무담당</span></a>
+																													<ul class="sub_menu2">
+																															<li>
+																	<a href="/user/contents.php?sq=34"><span>조직도</span></a>
+																</li>
+																															<li>
+																	<a href="/user/contents.php?sq=35"><span>업무별 담당 안내</span></a>
+																</li>
+																														</ul>
+																											</li>
+																																																			<li class="">
+														<a href="/user/contents.php?sq=22" target="_self"><span>오시는길</span></a>
+																											</li>
+																																																			<li class="">
+														<a href="/user/board/list.php?board_code=operation" target="_self"><span>경영공시</span></a>
+																											</li>
+																																																			<li class="sub_menu">
+														<a href="/user/contents.php?sq=39" target="_self"><span>책임경영</span></a>
+																													<ul class="sub_menu2">
+																															<li>
+																	<a href="/user/contents.php?sq=163"><span>책임경영 선언문</span></a>
+																</li>
+																															<li>
+																	<a href="/user/board/list.php?board_code=operation&c_code=002004025"><span>책임경영공시</span></a>
+																</li>
+																															<li>
+																	<a href="/user/contents.php?sq=40"><span>클린신고센터</span></a>
+																</li>
+																														</ul>
+																											</li>
+																							</ul>
+																			</li>
+																</ul>
+							</nav>
+						</div>
+						<a href="javascript:;" class="site_map_close" onclick="siteMap('close')">전체메뉴 닫기</a>
+					</div>
+				</div>
+			</div>
+		</header>
+		<!-- //header -->
+
+		<!-- container -->
+		<div id="container">
+							<div id="sub">
+			
+<!-- 서브 탑 비주얼 -->
+<div class="sub_top_visual ">
+	<div class="inner">
+		<h2 class="stv_title">공연·전시·축제</h2>
+		<div class="stv_nav">
+			<a href="/user/index.php" class="home st_ir">HOME</a>
+			<div class="nav_select">
+				<button type="button" class="nav_name"><span class="button_fixed">공연·전시·축제</span></button>
+				<ul class="nav_select_list">
+									<li><a href="/user/contents.php?sq=159"><span>사업소개</span></a></li>
+									<li><a href="/user/contents.php?sq=104"><span>문화시설</span></a></li>
+									<li><a href="/user/board/list.php?board_code=announcement"><span>열린마당</span></a></li>
+									<li><a href="/user/board/list.php?board_code=report"><span>정보공유</span></a></li>
+									<li><a href="/user/contents.php?sq=23"><span>재단소개</span></a></li>
+								</ul>
+			</div>
+
+			<div class="nav_select">
+							<button type="button" class="nav_name"><span class="button_fixed"></span></button>
+				<ul class="nav_select_list">
+									</ul>
+			</div>
+					</div>
+	</div>
+</div>
+<!-- //서브 탑 비주얼 -->
+
+<div class="sub_container">
+	<div class="page_cultureDB">
+		<div class="inner">
+			<!-- 상세 -->
+			<div class="st_board_view01">
+				<div class="item">
+					<div class="item_thumb">
+													<img src="events_process.print.php?sq=424" alt="[전시]송도문화마루 개관기념 인터랙티브 미디어아트 전시 <목소리 음악대>">
+																																</div>
+					<div class="item_content">
+						<div class="st_sns_list01 st_sns_share">
+							<button type="button" class="sns_share_trigger" onclick="toggleShareMenu(this);" aria-expanded="false" aria-haspopup="true">공유하기</button>
+							<ul class="sns_share_menu" hidden>
+								<li><button type="button" class="sns_share_item" onclick="shareTo('facebook');">페이스북</button></li>
+								<li><button type="button" class="sns_share_item" onclick="shareTo('naver');">네이버 블로그</button></li>
+								<li><button type="button" class="sns_share_item" onclick="shareTo('copy');">링크 복사</button></li>
+							</ul>
+						</div>
+
+						<input type="hidden" name="sns_title" id="sns_title" value="[전시] 송도문화마루 개관기념 인터랙티브 미디어아트 전시 <목소리 음악대>" />
+						<strong class="item_title">[전시]송도문화마루 개관기념 인터랙티브 미디어아트 전시 &lt;목소리 음악대&gt;</strong>
+												<div class="item_info">
+							<div class="st_dl04">
+								<dl>
+									<dt>행사기간</dt>
+									<dd>
+										<span class="mr05">
+										2026-12-04 ~ 2026-12-27										</span>
+
+										<span class='st_state03 type1'>진행중</span>									</dd>
+								</dl>
+																<dl>
+									<dt>참가비</dt>
+									<dd>무료</dd>
+								</dl>
+								<dl>
+									<dt>장소</dt>
+																		<dd>기타</dd>
+								</dl>
+								<dl>
+									<dt>주최</dt>
+									<dd>재단법인 연수문화재단</dd>
+								</dl>
+																<dl>
+									<dt>문의전화</dt>
+									<dd>032-831-3300</dd>
+								</dl>
+															</div>
+							<div class="item_util">
+																					</div>
+						</div>
+					</div>
+				</div>
+
+								<div class="mb40">
+					<strong class="st_txt04 mb20">상세정보</strong>
+					<div class="st_box01" style="padding:0;">
+						<div class="st_editor"><p><img alt="" src="/upfiles/editor/2026_12/f4b886d5ffde0f02e.jpg" style="height:1000px; width:800px" /></p>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<p><span style="font-size:18px"><strong>송도문화마루 개관기념 인터랙티브 미디어아트 전시</strong></span></p>
+
+<p><span style="font-size:18px"><strong>&lt;목소리 음악대&gt;</strong></span></p>
+
+<p>&nbsp;</p>
+
+<p><span style="font-size:18px">&quot;당신의 목소리로 문화마루를 연주해보세요!&quot;<br />
+<br />
+주민들의 목소리가 모여,<br />
+우리 동네를 깨끗하게 하는 시설은 땅 아래에,<br />
+그 위에는 모두가 즐길 수 있는 송도문화마루가 탄생했답니다.<br />
+<br />
+이제 우리의 목소리로 이 공간을 음악과 예술이 피어나는 곳으로 만들어볼까요?<br />
+당신의 짧은 목소리가 드럼과 베이스, 멜로디가 되어 음악 선율이 되고<br />
+바다 위에 새로운 풍경을 펼칠 거예요.<br />
+<br />
+혼자서, 또 다 같이 흥겹게 즐겨보아요!</span></p>
+
+<p>&nbsp;</p>
+
+<p><span style="font-size:18px">인터랙티브 미디어 아티스트 김연의</span></p>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<p><span style="font-size:18px">■ 송도문화마루</span></p>
+
+<p><span style="font-size:18px">&nbsp; ○ 위치 :&nbsp;인천광역시 연수구 랜드마크로94번길 21(송도동 310-5)</span></p>
+
+<p><span style="font-size:18px">&nbsp; ○ 운영시간</span></p>
+
+<p><span style="font-size:18px">&nbsp; &nbsp; - 평일(화~금) 10:00~21:00</span></p>
+
+<p><span style="font-size:18px">&nbsp; &nbsp; - 주말(토~일) 10:00~18:00</span></p>
+
+<p><span style="font-size:18px">&nbsp; &nbsp; ※ 휴관일 : 매주 월요일, 공휴일 및 대체공휴일</span></p>
+</div>
+					</div>
+				</div>
+				
+				
+				<div class="st_btn_area01">
+					<a href="events_list.php?search=" class="st_btn03">목록</a>
+				</div>
+			</div>
+			<!-- //상세 -->
+		</div>
+	</div>
+</div>
+
+	</div>
+</div>
+<!-- //container -->
+
+
+<!-- footer -->
+<footer id="footer">
+	<div class="ly_footer_banner">
+		<div class="inner">
+			<div class="footer_banner swiper-container">
+				<ul class="swiper-wrapper">
+					<li class="swiper-slide"><a href="https://www.yeonsu.go.kr/main/" target="_blank"><img src="/user/images/footer/logo04.png" alt="연수구청"></a></li>
+					<li class="swiper-slide"><a href="https://www.incheon.go.kr/index" target="_blank"><img src="/user/images/footer/logo01.png" alt="인천광역시청"></a></li>
+					<li class="swiper-slide"><a href="https://www.ifac.or.kr/index.do" target="_blank"><img src="/user/images/footer/logo02.png" alt="인천문화재단"></a></li>
+					<li class="swiper-slide"><a href="https://i-archive.ifac.or.kr/" target="_blank"><img src="/user/images/footer/logo03.png" alt="인천기록담길"></a></li>
+					<li class="swiper-slide"><a href="https://sangsangplatform.or.kr/index.do" target="_blank"><img src="/user/images/footer/logo07.png" alt="인천생활문화온라인플랫폼"></a></li>
+					<li class="swiper-slide"><a href="http://www.yeonsu.or.kr/" target="_blank"><img src="/user/images/footer/logo06.png" alt="연수문화원"></a></li>
+					<!--<li class="swiper-slide"><a href="https://www.incheon.go.kr/wp/index" target="_blank"><img src="/user/images/footer/logo05.png" alt="인천광역시 여성의광장"></a></li>-->
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="ly_footer">
+		<div class="inner">
+			<div class="footer_links">
+					<ul class="info_list">
+						<li><a href="/user/contents.php?sq=128">이메일무단수집거부</a></li>
+						<li><a href="/user/contents.php?sq=130">개인정보처리방침</a></li>
+						<li><a href="/user/contents.php?sq=131">이용약관</a></li>
+						<li><a href="/user/contents.php?sq=22">오시는 길</a></li>
+					</ul>
+			</div>
+			<div class="footer_top">
+				<div class="footer_logo">
+					<img src="/user/images/common/no_img.png" alt="연수문화재단">
+				</div>
+				<div class="footer_info">
+					<div class="foundation_info">
+						<p class="foundation_name">(재)연수문화재단</p>
+						<p class="foundation_reg">고유번호 : 523-82-00362</p>
+						<div class="address_info">
+							<p>본관 : [21906] 인천광역시 연수구 비류대로 299(청학동) 청학문화센터 2층</p>
+						</div>
+						<div class="contact_info">
+							<p>전화번호: 032-822-1000 / 팩스번호: 032-822-2211</p>
+						</div>
+					</div>
+				</div>
+				<div class="footer_family_dropdown">
+					<button type="button" class="family_dropdown_btn" id="familyDropdownBtn">
+						<span>Family Site</span>
+						<span class="dropdown_arrow">▼</span>
+					</button>
+					<ul class="family_dropdown_menu" id="familyDropdownMenu">
+						<li><a href="https://www.yeonsu.go.kr/main/" target="_blank">연수구청</a></li>
+						<li><a href="https://www.incheon.go.kr/index" target="_blank">인천광역시청</a></li>
+						<li><a href="https://www.ifac.or.kr/index.do" target="_blank">인천문화재단</a></li>
+						<li><a href="http://www.yeonsu.or.kr/" target="_blank">연수문화원</a></li>
+					</ul>
+				</div>
+			</div>
+			<div class="footer_bottom">
+				<p class="copyright">COPYRIGHT (C) 2025 YEONSU CULTURE FOUNDATION. All Rights Reserved.</p>
+			</div>
+			<div class="sns_list">
+				<ul>
+					<li><a href="https://www.daangn.com/kr/business-profiles/%EC%97%B0%EC%88%98%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8-42c775fa09b24b70acf37fab0de93673/" class="daangn st_ir" target="_blank">당근마켓</a></li>
+					<li><a href="https://blog.naver.com/ysfac" class="blog st_ir" target="_blank">블로그</a></li>
+					<li><a href="https://www.instagram.com/ysfac.or.kr/" class="instagram st_ir" target="_blank">인스타그램</a></li>
+					<li><a href="https://www.facebook.com/ysfac.or.kr/" class="facebook st_ir" target="_blank">페이스북</a></li>
+					<li><a href="https://www.youtube.com/channel/UCA7VjeRV2Ds-fPN5lN2jcHw" class="youtube st_ir" target="_blank">유튜브</a></li>
+					<li><a href="https://tv.naver.com/ysfac" class="navertv st_ir" target="_blank">네이버TV</a></li>
+					<li><a href="https://pf.kakao.com/_ximPxes" class="kakao st_ir" target="_blank">카카오톡</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+</footer>
+<!-- //footer -->
+</div>
+
+<iframe name="hidden_iframe" id="hidden_iframe" title="숨겨진 프레임" src="about:blank" style="display: none;" ></iframe>
+<script>
+
+function to_top(){
+	$(window).scrollTop(0);
+}
+
+// Family Site 드롭다운
+$(document).ready(function() {
+	var $dropdownBtn = $('#familyDropdownBtn');
+	var $dropdownMenu = $('#familyDropdownMenu');
+	
+	$dropdownBtn.on('click', function(e) {
+		e.stopPropagation();
+		$dropdownMenu.toggleClass('active');
+		$dropdownBtn.toggleClass('active');
+	});
+	
+	$(document).on('click', function(e) {
+		if (!$(e.target).closest('.footer_family_dropdown').length) {
+			$dropdownMenu.removeClass('active');
+			$dropdownBtn.removeClass('active');
+		}
+	});
+	
+});
+</script>
+
+</body>
+</html>

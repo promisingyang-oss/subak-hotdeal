@@ -1,0 +1,962 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+<meta name="naver-site-verification" content="ab859ca4cb8804962e900d27ca623bd4769a655e" />
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.hmoka.org/images/webhome/common/facebook_share.jpg" />
+<meta property="og:url" content="https://www.hmoka.org">
+<meta property="og:title" content="현대어린이책미술관">
+<meta property="og:description" content="국내 최초로 책을 주제로 한 어린이 미술관, 교육, 전시, 소식 홈페이지">
+<meta name="description" content="현대어린이책미술관 홈페이지">
+<title>현대어린이책미술관</title>
+<link rel="shortcut icon" href="/images/webhome/common/favicon.ico" />
+<script type="text/javascript" src="/js/jquery-latest.js"></script>
+<script type="text/javascript" src="/js/webhome/jquery.word-break-keep-all.min.js"></script>
+<script type="text/javascript" src="/js/webhome/jquery.bxslider.js"></script>
+<script type="text/javascript" src="/js/common.js?v=20230328"></script>
+<script type="text/javascript" src="/js/webhome/util.js"></script>
+<script type="text/javascript" src="/js/webhome/jquery.dotdotdot.min.js"></script>
+
+<script src="/js/lib/jquery.form.js"></script>
+<script src="/js/lib/jquery.storageapi.js"></script>
+<script src="/js/lib/jquery.blockUI.js"></script>
+<script src="/js/lib/json.js"></script>
+<script src="/js/lib/scl.js"></script>
+
+<script type="application/ld+json">
+	{
+	 "@context": "http://schema.org",
+	 "@type": "Person",
+	 "name": "현대어린이책미술관",
+	 "url": "https://www.hmoka.org/",
+	 "sameAs": [
+	   "https://www.instagram.com/hmoka3700/",
+	   "https://www.youtube.com/@hmoka3700",
+	   "https://post.naver.com/my.naver?memberNo=33150240"
+	 ]
+	}
+</script>
+
+<script>
+    var ssoLoginId = '';
+    var ssoDevice = "pc";
+</script>
+<script src="/js/webhome/ssoAuth.js"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EHBY4NHVPK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-EHBY4NHVPK');
+</script>
+<!--[if lt IE 9]>
+<script type="text/javascript" src="/js/webhome/html5.js"></script>
+<script type="text/javascript" src="/js/webhome/html5shiv-printshiv.js"></script>
+<![endif]-->
+
+
+<link rel="stylesheet" type="text/css" href="/css/webhome/exhibit.css" />
+
+
+
+<meta property="og:title" content="언-프린티드 아이디어 Un-printed Ideas" /> 
+
+
+
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.hmoka.org/images/webhome/common/facebook_share.jpg" />
+<meta property="og:url" content="https://www.hmoka.org">
+<meta property="og:description" content="국내 최초로 책을 주제로 한 어린이 미술관, 교육, 전시, 소식 홈페이지">
+<meta name="description" content="현대어린이책미술관 홈페이지">
+<script>
+    var domain = 'https://'+document.location.hostname+(location.port ? ':'+location.port: '');
+    function popupLogin(redirect_url) {
+        var url = 'https://www.ehyundai.com/hmoka/login.do';
+        url += "?request_domain=" + domain;
+        if ( redirect_url ) {
+            document.loginFrm.redirect_url.value = redirect_url;
+        }
+        else {
+            document.loginFrm.redirect_url.value = "";
+        }
+        window.open(url, "_PopHMokaLogin", "width=600, height=650, resizable=0, scrollbars=no, status=0, titlebar=0, toolbar=0");
+    }
+
+
+    $(document).ready(function () {
+        sNet.init({'contextPath' : ''});
+        var openLoginYn = fn_xss('');
+        var custNo = fn_xss('');
+
+        if ( "Y" == openLoginYn && custNo == "" ) {
+            popupLogin("");
+        }
+    });
+
+    function userLogout(){
+        var logoutMcustNo = fn_xss('');
+        if(logoutMcustNo == null || logoutMcustNo == ''){
+            location.href='/member/auth/logout.do';
+        }else{
+            setDscdToknJSONP(setDscdToknNext);
+        }
+
+    }
+</script>
+</head>
+<!--[if IE 7]><body id="ms" class="ie7"><![endif]-->
+<!--[if IE 8]><body id="ms" class="ie8"><![endif]-->
+<!--[if IE 9]><body id="ms" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<body>
+<!--<![endif]-->
+<div id="skip">
+    <a href="#content">본문 바로가기</a>
+</div>
+
+
+
+
+<div id="wrap">
+    <!-- header -->
+    <header id="header">
+        <h1><a href="/"><span>MOKA</span> <span>현대어린이책미술관</span></a></h1>
+        <!-- user-support -->
+        <nav id="user-support" class="user-support">
+            <!-- 2021-03-22 추가 : S -->
+            <a href="https://hi.thehyundai.com/search?q=%ED%98%84%EB%8C%80%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%B1%85%EB%AF%B8%EC%88%A0%EA%B4%80&tab=product&disPlaySize=36"  target="_blank" class="shop-link">MOKA SHOP</a>
+            <!-- 2021-03-22 추가 : E -->
+            <h1>사용자 지원</h1>
+            <ul>
+            
+            
+            <li><a href="javascript:popupLogin();">로그인</a></li>
+            <li><a href="https://www.ehyundai.com/newPortal/member/HD/joinFront.do" target="_blank" >회원가입</a></li> <!--링크수정 2016.02.15 최원락 -->
+            
+            
+            
+
+            <li><a href="/mymoka/main.do">나의MOKA</a></li><!-- submain --><!-- 단체전시관람예약 --><!-- 학교연계예약 --><!-- 교육신청내역 -->
+
+            <li><a href="/en/main/index.do">한 / EN</a></li>
+            </ul>
+        </nav>
+        <!-- //user-support -->
+
+        <!-- global navigation -->
+        <nav id="gnb" class="gnb">
+            <h1>MOKA 현대어린이책미술관 목차</h1>
+            <ul>
+            <li class="item-01">
+                <a href="/visit/whatson/index.do?st_cd=480">관람</a>
+                <ul>
+                <li ><a href="/visit/whatson/index.do?st_cd=480">MOKA 알림장</a></li>
+                <li ><a href="/visit/calendar/index.do?st_cd=480">캘린더</a></li>
+                <li ><a href="/visit/information/main.do?st_cd=480">관람안내</a></li>
+                <li ><a href="/visit/directions/main.do?st_cd=480">오시는길</a></li>
+                <li ><a href="/visit/faq/index.do?st_cd=480">FAQ</a></li>
+                </ul>
+            </li>
+            <li class="item-02 active">
+                <a href="#" onclick="goExhibitionList('current',480);">전시</a>
+                <ul>
+                <li class="active"><a href="#" onclick="goExhibitionList('current','480');">현재전시</a></li>
+                <li ><a href="#" onclick="goExhibitionList('upcomming','480');">예정전시</a></li>
+                <li ><a href="#" onclick="goExhibitionList('past','480');">과거전시</a></li>
+                </ul>
+            </li>
+            <li class="item-03">
+                <a href="/news/notice/index.do?st_cd=480">소식</a>
+                <ul>
+                <li ><a href="/news/notice/index.do?st_cd=480">공지사항</a></li>
+                <li ><a href="/news/events/index.do?st_cd=480">이벤트</a></li>
+                <li ><a href="/news/newsletter/index.do?st_cd=480">뉴스레터</a></li>
+                <li ><a href="/news/openroom/index.do?st_cd=480">열린서재의 편지</a></li>
+                </ul>
+            </li>
+            <li class="item-04">
+                <a href="/aboutus/welcome/main.do?st_cd=480">소개</a>
+                <ul>
+                <li ><a href="/aboutus/welcome/main.do?st_cd=480">인사말</a></li>
+                <li ><a href="/aboutus/vision/main.do?st_cd=480">비전&amp;미션</a></li>
+                <li ><a href="/aboutus/architecture/main.do?st_cd=480">공간</a></li>
+                <li ><a href="/aboutus/mi/main.do?st_cd=480">MI</a></li>
+                
+                <li ><a href="/aboutus/awards/main.do">어워드</a></li> <!-- 2023-03-24 수정 -->
+                </ul>
+            </li>
+            <li class="item-05">
+                
+                <a href="/programs/exhibition/list.do?st_cd=480">교육</a>
+                <ul>
+                <li ><a href="/programs/exhibition/list.do?st_cd=480">전시연계</a></li>
+                <li ><a href="/programs/theme1/list.do?st_cd=480">MOKA 테마 1</a></li>
+                <li ><a href="/programs/theme2/list.do?st_cd=480">MOKA 테마 2</a></li>
+                <li ><a href="/programs/theme3/list.do?st_cd=480">MOKA 테마 3</a></li>
+                <li ><a href="/programs/theme5/glist.do?st_cd=480">단체</a></li>
+                <li ><a href="/programs/grouppay/list.do?st_cd=480">온라인</a></li>
+                
+                
+                
+                </ul>
+            </li>
+            <li class="item-06">
+                <a href="/diary/artists/index.do?st_cd=480">다이어리</a>
+                <ul>
+                <li ><a href="/diary/artists/index.do?st_cd=480">작가</a></li>
+                <li ><a href="/diary/artworks/index.do?st_cd=480">작품</a></li>
+                <li ><a href="/diary/family/index.do?st_cd=480">가족</a></li>
+                <li ><a href="/diary/albums/index.do?st_cd=480">앨범</a></li>
+                </ul>
+            </li>
+
+
+            <li class="item-07 theme-font-secondary">
+                <a style="font-weight:700;" href="#">MOKA 가든</a>
+                <ul>
+                <li><a href="/visit/information/main.do?st_cd=780">관람</a></li>
+                <li><a href="/news/notice/index.do?st_cd=780">소식</a></li>
+                <li><a href="#" onclick="goExhibitionList('current',780);">MOKA 가든 즐기기</a></li>
+                <li><a href="/programs/theme2/list.do?st_cd=780">교육</a></li>
+                <li><a href="/aboutus/vision/main.do?st_cd=780">소개</a></li>
+                </ul>
+            </li>
+
+            </ul>
+        </nav>
+        <!-- //global navigation -->
+    </header>
+    <!-- //header -->
+    <hr />
+
+    <!-- container -->
+    <section id="container">
+    
+        <h1>전시</h1>
+        <!-- local navigation -->
+        <nav class="lnb">
+            <h1>전시 목차</h1>
+            <ul>
+            <li class="active"><a href="#" onclick="goExhibitionList('current',480);">현재전시</a></li>
+            <li ><a href="#" onclick="goExhibitionList('upcomming',480);">예정전시</a></li>
+            <li ><a href="#" onclick="goExhibitionList('past',480);">과거전시</a></li>
+            </ul>
+        </nav>
+    
+    <!-- 2020-08-12 변경 : E -->
+        <!-- //local navigation -->
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+<html id="faqNamyangju" lang="ko">
+
+<script type="text/javascript">
+
+	//step1
+
+	function goReservOrgStep1(seq){
+
+		document.location.href = "/exhibitions/reserv/orgstep1.do?pageType=current&seq=" + seq;
+
+	}
+
+	function getSearchParams(k){
+
+		var p={};
+
+		location.search.replace(/[?&]+([^=&]+)=([^&]*)/gi,function(s,k,v){p[k]=v})
+
+		return k?p[k]:p;
+
+
+
+	}
+
+
+
+	function getUrlVars() {
+
+		var vars = {};
+
+		var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi,
+
+				function(m,key,value) {
+
+					vars[key] = value;
+
+				});
+
+		return vars;
+
+
+
+	}
+
+
+
+	$(document).ready(function() {
+		const stCd = "480";
+		if(seq =='65' || seq =='67' || seq == '72' || seq == '76' || seq == '84' || seq == '115' || seq == '130' || seq == '138' || seq == '147' || seq == '154' || seq == '159' || seq == '165' || seq == '168' || seq == '172' || seq == '177' || seq=='180' || seq == '181' || seq == '185'){/* 2025-02-20 수정 */
+
+			// MOKA VR Tour
+			/* 20191125 HEES VR 투어 SEQ - URL 연결해서 넣기*/
+			$(".post-read-vr").append('<h1>MOKA VR Tour</h1>');
+
+			if(seq=='65'){
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-e goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=113&page=1"><span>오디오 VR Tour</span></a>'); /* 2020-11-03 추가 */
+			}
+			else if(seq=='67'){
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-e goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=113&page=1"><span>오디오 VR Tour</span></a>'); /* 2020-11-03 추가 */
+			}
+			else if(seq=='72') { /* 보따리바캉스 */
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=123&page=5"><span>MOKA VR Tour</span></a>');
+			}
+			else if(seq=='76') { /* 남양주 노래하는 새들 2021-05-26  추가 */
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=125&page=1"><span>전시 VR Tour</span></a>');
+			}
+			else if(seq=='84') { /* MOKA PALETTE 2021-11-24  추가 */
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=135&page=1"><span>MOKA VR Tour</span></a>');
+			}
+			else if(seq=='115') { /* 실타래로 그린 이야기 */
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=146&page=1"><span>MOKA VR Tour</span></a>');
+			}
+			else if(seq=='130') { /* 제주도 돌땡이와 갈치 */
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=150&page=1"><span>MOKA VR Tour</span></a>');
+			}
+			else if(seq=='138') { /* MOKA ART Collection */
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=159&page=2"><span>MOKA VR Tour</span></a>');
+			}
+			else if(seq=='147') { /* 16분의 1 */
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=165&page=1"><span>MOKA VR Tour</span></a>');
+			}
+			else if(seq=='154') { /* 나는 알고 있습니다 */
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=167&page=1"><span>MOKA VR Tour</span></a>');
+			}
+			else if(seq=='159') { /* 체코의 어린이 책 */
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=172&page=1"><span>MOKA VR Tour</span></a>');
+			}
+			else if(seq=='165') { /* 체코의 어린이 책 */
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=175&page=1"><span>MOKA VR Tour</span></a>');
+			}
+			else if(seq=='168') { /*MOKA 북아트 컬렉션*/
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=182&page=1"><span>MOKA VR Tour</span></a>');
+			}
+			else if(seq=='172') { /*MOKA 북아트 컬렉션*/
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=184&page=1"><span>MOKA VR Tour</span></a>');
+			}
+			else if(seq=='177') { /*See You Again*/
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=185&page=1"><span>MOKA VR Tour</span></a>');
+			}
+			else if(seq == '180') { /*빨간사과*/
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=187&page=1"><span>MOKA VR Tour</span></a>');
+			}
+			else if(seq == '181') { /*봉주르 팝업*/
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=188&page=1"><span>MOKA VR Tour</span></a>');
+			}
+			else if(seq == '185') { /*내일도 만나*/
+				$(".post-read-vr").append('<a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?st_cd=480&seq=190&adminFlg=Y"><span>MOKA VR Tour</span></a>');
+			}
+
+			// 전시 연계 영상
+			if(stCd == '780' && seq == '95') {/*2021년 드로잉 프로젝트 */
+				$(".post-read-vr2").append('<a class="btn theme-a xx-large state-c goto" href="https://www.youtube.com/watch?v=Tb1tgAGFGWI"><span>드로잉 프로젝트 감상</span></a>');
+			}
+			if(stCd == '780' && seq == '96') {/*하이메 아욘과 함께하는 드로잉 프로젝트*/
+				$(".post-read-vr2").append('<a class="btn theme-a xx-large state-c goto" href="https://www.youtube.com/watch?v=i10qNCD0kz0"><span>드로잉 프로젝트 감상</span></a>');
+			}
+
+		}
+
+	});
+
+</script>
+
+<!-- content -->
+
+<section id="content" class="exhibition-detail">
+
+	<!-- content-header -->
+
+	<div class="content-header">
+
+		<h1>
+
+			
+
+				
+
+					현재전시
+
+				
+				
+				
+
+				
+
+			
+
+			상세
+
+		</h1>
+
+	</div>
+
+	<!-- //content-header -->
+
+
+
+	<!-- content-primary -->
+
+	<div class="content-primary">
+
+		<!-- post-read-panel -->
+
+		<div class="post-read-panel theme-a">
+
+					<span class="post-addon">
+
+						<a class="btn share bui-toggle-direct" href="#provider"><span>공유</span></a>
+
+						<button class="btn print" type="button" onclick="window.print();"><span>인쇄</span></button>
+
+						<span class="provider" id="provider">
+
+							<a class="btn facebook" href="#" onclick='goShareSns("fb","언-프린티드 아이디어 Un-printed Ideas");'><span>facebook</span></a>
+
+									<a class="btn twitter" href="#" onclick='goShareSns("tw","언-프린티드 아이디어 Un-printed Ideas");'><span>twitter</span></a>
+
+							<a class="btn url" href="#" onclick="goUrlCopy();"><span>URL</span></a>
+
+						</span>
+
+					</span>
+
+			<span class="post-direction">
+
+						<a class="btn prev" href="#" onclick="goView('480', 'prev','0','');"><span>이전</span></a>
+
+						<a class="btn next" href="#" onclick="goView('480', 'next','0','');"><span>다음</span></a>
+
+						<a class="btn list" href="#" onclick="goList('480', '', '', '221');"><span>목록</span></a>
+
+					</span>
+
+		</div>
+
+		<!-- //post-read-panel -->
+
+
+
+		<!-- post-read -->
+
+		<article class="post-read theme-a">
+
+			<!-- post-head -->
+
+			<header class="post-read-head">
+
+				<h1 class="title">언-프린티드 아이디어 Un-printed Ideas</h1>
+
+				<div class="meta-data">
+
+							<span class="date">
+
+						2026.11.20(금)
+						 ~
+						2027.02.28(일)
+							</span>
+
+					<span class="state">
+
+								
+
+									
+
+										<img class="data-state" src="/images/webhome/common/ico_post_xxlarge_now.png" alt="NOW" />
+
+									
+									
+									
+
+									
+
+								
+
+							</span>
+
+				</div>
+
+			</header>
+
+			<!-- //post-head -->
+
+
+
+			<!-- post-read-figure -->
+
+			<section class="post-read-figure">
+
+				<h1>주요작품</h1>
+
+				<ul class="photo-work">
+
+					
+
+						<li><img src="/attachfiles/childmuseum/exhibition/b832d2af-e402-44b6-92d8-223f5b77b8ec.png" alt="언-프린티드 아이디어 Un-printed Ideas" /></li>
+
+					
+
+					
+
+					
+
+					
+
+					
+
+				</ul>
+
+			</section>
+
+			<!-- //post-read-figure -->
+
+
+
+			<!-- post-read-primary-->
+
+			<div class="post-read-primary">
+
+				
+
+					<section class="post-read-intro">
+
+						
+
+							<h1>언-프린티드 아이디어 Un-printed Ideas</h1>
+
+						
+
+						<p>《언-프린티드 아이디어 Un-printed Ideas》는 아직 세상에 출간되지 않은 작품에 새로운 가능성을 열어주는 현대어린이책미술관 MOKA의 대표적인 작가 지원 프로젝트입니다. 2017년 첫 전시를 시작으로 2024년 4회까지 총 47명의 작가와 함께하였고, 2026년에는 여섯 명의 작가와 함께 다섯 번째 《언-프린티드 아이디어》를 선보입니다.<br /> <br />전시에서 오랫동안 작가의 서랍 속에 잠들어 있던 이야기들이 전시 공간 안에서 새로운 모습으로 펼쳐집니다. 작품의 시작이 된 아이디어부터 작업 과정, 원화와 스케치, 그리고 더미북을 만나볼 수 있습니다. 관람객은 각 작가의 작품 세계가 구현된 전시 공간을 거닐며 작품 속 이야기를 경험하고, 다양한 전시 활동을 통해 작품을 더욱 깊이 이해하게 됩니다.<br /> <br />《언-프린티드 아이디어 Un-printed Ideas》는 전시를 마친 후, 작가지원으로 연결됩니다. 전시의 마지막 공간에서 관람객은 가장 책으로 만나고 싶은 작품을 선택하여, 응원의 메시지와 함께 투표할 수 있습니다. 전시 기간 동안 진행되는 관람객 투표를 통해 가장 큰 공감과 호응을 얻은 작가 2인은 추후 그림책 출판을 지원받게 됩니다.<br /> <br />《언-프린티드 아이디어》는 미발표 작품을 소개하는 전시를 넘어, 작가와 미술관, 그리고 관람객이 함께 만들어가는 과정입니다. 아직 세상에 나오지 않은 이야기들이 관람객과 만나 새로운 가능성으로 이어지는 순간, 그 특별한 여정에 함께해 주시기 바랍니다.<br /><br />● 더미북: 작가가 만든 가제본 책</p>
+
+					</section>
+
+				
+
+				
+
+				
+
+				
+
+					<section class="post-read-notice">
+
+						<h1>안내사항</h1>
+
+						<p>* 개인 관람은 온라인 예약이 불가하며 현장 결제만 가능합니다.<br />* 단체 관람은 온라인에서 예약 후 현장결제 가능합니다.<br />* 자세한 문의는 031-5170-3700으로 문의 바랍니다.</p>
+
+					</section>
+
+				
+
+			</div>
+
+			<!-- //post-read-primary-->
+
+
+
+			<!-- post-read-secondary-->
+
+			<div class="post-read-secondary">
+
+				<section class="post-read-info">
+
+					<h1>전시관람</h1>
+
+					
+
+						
+
+							
+							
+
+								<div class="button-area">
+									
+										
+											
+												
+												
+													<a class="btn theme-a xx-large state-d goto" href="/programs/theme5/glist.do?st_cd=480"><span>단체안내</span></a>
+												
+											
+										
+
+									
+								</div>
+
+							
+							
+
+							
+
+
+
+
+							
+
+						
+
+
+
+					
+
+
+
+
+
+
+
+					<ul>
+
+						<li class="label venue" title="장소">전시실 1, 2</li>
+
+						
+							
+							
+								<li class="label time" title="시간">10:00 - 19:00</li>
+							
+						
+
+						<li class="label age" title="연령">전체 관람</li>
+
+						<!--영역앞에 빈칸이 생겨 한줄로 처리-->
+
+						<li class="label fee" title="가격">6,000원</li>
+
+					</ul>
+
+				</section>
+
+				<!--
+						
+
+							<section class="post-read-education">
+
+								<h1>전시연계 교육</h1>
+
+								<a class="btn theme-a xx-large state-d goto" href="/programs/exhibition/list.do?st_cd=480"><span>전시연계교육</span></a>
+
+							</section>
+
+						
+						-->
+
+				
+
+					<!-- 2023-03-28 수정 [S] -->
+					
+						
+						
+						
+						
+							
+								<section class="post-read-education">
+
+									<h1>전시연계 교육</h1>
+
+									<a class="btn theme-a xx-large state-d goto" href="/programs/exhibition/list.do?st_cd=480"><span>전시연계교육</span></a>
+
+								</section>
+							
+						
+					
+					<!-- 2023-03-28 수정 [E] -->
+					<!-- 2021-04-13 추가 : S-->
+					
+						
+
+						
+							<section class="post-read-education">
+							</section>
+						
+						
+
+					
+					<!-- 2021-04-13 추가 : E-->
+
+				
+
+				
+				<section class="post-read-vr">
+					
+					
+					
+					
+					<!-- 2019-10-30 주석 : S
+                    20191125 HEES 이거 사용하면 모든 영상에 한개 링크밖에 안됨
+                    <h1>MOKA VR Tour</h1>
+                    <a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?seq=93&page=1"><span>MOKA VR Tour</span></a>
+                     2019-10-30 주석 : E -->
+				</section>
+				<section class="post-read-vr2">
+					<!-- 2019-10-30 주석 : S
+                    20191125 HEES 이거 사용하면 모든 영상에 한개 링크밖에 안됨
+                    <a class="btn theme-a xx-large state-c goto" href="https://www.hmoka.org/diary/albums/view.do?seq=95&page=1"><span>전시 연계 영상</span></a>
+                     2019-10-30 주석 : E -->
+				</section>
+			</div>
+
+			<!-- //post-read-secondary-->
+
+		</article>
+
+	</div>
+
+	<!-- //content-primary -->
+
+</section>
+
+
+
+<script type="text/javascript">
+
+	if( $(".photo-work li").length <= 1 ){
+
+		var slider = $('.photo-work').bxSlider({
+
+			pager: false,
+
+			controls: false,
+
+			mode: 'horizontal',
+
+			speed: 200
+
+		});
+
+	}else{
+
+		var slider = $('.photo-work').bxSlider({
+
+			mode: 'horizontal',
+
+			speed: 200
+
+		});
+
+	}
+
+	//다음글 이전글
+
+	function goView(st_cd, type, seq, orgPageType){
+
+		if(seq!= '' && seq!= '0'){
+
+			window.document.location = "/exhibitions/current/view.do?st_cd=" + st_cd + "&seq=" + seq + "&orgPageType=" + orgPageType;
+
+		}else{
+
+			if(type == "prev"){
+
+				alert("게시물이 없습니다.");
+
+			}else if(type == "next"){
+
+				alert("게시물이 없습니다.");
+
+			}
+
+		}
+
+	}
+
+	// 목록
+
+	function goList(st_cd, searchName, curPage, seq) {
+
+
+
+		var actionUrl = "/exhibitions/current/list.do?st_cd=" + st_cd + "#" + curPage;
+
+
+
+
+		if(typeof(seq) != "undefined")	actionUrl += "-post" + seq;
+
+		else							actionUrl += "-post";
+
+
+
+
+
+		var formData = "<form name=\"postView\" method=\"post\" action=\"" + actionUrl + "\">";
+
+
+
+		formData += "<input type=\"hidden\" name=\"page\" value=\"" + curPage + "\" >";
+
+		formData += "<input type=\"hidden\" name=\"searchName\" value=\"" + searchName + "\" >";
+
+
+
+		formData += "</form>";
+
+
+
+//				console.log(formData);
+
+
+
+		$(formData).appendTo('body').submit();
+
+	}
+
+
+
+</script>
+</html>
+
+        
+        <!-- 2021-03-22 추가 : S   -->
+        
+        <!-- 2021-03-22 추가 : E -->
+
+        <!-- goto-top -->
+        <div id="gotoTop" class="goto-top"><a class="btn" href="#header"><span>TOP</span></a></div>
+        <!-- //goto-top -->
+
+    </section>
+    <!-- //container -->
+    <hr />
+
+    <!-- footer -->
+    
+	
+	<footer id="footer">
+		<!-- information -->
+		<div class="information">
+			<h2>미술관 정보</h2>
+			<ul>
+			<li>주식회사 현대백화점 판교점   대표이사 정지영 외 1인</li>
+			<li>사업자등록번호  726-85-00088</li>
+			<li>통신판매업신고  제 2015-경기성남-1221호</li>
+			</ul>
+			<div class="panel">
+				<a class="btn theme-a x-small state-a" target="_blank" href="http://www.ehyundai.com/newPortal/member/HD/HD004000_M.do"><span>이용약관</span></a>
+				<a class="btn theme-a x-small state-a" target="_blank" href="http://www.ehyundai.com/newPortal/member/HD/HD005000_M.do"><span style="color: red; font-weight:bold; ">개인정보처리방침</span></a>
+			</div>
+		</div>
+		<!-- //information -->
+		<!-- contact-us -->
+		<div class="contact-us">
+			<h2>미술관 문의</h2>
+			<p><span>경기도 성남시 분당구 판교역로 146번길 20,</span> <span>현대백화점 판교점 Office H, 5F</span> <a href="mailto:info@hmoka.org">info@hmoka.org</a></p>
+			<div class="panel">
+				<span class="combobox theme-a x-small">
+					<strong class="option-selected">패밀리사이트</strong>
+					<span class="option-list">
+					<span class="option-list-item"><a target="_blank" href="http://www.ehyundai.com/">(주)현대백화점</a></span>
+					<span class="option-list-item"><a target="_blank" href="http://www.ehyundai.com/newPortal/csr/">현대백화점 사회공헌</a></span>
+					</span>
+				</span>
+				<!-- 2020-07-31 : S -->
+				<div class="sns__list">
+					<ul>
+						<li><a href="https://www.instagram.com/hmoka3700" target="_blank"><img src="/images/webhome/common/ico_sns_insta.png" alt="INSTAGRAM" /></a></li>
+						<li><a href="https://blog.naver.com/hmoka3700" target="_blank"><img src="/images/webhome/common/ico_sns_naver.png" alt="NAVER POST" /></a></li>
+						<li><a href="https://www.youtube.com/channel/UCDIpOmAfc_-yf5QE002RBSw" target="_blank"><img src="/images/webhome/common/ico_sns_youtube.png" alt="YOUTUBE" /></a></li>
+						<li><a href="mailto:info@hmoka.org" target="_blank"><img src="/images/webhome/common/ico_sns_email.png" alt="E-MAIL" /></a></li>
+					</ul>
+				</div>
+				<!-- 2020-07-31 : E -->
+			</div>
+		</div>
+		<!-- //contact-us -->
+		<!-- sns -->
+		<div class="sns">
+			<h2>SNS</h2>
+			<a target="_blank" href="https://www.facebook.com/hmoka2015" class="btn facebook"><span>facebook</span></a>
+		</div>
+		<!-- //sns -->
+		<small class="copyright">&copy; 현대어린이책미술관</small>
+	</footer>
+    <!-- //footer -->
+
+    <!-- 2023-02-24_2 [S] -->
+        <!-- 2023-02-03 영문 리뉴얼 [S] -->
+        <!-- social banner [S] -->
+        <button type="button" onclick="openSocialLayer();" class="social_banner"><span>social</span></button> <!-- 2023-02-28 영문 리뉴얼 -->
+        <!-- social banner [E] -->
+        <!-- social banner popup [S] -->
+        <div class="social layer_dimd">
+            <div class="layer_contents">
+                <h4><img src="/images/webhome/common/sns_title.png" alt="Videos and music of MOKA" /></h4>
+                <div class="layer_link_wrap">
+                    <a href="https://www.youtube.com/@hmoka3700"  target="_blank"><img src="/images/webhome/common/sns_txt01.png" alt="미술관의 영상과 음악" /></a>
+                    <a href="https://www.instagram.com/hmoka3700/"  target="_blank"><img src="/images/webhome/common/sns_txt02.png" alt="MOKA의 소식" /></a>
+                    <a href="https://blog.naver.com/hmoka3700"  target="_blank"><img src="/images/webhome/common/sns_txt03.png" alt="MOKA의 소식" /></a>
+                    <!--<a href="https://www.kuntra.world"  target="_blank"><img src="/images/webhome/common/sns_txt04.png" alt="MOKA 메타버스" /></a>-->
+                    <!--<a href="https://www.spatial.io/s/MOKA-ARTROOM-638460762c816c0001bf2482?share=7328469175120662422" target="_blank"><img src="/images/webhome/common/sns_txt05.png" alt="가상공간 전시실 MOKA ARTROOM" /></a>-->
+                    <a href="https://hmoka-vacance.org/?lang=ko" target="_blank"><img src="/images/webhome/common/sns_txt06.png" alt="#보따리바캉스 온라인 전시" /></a>
+                </div>
+            </div>
+            <button data-target="enlarge" class="btn theme-i large close"><span>닫기</span></button>
+        </div>
+        <!-- social banner popup [E] -->
+
+        <script>
+            function openSocialLayer() {
+                $(".layer_dimd.social").addClass("active");
+                $(".layer_dimd.social").find(".layer_contents").addClass("active");
+            };
+
+            $(".layer_dimd.social").find(".close").click(function(){
+                $(".layer_dimd.social").removeClass("active");
+                $(".layer_contents").removeClass("active");
+            });
+        </script>
+        <!-- 2023-02-03 영문 리뉴얼 [E] -->
+        <!-- 2023-02-24_2 [E] -->
+
+    <div id="dimmed" class="dimmed"></div>
+    <div id="indicator" class="indicator"><img src="/images/webhome/common/indicator.gif" alt="INDICATOR" /></div>
+
+    <form id="loginFrm" name="loginFrm" method="post" action='/member/auth/loginProcess.do'>
+        <input type="hidden" id="auth_token" name="auth_token" />
+        <input type="hidden" id="redirect_url" name="redirect_url" />
+        <input type="hidden" id="ssoLoginYn" name="ssoLoginYn"/>
+        <input type="hidden" id="mcustNo" name="mcustNo"/>
+        <input type="hidden" id="hpointUserGbcd" name="hpointUserGbcd"/>
+    </form>
+</div>
+
+<script type="text/javascript" src="/js/webhome/ui-base.js"></script>
+</body>
+</html>
