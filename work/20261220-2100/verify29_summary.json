@@ -1,0 +1,22 @@
+{
+ "new-20261220-a8": {
+  "source": "29CM",
+  "imp": "chrome110",
+  "price": "31,250원",
+  "strike": [
+   "47,000원"
+  ],
+  "soldout": false,
+  "len": 568179
+ },
+ "new-20261220-a9": {
+  "source": "29CM",
+  "imp": "chrome110",
+  "price": "24,900원",
+  "strike": [
+   "34,000원"
+  ],
+  "soldout": false,
+  "len": 527444
+ }
+}
