@@ -1,0 +1,72 @@
+{
+ "new-20261220-a1": {
+  "source": "29CM",
+  "imp": "chrome110",
+  "price": "8,400원",
+  "strike": [
+   "35,000원"
+  ],
+  "soldout": false,
+  "len": 595038
+ },
+ "new-20261220-a2": {
+  "source": "29CM",
+  "imp": "chrome110",
+  "price": "65,000원",
+  "strike": [
+   "159,000원"
+  ],
+  "soldout": false,
+  "len": 505989
+ },
+ "new-20261220-a3": {
+  "source": "29CM",
+  "imp": "chrome110",
+  "price": "33,900원",
+  "strike": [
+   "77,800원"
+  ],
+  "soldout": false,
+  "len": 569747
+ },
+ "new-20261220-a4": {
+  "source": "29CM",
+  "imp": "chrome110",
+  "price": "39,870원",
+  "strike": [
+   "79,000원"
+  ],
+  "soldout": false,
+  "len": 521342
+ },
+ "new-20261220-a5": {
+  "source": "29CM",
+  "imp": "chrome110",
+  "price": "55,590원",
+  "strike": [
+   "109,000원"
+  ],
+  "soldout": true,
+  "len": 529016
+ },
+ "new-20261220-a6": {
+  "source": "29CM",
+  "imp": "chrome110",
+  "price": "21,680원",
+  "strike": [
+   "39,800원"
+  ],
+  "soldout": false,
+  "len": 563361
+ },
+ "new-20261220-a7": {
+  "source": "29CM",
+  "imp": "chrome110",
+  "price": "12,900원",
+  "strike": [
+   "23,000원"
+  ],
+  "soldout": true,
+  "len": 525951
+ }
+}
