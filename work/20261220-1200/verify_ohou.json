@@ -1,0 +1,123 @@
+{
+ "new-20261219-3": {
+  "status": 200,
+  "price": "8900",
+  "reg": "14900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "14288",
+  "rate": null,
+  "sold_word": false
+ },
+ "new-20261219-4": {
+  "status": 200,
+  "price": "123440",
+  "reg": "174000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "100",
+  "rate": null,
+  "sold_word": false
+ },
+ "new-20261219-1": {
+  "status": 200,
+  "price": "37900",
+  "reg": "76000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "174",
+  "rate": null,
+  "sold_word": false
+ },
+ "new-20261219-2": {
+  "status": 200,
+  "price": "63500",
+  "reg": "89000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "1512",
+  "rate": null,
+  "sold_word": false
+ },
+ "new-20261218-7": {
+  "status": 200,
+  "price": "8900",
+  "reg": "28800",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "12035",
+  "rate": null,
+  "sold_word": false
+ },
+ "new-20261218-8": {
+  "status": 200,
+  "price": "34900",
+  "reg": "79200",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "508",
+  "rate": null,
+  "sold_word": false
+ },
+ "new-20261218-1": {
+  "status": 200,
+  "price": "17900",
+  "reg": "26900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "32",
+  "rate": null,
+  "sold_word": false
+ },
+ "new-20261217-c7": {
+  "status": 200,
+  "price": "14900",
+  "reg": "30900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "205",
+  "rate": null,
+  "sold_word": false
+ },
+ "new-20261217-c4": {
+  "status": 200,
+  "price": "22500",
+  "reg": "44000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "45",
+  "rate": null,
+  "sold_word": false
+ },
+ "new-20261217-c5": {
+  "status": 200,
+  "price": "9900",
+  "reg": "27900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "5809",
+  "rate": null,
+  "sold_word": false
+ },
+ "new-20261217-c6": {
+  "status": 200,
+  "price": "17900",
+  "reg": "25700",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "0",
+  "rate": null,
+  "sold_word": false
+ }
+}
