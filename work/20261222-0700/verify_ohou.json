@@ -1,0 +1,362 @@
+{
+ "new-20261221-7": {
+  "status": 200,
+  "price": "24900",
+  "reg": "34900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "5",
+  "rate": null
+ },
+ "new-20261221-3": {
+  "status": 200,
+  "price": "23900",
+  "reg": "45000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "3",
+  "rate": null
+ },
+ "new-20261220-a12": {
+  "status": 200,
+  "price": "9900",
+  "reg": "18900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "176",
+  "rate": null
+ },
+ "new-20261220-a13": {
+  "status": 200,
+  "price": "15900",
+  "reg": "27900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "334",
+  "rate": null
+ },
+ "new-20261221-11": {
+  "status": 200,
+  "price": "12800",
+  "reg": "25600",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "1",
+  "rate": null
+ },
+ "new-20261220-a15": {
+  "status": 200,
+  "price": "19800",
+  "reg": "34000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "37",
+  "rate": null
+ },
+ "new-20261220-a16": {
+  "status": 200,
+  "price": "39800",
+  "reg": "59900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "5",
+  "rate": null
+ },
+ "new-20261220-a17": {
+  "status": 200,
+  "price": "12900",
+  "reg": "21900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "19",
+  "rate": null
+ },
+ "new-20261220-a18": {
+  "status": 200,
+  "price": "24900",
+  "reg": "45000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "0",
+  "rate": null
+ },
+ "new-20261220-a19": {
+  "status": 200,
+  "price": "19900",
+  "reg": "34900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "2",
+  "rate": null
+ },
+ "new-20261220-a20": {
+  "status": 200,
+  "price": "22000",
+  "reg": "45000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "1",
+  "rate": null
+ },
+ "new-20261220-a21": {
+  "status": 200,
+  "price": "13230",
+  "reg": "23900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "590",
+  "rate": null
+ },
+ "new-20261220-a22": {
+  "status": 200,
+  "price": "23900",
+  "reg": "71500",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "334",
+  "rate": null
+ },
+ "new-20261220-a23": {
+  "status": 200,
+  "price": "14900",
+  "reg": "29900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "60",
+  "rate": null
+ },
+ "new-20261220-a24": {
+  "status": 200,
+  "price": "16120",
+  "reg": "28800",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "63",
+  "rate": null
+ },
+ "new-20261220-a25": {
+  "status": 200,
+  "price": "7700",
+  "reg": "15400",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "51",
+  "rate": null
+ },
+ "new-20261220-a26": {
+  "status": 200,
+  "price": "21900",
+  "reg": "38000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "136",
+  "rate": null
+ },
+ "new-20261220-a27": {
+  "status": 200,
+  "price": "17000",
+  "reg": "28000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "303",
+  "rate": null
+ },
+ "new-20261220-a28": {
+  "status": 200,
+  "price": "22900",
+  "reg": "38700",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "59",
+  "rate": null
+ },
+ "new-20261220-a29": {
+  "status": 200,
+  "price": "19500",
+  "reg": "34000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "58",
+  "rate": null
+ },
+ "new-20261221-4": {
+  "status": 200,
+  "price": "24900",
+  "reg": "49000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "95",
+  "rate": null
+ },
+ "new-20261220-a31": {
+  "status": 200,
+  "price": "12900",
+  "reg": "18900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "51",
+  "rate": null
+ },
+ "new-20261220-a32": {
+  "status": 200,
+  "price": "82000",
+  "reg": "109000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "5218",
+  "rate": null
+ },
+ "new-20261219-3": {
+  "status": 200,
+  "price": "8900",
+  "reg": "14900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "14296",
+  "rate": null
+ },
+ "new-20261219-4": {
+  "status": 200,
+  "price": "123440",
+  "reg": "174000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "101",
+  "rate": null
+ },
+ "new-20261219-1": {
+  "status": 200,
+  "price": "37900",
+  "reg": "76000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "174",
+  "rate": null
+ },
+ "new-20261219-2": {
+  "status": 200,
+  "price": "63500",
+  "reg": "89000",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "1521",
+  "rate": null
+ },
+ "new-20261221-8": {
+  "status": 200,
+  "price": "37900",
+  "reg": "45900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "35",
+  "rate": null
+ },
+ "new-20261221-9": {
+  "status": 200,
+  "price": "21900",
+  "reg": "40900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "13",
+  "rate": null
+ },
+ "new-20261221-10": {
+  "status": 200,
+  "price": "19900",
+  "reg": "29900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "5",
+  "rate": null
+ },
+ "new-20261221-1": {
+  "status": 200,
+  "price": "20500",
+  "reg": "45900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "299",
+  "rate": null
+ },
+ "new-20261220-c1": {
+  "status": 200,
+  "price": "29900",
+  "reg": "62500",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "6",
+  "rate": null
+ },
+ "new-20261220-c2": {
+  "status": 200,
+  "price": "23900",
+  "reg": "48900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "0",
+  "rate": null
+ },
+ "new-20261220-c3": {
+  "status": 200,
+  "price": "10900",
+  "reg": "21800",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "695",
+  "rate": null
+ },
+ "new-20261220-c4": {
+  "status": 200,
+  "price": "8900",
+  "reg": "83900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "43",
+  "rate": null
+ },
+ "new-20261220-c5": {
+  "status": 200,
+  "price": "13900",
+  "reg": "22900",
+  "sold": "false",
+  "buy": "true",
+  "disc": null,
+  "rev": "13",
+  "rate": null
+ }
+}
