@@ -1,0 +1,12 @@
+{
+ "id": "new-20261221-2",
+ "method": "web_fetch",
+ "url": "https://item.gmarket.co.kr/Item?goodscode=3202819031",
+ "price": 9290,
+ "was": 39600,
+ "disc": 76,
+ "shipping": "무료배송 한진택배 (제주 3,000 / 도서산간 5,000)",
+ "dispatch": "내일 12/23(수) 출발 예정, 12/24(목) 도착 확률 88%",
+ "soldout_word": false,
+ "note": "G마켓 상품 페이지 curl_cffi 403 → web_fetch로 확인. 상품상태 새상품, 품절 표기 없음."
+}
