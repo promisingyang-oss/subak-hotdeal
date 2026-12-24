@@ -1,0 +1,338 @@
+{
+ "63273": {
+  "liveContentId": 63273,
+  "liveStartAt": "20270101100000",
+  "orientation": "PORTRAIT",
+  "liveStatus": "BEFORE",
+  "coverImageUrl": "https://t1.kakaocdn.net/shoppinglive/live_page/content/cover_image/portrait/20261222172614_6eab6ee5b5774914af1a6252e093da17.jpg?type=thumb&opt=R1080x1500",
+  "imageUrl": "https://t1.kakaocdn.net/shoppinglive/live_page/content/image/20261222172611_32a1889eb032473fbe42e235e6d13e2a.jpg?type=thumb&opt=R1080x1080",
+  "displayTitle": "해리포터 X 오설록\n새해를 여는 1일 특가",
+  "liveType": "ORIGINAL",
+  "landingUrl": "https://shoppinglive.kakao.com/live/63273",
+  "mainBenefit": "구매 전원 포춘 티백 증정",
+  "liveDisplaySalePeriod": {
+   "from": "20270101000000",
+   "to": "20270103235959"
+  },
+  "mainProducts": [
+   {
+    "channelType": "GIFT",
+    "channelProductId": 885038,
+    "name": "10가지맛 베스트 TEA, 오설록 프리미엄 티 컬렉션",
+    "originalPrice": 32000,
+    "salePeriod": null,
+    "discountType": "RATE",
+    "discountedPrice": 25600,
+    "discountedPercentage": 20,
+    "groupDiscountPrice": null,
+    "groupDiscountedPrice": null,
+    "shareDiscountPrice": null,
+    "shareDiscountedPrice": null,
+    "hasOptionPrice": false,
+    "displayedSaleStatus": "판매중",
+    "imageUrl": "https://st.kakaocdn.net/product/gift/product/20260707112413_a8b98b3703b644bda72f4d3d9d05f6aa.jpg",
+    "productUrl": "https://gift.kakao.com/product/885038?url=product&cId=885038",
+    "storeName": null,
+    "brandName": "오설록",
+    "tags": [
+     {
+      "type": "FREE_DELIVERY",
+      "title": "무료배송"
+     }
+    ]
+   }
+  ],
+  "interactionEvent": null,
+  "liveDisplaySaleChannel": {
+   "liveContentId": 63273,
+   "channelType": "GIFT",
+   "saleChannelId": 1382,
+   "name": "오설록",
+   "logoImageUrl": "https://st.kakaocdn.net/product/gift/gift_brand/20240416182216_94bd5d477e1544c897c1754a79901c10.jpg",
+   "landingUrl": "https://gift.kakao.com/brand/1382",
+   "official": null,
+   "displayable": true
+  },
+  "categoryName": "식품"
+ },
+ "63120": {
+  "liveContentId": 63120,
+  "liveStartAt": "20270101190000",
+  "orientation": "PORTRAIT",
+  "liveStatus": "BEFORE",
+  "coverImageUrl": "https://t1.kakaocdn.net/shoppinglive/live_page/content/cover_image/portrait/20261217135359_6876f8f7223c47889b7e81f6d9abd9c0.jpg?type=thumb&opt=R1080x1500",
+  "imageUrl": "https://t1.kakaocdn.net/shoppinglive/live_page/content/image/20261217143225_c2ce20027c8c45698964ae3fbafc2710.jpg?type=thumb&opt=R1080x1080",
+  "displayTitle": "농협안심한우 신년특가\n인기구이 3종세트 600g",
+  "liveType": "SELECT",
+  "landingUrl": "https://shoppinglive.kakao.com/live/63120",
+  "mainBenefit": "주문인증 커피 기프티콘 증정",
+  "liveDisplaySalePeriod": {
+   "from": "20270101100000",
+   "to": "20270103235959"
+  },
+  "mainProducts": [
+   {
+    "channelType": "GIFT",
+    "channelProductId": 7609867,
+    "name": "농협안심한우 1등급 '구이의 정석' 세트 600g (등심300g+갈비살150g+채끝150g).",
+    "originalPrice": 69800,
+    "salePeriod": null,
+    "discountType": "NONE",
+    "discountedPrice": 69800,
+    "discountedPercentage": 0,
+    "groupDiscountPrice": null,
+    "groupDiscountedPrice": null,
+    "shareDiscountPrice": null,
+    "shareDiscountedPrice": null,
+    "hasOptionPrice": false,
+    "displayedSaleStatus": "판매중",
+    "imageUrl": "https://st.kakaocdn.net/product/gift/product/20261218160104_7a515ac302964ecc86ebb441ac5f5b3d.jpg",
+    "productUrl": "https://gift.kakao.com/product/7609867?url=product&cId=7609867",
+    "storeName": null,
+    "brandName": "농협안심한우",
+    "tags": [
+     {
+      "type": "FREE_DELIVERY",
+      "title": "무료배송"
+     }
+    ]
+   }
+  ],
+  "interactionEvent": null,
+  "liveDisplaySaleChannel": {
+   "liveContentId": 63120,
+   "channelType": "GIFT",
+   "saleChannelId": 7168,
+   "name": "농협안심한우",
+   "logoImageUrl": "https://st.kakaocdn.net/product/gift/gift_brand/20200331040724_8dc47ed1434442c39fe6f78ebffc5497",
+   "landingUrl": "https://gift.kakao.com/brand/7168",
+   "official": null,
+   "displayable": true
+  },
+  "categoryName": "식품"
+ },
+ "63311": {
+  "liveContentId": 63311,
+  "liveStartAt": "20270101190000",
+  "orientation": "PORTRAIT",
+  "liveStatus": "BEFORE",
+  "coverImageUrl": "https://t1.kakaocdn.net/shoppinglive/live_page/content/cover_image/portrait/20261223153744_100c279bc57d44b0be73f06a7c8ba5f4.jpeg?type=thumb&opt=R1080x1500",
+  "imageUrl": "https://t1.kakaocdn.net/shoppinglive/live_page/content/image/20261223153742_b75545255c364d81b7276f100935de5f.jpeg?type=thumb&opt=R1080x1080",
+  "displayTitle": "새해엔 역시 득근파티\n닭가슴살 LIVE 파티",
+  "liveType": "SELECT",
+  "landingUrl": "https://shoppinglive.kakao.com/live/63311",
+  "mainBenefit": "구매왕에게 닭가슴살 50팩",
+  "liveDisplaySalePeriod": {
+   "from": "20270101170000",
+   "to": "20270104235959"
+  },
+  "mainProducts": [
+   {
+    "channelType": "TALKSTORE",
+    "channelProductId": 346289090,
+    "name": "[득근파티] 촉촉 부드러운 통살 스팀닭가슴살 18팩 6가지맛",
+    "originalPrice": 33900,
+    "salePeriod": null,
+    "discountType": "NONE",
+    "discountedPrice": 33900,
+    "discountedPercentage": 0,
+    "groupDiscountPrice": null,
+    "groupDiscountedPrice": null,
+    "shareDiscountPrice": null,
+    "shareDiscountedPrice": null,
+    "hasOptionPrice": false,
+    "displayedSaleStatus": "판매중",
+    "imageUrl": "https://st.kakaocdn.net/shoppingstore/product/20260803141836_7dd4b89bd57c4cfa8cfdcfe710c6b41a.jpg",
+    "productUrl": "https://store.kakao.com/dgparty/products/346289090",
+    "storeName": "득근파티",
+    "brandName": null,
+    "tags": [
+     {
+      "type": "FREE_DELIVERY",
+      "title": "무료배송"
+     }
+    ]
+   }
+  ],
+  "interactionEvent": null,
+  "liveDisplaySaleChannel": {
+   "liveContentId": 63311,
+   "channelType": "TALKSTORE",
+   "saleChannelId": 127197,
+   "name": "득근파티",
+   "logoImageUrl": "https://st.kakaocdn.net/shoppingstore/store/20231023165308_bd9c3b4ba26545f481b2f21956a1fce8.jpg",
+   "landingUrl": "https://store.kakao.com/dgparty/live?refLiveId=63311",
+   "official": false,
+   "displayable": true
+  },
+  "categoryName": "식품"
+ },
+ "63177": {
+  "liveContentId": 63177,
+  "liveStartAt": "20270102100000",
+  "orientation": "PORTRAIT",
+  "liveStatus": "BEFORE",
+  "coverImageUrl": "https://t1.kakaocdn.net/shoppinglive/live_page/content/cover_image/portrait/20261218153014_4d1fffabb8294164a543661137d767f8.jpg?type=thumb&opt=R1080x1500",
+  "imageUrl": "https://t1.kakaocdn.net/shoppinglive/live_page/content/image/20261218152802_8f5c1d28ca13457bb54e773d61c86cca.jpg?type=thumb&opt=R1080x1080",
+  "displayTitle": "창억 프리미엄 선물세트\n라이브 중 최대 혜택",
+  "liveType": "SELECT",
+  "landingUrl": "https://shoppinglive.kakao.com/live/63177",
+  "mainBenefit": "라이브한정 쿠폰 및 이벤트",
+  "liveDisplaySalePeriod": {
+   "from": "20270101000000",
+   "to": "20270103235959"
+  },
+  "mainProducts": [
+   {
+    "channelType": "GIFT",
+    "channelProductId": 6904250,
+    "name": "[창억] 선물 베스트 프리미엄 선물세트 1호",
+    "originalPrice": 34900,
+    "salePeriod": null,
+    "discountType": "NONE",
+    "discountedPrice": 34900,
+    "discountedPercentage": 0,
+    "groupDiscountPrice": null,
+    "groupDiscountedPrice": null,
+    "shareDiscountPrice": null,
+    "shareDiscountedPrice": null,
+    "hasOptionPrice": false,
+    "displayedSaleStatus": "판매중",
+    "imageUrl": "https://st.kakaocdn.net/product/gift/product/20261110132316_5b5b2f58269c4aa2bedfe9aa502d98d1.png",
+    "productUrl": "https://gift.kakao.com/product/6904250?url=product&cId=6904250",
+    "storeName": null,
+    "brandName": "창억떡",
+    "tags": [
+     {
+      "type": "FREE_DELIVERY",
+      "title": "무료배송"
+     }
+    ]
+   }
+  ],
+  "interactionEvent": null,
+  "liveDisplaySaleChannel": {
+   "liveContentId": 63177,
+   "channelType": "GIFT",
+   "saleChannelId": 13227,
+   "name": "창억떡",
+   "logoImageUrl": "https://st.kakaocdn.net/product/gift/gift_brand/20210930103119_187ce2725a7f4da08f064e2270851220.png",
+   "landingUrl": "https://gift.kakao.com/brand/13227",
+   "official": null,
+   "displayable": true
+  },
+  "categoryName": "식품"
+ },
+ "63231": {
+  "liveContentId": 63231,
+  "liveStartAt": "20270102170000",
+  "orientation": "PORTRAIT",
+  "liveStatus": "BEFORE",
+  "coverImageUrl": "https://t1.kakaocdn.net/shoppinglive/live_page/content/cover_image/portrait/20261214105849_857e64afb07a483bac025df9c1180b19.jpg?type=thumb&opt=R1080x1500",
+  "imageUrl": "https://t1.kakaocdn.net/shoppinglive/live_page/content/image/20261214105844_1a237fdf203b4ad68edb08993396ddcd.jpg?type=thumb&opt=R1080x1080",
+  "displayTitle": "조선델리 홀리데이 케이크\n조선호텔의 특별한 디저트",
+  "liveType": "ORIGINAL",
+  "landingUrl": "https://shoppinglive.kakao.com/live/63231",
+  "mainBenefit": "주문인증+소통왕 이벤트",
+  "liveDisplaySalePeriod": {
+   "from": "20270101000000",
+   "to": "20270103235959"
+  },
+  "mainProducts": [
+   {
+    "channelType": "GIFT",
+    "channelProductId": 14620601,
+    "name": "[조선델리] \"크리스마스의 설렘\" 조선호텔 홀리데이 가든 케이크",
+    "originalPrice": 43000,
+    "salePeriod": null,
+    "discountType": "NONE",
+    "discountedPrice": 43000,
+    "discountedPercentage": 0,
+    "groupDiscountPrice": null,
+    "groupDiscountedPrice": null,
+    "shareDiscountPrice": null,
+    "shareDiscountedPrice": null,
+    "hasOptionPrice": false,
+    "displayedSaleStatus": "품절",
+    "imageUrl": "https://st.kakaocdn.net/product/gift/product/20261111105056_1c51ec33150e47a98ca134e543db68b2.jpg",
+    "productUrl": "https://gift.kakao.com/product/14620601?url=product&cId=14620601",
+    "storeName": null,
+    "brandName": "조선호텔델리",
+    "tags": [
+     {
+      "type": "FREE_DELIVERY",
+      "title": "무료배송"
+     }
+    ]
+   }
+  ],
+  "interactionEvent": null,
+  "liveDisplaySaleChannel": {
+   "liveContentId": 63231,
+   "channelType": "GIFT",
+   "saleChannelId": 13337,
+   "name": "조선호텔델리",
+   "logoImageUrl": "https://st.kakaocdn.net/product/gift/gift_brand/20211028153938_8c8580803e384a3fb0e8f926b00bfa54.jpg",
+   "landingUrl": "https://gift.kakao.com/brand/13337",
+   "official": null,
+   "displayable": true
+  },
+  "categoryName": "식품"
+ },
+ "63161": {
+  "liveContentId": 63161,
+  "liveStartAt": "20270102203000",
+  "orientation": "PORTRAIT",
+  "liveStatus": "BEFORE",
+  "coverImageUrl": "https://t1.kakaocdn.net/shoppinglive/live_page/content/cover_image/portrait/20261218134821_7269e05aa8d7491da03b842e0a2644b6.jpg?type=thumb&opt=R1080x1500",
+  "imageUrl": "https://t1.kakaocdn.net/shoppinglive/live_page/content/image/20261218133831_e677365663d54c77b2f1c60b1d6fade1.jpg?type=thumb&opt=R1080x1080",
+  "displayTitle": "[단짠 간장닭갈비]\n우리 가족 최애 밥반찬",
+  "liveType": "SELECT",
+  "landingUrl": "https://shoppinglive.kakao.com/live/63161",
+  "mainBenefit": "최대 할인율 33%",
+  "liveDisplaySalePeriod": {
+   "from": "20270102170000",
+   "to": "20270105235959"
+  },
+  "mainProducts": [
+   {
+    "channelType": "TALKSTORE",
+    "channelProductId": 569162382,
+    "name": "국내산 닭다리살로 만든 단짠 간장닭갈비 500g 1+1",
+    "originalPrice": 27000,
+    "salePeriod": null,
+    "discountType": "RATE",
+    "discountedPrice": 24900,
+    "discountedPercentage": 7,
+    "groupDiscountPrice": null,
+    "groupDiscountedPrice": null,
+    "shareDiscountPrice": null,
+    "shareDiscountedPrice": null,
+    "hasOptionPrice": false,
+    "displayedSaleStatus": "판매중",
+    "imageUrl": "https://st.kakaocdn.net/shoppingstore/product/20250702151045_a0156bae5f2f47cf9a3e6cfeede33cd9.jpg",
+    "productUrl": "https://store.kakao.com/madlefood/products/569162382",
+    "storeName": "마들푸드 춘천닭갈비",
+    "brandName": null,
+    "tags": [
+     {
+      "type": "FREE_DELIVERY",
+      "title": "무료배송"
+     }
+    ]
+   }
+  ],
+  "interactionEvent": null,
+  "liveDisplaySaleChannel": {
+   "liveContentId": 63161,
+   "channelType": "TALKSTORE",
+   "saleChannelId": 14766,
+   "name": "마들푸드 춘천닭갈비",
+   "logoImageUrl": "https://st.kakaocdn.net/shoppingstore/store/20200401111731_291e79aba1d74d6896db1a73fad472e5.jpeg",
+   "landingUrl": "https://store.kakao.com/madlefood/live?refLiveId=63161",
+   "official": false,
+   "displayable": true
+  },
+  "categoryName": "식품"
+ }
+}
