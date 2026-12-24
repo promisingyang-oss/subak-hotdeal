@@ -1,0 +1,467 @@
+{
+ "wk-01": {
+  "status": 200,
+  "len": 152914,
+  "title": "진행이벤트 상세 | 현대백화점",
+  "final": "https://m.ehyundai.com/mobile/event/EV/detail.do?eventCd=B0349900&eventNo=37057"
+ },
+ "wk-02": {
+  "status": 200,
+  "len": 147853,
+  "title": "크리스마스 이벤트 | 스타필드 하남",
+  "final": "https://www.starfield.co.kr/hanam/eventBenefit/events/EV202610220934343036"
+ },
+ "wk-03": {
+  "status": 200,
+  "len": 148994,
+  "title": "골든 크리스마스 | 스타필드 수원",
+  "final": "https://www.starfield.co.kr/suwon/eventBenefit/events/EV202610220937313040"
+ },
+ "wk-04": {
+  "status": 200,
+  "len": 130710,
+  "title": "서울시 - 내 손안에 서울",
+  "final": "https://mediahub.seoul.go.kr/archives/2020092"
+ },
+ "wk-05": {
+  "status": 200,
+  "len": 128532,
+  "title": "서울시 - 내 손안에 서울",
+  "final": "https://mediahub.seoul.go.kr/archives/2020125"
+ },
+ "wk-06": {
+  "status": 200,
+  "len": 48279,
+  "title": "어린이박물관",
+  "final": "https://www.museum.go.kr/CHILD/main/index.do"
+ },
+ "wk-07": {
+  "status": 200,
+  "len": 41316,
+  "title": "SeMoCA",
+  "final": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/199"
+ },
+ "wk-10": {
+  "error": "HTTPSConnectionPool(host='seoulforest.or.kr', port=443): Max retries exceeded with url: /13771 (Caused by ConnectTimeout"
+ },
+ "wk-11": {
+  "status": 200,
+  "len": 136829,
+  "title": "서울시 - 내 손안에 서울",
+  "final": "https://mediahub.seoul.go.kr/archives/2020150"
+ },
+ "wk-12": {
+  "status": 200,
+  "len": 50576,
+  "title": "서울상상나라",
+  "final": "https://www.seoulchildrensmuseum.org/reservation/viewAdmission.do"
+ },
+ "wk-13": {
+  "status": 200,
+  "len": 167951,
+  "title": "경기도어린이박물관",
+  "final": "https://gcm.ggcf.kr/"
+ },
+ "wk-14": {
+  "status": 200,
+  "len": 115261,
+  "title": "국립농업박물관",
+  "final": "https://www.namuk.or.kr/kr/index.do"
+ },
+ "wk-15": {
+  "status": 200,
+  "len": 40574,
+  "title": "판교환경생태학습원",
+  "final": "http://ppark.seongnam.go.kr/"
+ },
+ "wk-16": {
+  "status": 200,
+  "len": 152512,
+  "title": "100개의 트리에 소원이 쌓이는 별빛 소원숲 | 스타필드 고양",
+  "final": "https://www.starfield.co.kr/goyang/eventBenefit/events/EV202610220936013038"
+ },
+ "wk-18": {
+  "status": 200,
+  "len": 2780,
+  "title": "국립과천과학관",
+  "final": "https://www.sciencecenter.go.kr/gnsm/"
+ },
+ "wk-19": {
+  "status": 200,
+  "len": 134643,
+  "title": "시민과 함께 자유로운 혁신도시 안산",
+  "final": "https://ansan.go.kr/www/common/bbs/selectBbsDetail.do?bbs_code=B0214&bbs_seq=1687774"
+ },
+ "wk-20": {
+  "status": 200,
+  "len": 135113,
+  "title": "국립민속박물관 > 관람안내·예약 > 파주관 > 관람안내",
+  "final": "https://www.nfm.go.kr/home/subIndex/1241.do"
+ },
+ "wk-21": {
+  "status": 200,
+  "len": 57528,
+  "title": "광명업사이클아트센터",
+  "final": "https://upcycle.gm.go.kr/ko/index.do"
+ },
+ "wk-22": {
+  "status": 200,
+  "len": 174445,
+  "title": "공지사항 상세 | 안성1동 | 안성시청 홈페이지",
+  "final": "https://www.anseong.go.kr/csc/anseong1/bbs/view.do?bIdx=203041&mId=0500000000&ptIdx=16"
+ },
+ "wk-23": {
+  "status": 200,
+  "len": 45940,
+  "title": "",
+  "final": "https://science.seoul.go.kr/special/special/read?menuId=67&progMstId=2438"
+ },
+ "wk-24": {
+  "status": 200,
+  "len": 48245,
+  "title": "",
+  "final": "https://science.seoul.go.kr/special/special/read?menuId=67&progMstId=2422"
+ },
+ "wk-26": {
+  "status": 403,
+  "len": 937,
+  "title": "",
+  "final": "https://www.lotteshopping.com/contents/christmas-market"
+ },
+ "wk-27": {
+  "status": 200,
+  "len": 214211,
+  "title": "서울관광의 모든 것, Visit Seoul | 서울 공식 관광정보 웹사이트",
+  "final": "https://korean.visitseoul.net/"
+ },
+ "wk-34": {
+  "status": 200,
+  "len": 55738,
+  "title": "정원도시 서울(서울의 공원) | 공원소식 - 새소식(상세화면)",
+  "final": "https://parks.seoul.go.kr/story/news/detailView.do?bIdx=3888&key=2604070028"
+ },
+ "wk-35": {
+  "status": 200,
+  "len": 151693,
+  "title": "펀서울 | FUN SEOUL",
+  "final": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=999"
+ },
+ "wk-36": {
+  "status": 200,
+  "len": 46535,
+  "title": "",
+  "final": "https://science.seoul.go.kr/sciEdu/experience/read?menuId=70&progMstId=2458"
+ },
+ "wk-41": {
+  "status": 200,
+  "len": 160126,
+  "title": "펀서울 | FUN SEOUL",
+  "final": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=994"
+ },
+ "wk-46": {
+  "status": 200,
+  "len": 155545,
+  "title": "펀서울 | FUN SEOUL",
+  "final": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=355"
+ },
+ "wk-47": {
+  "status": 200,
+  "len": 66645,
+  "title": "명동 밤하늘에 소원을…신세계百, ‘크리스마스 영상’ 6일 공개! 서울 대표 연말 명소 신세계스퀘어, 올해도 연말을 연다 – 신세계그룹 뉴스룸",
+  "final": "https://www.shinsegaegroupnewsroom.com/shinsegae-christmas-reveals-landmark-square/"
+ },
+ "wk-48": {
+  "status": 200,
+  "len": 346517,
+  "title": "서울대공원",
+  "final": "https://grandpark.seoul.go.kr/conts/contsView.do?lang=ko&menu_id=S001001001001"
+ },
+ "wk-49": {
+  "status": 200,
+  "len": 1840558,
+  "title": "봄ON한강 - 2026 겨울 한강페스티벌 < 행사·공연 정보 < 축제·관광 < 미래한강본부, 한강공원",
+  "final": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=496&mid=538"
+ },
+ "wk-50": {
+  "status": 200,
+  "len": 174438,
+  "title": "펀서울 | FUN SEOUL",
+  "final": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452"
+ },
+ "wk-52": {
+  "status": 200,
+  "len": 31905,
+  "title": "연수문화재단 - 공연·전시·축제",
+  "final": "https://www.ysfac.or.kr/user/cultural/events_view.php?sq=417"
+ },
+ "wk-53": {
+  "status": 200,
+  "len": 397548,
+  "title": "<행사> 현대프리미엄아울렛 송도점 크리스마스 'Christmas in NYC'(26/11/07 ~ 12/31) - 인천 연수구에서 아이와 갈 곳 추천 - 맘맘",
+  "final": "https://mom-mom.net/travel/places/6afbbff8951a48172d82ba1c"
+ },
+ "wk-54": {
+  "status": 200,
+  "len": 53235,
+  "title": "행사 재개관 기념 크리스마스 특별행사 <크리스마스가 자라는 숲>",
+  "final": "https://ngcm.ggcf.kr/events/142"
+ },
+ "wk-55": {
+  "status": 200,
+  "len": 444116,
+  "title": "성남시 스케이트장 / 썰매장 홈페이지",
+  "final": "https://seongnam-winter.imweb.me/20"
+ },
+ "wk-57": {
+  "status": 200,
+  "len": 1838893,
+  "title": "서울함공원 겨울 특별전시 '얼음왕국으로의 초대' - 2026 겨울 한강페스티벌 < 행사·공연 정보 < 축제·관광 < 미래한강본부, 한강공원",
+  "final": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=492&mid=538"
+ },
+ "wk-58": {
+  "status": 200,
+  "len": 156511,
+  "title": "크리스마스 홀리데이 마켓 | 스타필드 코엑스몰",
+  "final": "https://www.starfield.co.kr/coexmall/eventBenefit/events/EV202612111745443500"
+ },
+ "wk-59": {
+  "status": 200,
+  "len": 146399,
+  "title": "아이파크몰, '산리오 캐릭터즈' 테마 크리스마스 팝업 운영 | 연합뉴스",
+  "final": "https://www.yna.co.kr/view/AKR20261113031300030"
+ },
+ "wk-60": {
+  "status": 200,
+  "len": 2806,
+  "title": "고양특례시청 블로그 : 네이버 블로그",
+  "final": "https://blog.naver.com/letsgoyang/224501485555"
+ },
+ "wk-61": {
+  "status": 200,
+  "len": 63855,
+  "title": "행사 2026 성탄절 특별행사, 안녕 크리스마스",
+  "final": "https://gcm.ggcf.kr/events/147"
+ },
+ "wk-62": {
+  "status": 200,
+  "len": 127076,
+  "title": "쇼핑뉴스 - 상세페이지 | 현대백화점",
+  "final": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00174000&evntCrdCd=E7402612520500"
+ },
+ "wk-63": {
+  "status": 200,
+  "len": 36091,
+  "title": "인천아트플랫폼 >",
+  "final": "https://inartplatform.kr/program/view?no=1389"
+ },
+ "wk-64": {
+  "status": 200,
+  "len": 326105,
+  "title": "강화 양오 빙어축제",
+  "final": "http://ganghwafesta.co.kr/28"
+ },
+ "wk-65": {
+  "status": 200,
+  "len": 1540,
+  "title": "INSPIRE PLAYCATION RESORTS",
+  "final": "https://www.inspireresorts.com/ko/offers/detail/winter-wonderland-christmas-media-show"
+ },
+ "wk-66": {
+  "status": 200,
+  "len": 59594,
+  "title": "파라다이스시티 홈페이지",
+  "final": "https://www.p-city.com/front/event/eventView?P_SEQ=14410&P_CTNT_TY=imageTy"
+ },
+ "wk-67": {
+  "status": 200,
+  "len": 147025,
+  "title": "롯데월드타워, 31일 새해맞이 불꽃쇼…2만8천발 밤하늘 수놓는다 | 연합뉴스",
+  "final": "https://www.yna.co.kr/view/AKR20261210083300030"
+ },
+ "wk-68": {
+  "status": 200,
+  "len": 33655,
+  "title": "강남아이즈 GangnamEyes",
+  "final": "https://gangnameyes.com/event/festival"
+ },
+ "wk-69": {
+  "status": 200,
+  "len": 1974606,
+  "title": "뚝섬·잠원·여의도 눈썰매장 < 미래한강본부, 한강공원",
+  "final": "https://hangang.seoul.go.kr/www/contents/757.do?mid=5"
+ },
+ "wk-70": {
+  "status": 200,
+  "len": 151178,
+  "title": "펀서울 | FUN SEOUL",
+  "final": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=415"
+ },
+ "wk-71": {
+  "status": 200,
+  "len": 155926,
+  "title": "레고 크리스마스 팩토리 | 스타필드 안성",
+  "final": "https://www.starfield.co.kr/anseong/eventBenefit/events/EV202610220936533039"
+ },
+ "wk-72": {
+  "status": 200,
+  "len": 49294,
+  "title": "용인자작나무숲",
+  "final": "https://www.yijajak.com/"
+ },
+ "wk-73": {
+  "status": 200,
+  "len": 140572,
+  "title": "쇼핑뉴스 - 상세페이지 | 현대백화점",
+  "final": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00148000&category=event&evntCrdCd=E4802611515090"
+ },
+ "wk-74": {
+  "status": 200,
+  "len": 28938,
+  "title": "현대어린이책미술관",
+  "final": "https://www.hmoka.org/exhibitions/current/view.do?seq=221&st_cd=480"
+ },
+ "wk-75": {
+  "status": 200,
+  "len": 55611,
+  "title": "국립인천해양박물관",
+  "final": "https://www.inmm.or.kr/page/ko/selectPage.do?menuSeq=3577&pageSeq=5603"
+ },
+ "wk-76": {
+  "status": 200,
+  "len": 30876,
+  "title": "연수문화재단 - 공연·전시·축제",
+  "final": "https://www.ysfac.or.kr/user/cultural/events_view.php?sq=424"
+ },
+ "wk-77": {
+  "status": 200,
+  "len": 31396,
+  "title": "THE SKY184 'Lighting The Sky'ㅣ여행지ㅣ인천투어",
+  "final": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD26121010442371837"
+ },
+ "wk-78": {
+  "status": 200,
+  "len": 32760,
+  "title": "고양어린이박물관 > 2026 반짝반짝 크리스마스 이벤트",
+  "final": "https://www.goyangcm.or.kr/community/event/85388"
+ },
+ "wk-79": {
+  "status": 200,
+  "len": 48412,
+  "title": "",
+  "final": "https://science.seoul.go.kr/sciEdu/experience/read?menuId=70&progMstId=2502"
+ },
+ "wk-80": {
+  "status": 200,
+  "len": 47124,
+  "title": "상세 | 행사안내 | KINTEX",
+  "final": "https://www.kintex.com/web/ko/event/view.do?seq=26051501"
+ },
+ "wk-81": {
+  "status": 200,
+  "len": 80391,
+  "title": "복지소식(뉴스) | 복지소식 | 도봉복지로",
+  "final": "https://welfare.dobong.go.kr/dobongBokji/bbs/BMSR00002/view.do?boardId=2346&menuNo=200099"
+ },
+ "wk-82": {
+  "status": 200,
+  "len": 180162,
+  "title": "국립현대미술관",
+  "final": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhId=202603240002068"
+ },
+ "wk-83": {
+  "status": 200,
+  "len": 182905,
+  "title": "공지사항_상세보기-서초구청",
+  "final": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?bcIdx=413161&cbIdx=57"
+ },
+ "wk-84": {
+  "status": 200,
+  "len": 1251434,
+  "title": "서울레저파크",
+  "final": "https://www.lpseoul.com/"
+ },
+ "wk-85": {
+  "status": 200,
+  "len": 379517,
+  "title": "노원구청 : 노원구청 > 문화관광 > 체험시설 > 눈썰매장",
+  "final": "https://www.nowon.kr/www/culture/culture7/info1_20.jsp"
+ },
+ "wk-86": {
+  "status": 200,
+  "len": 156286,
+  "title": "새소식 상세 | 새소식 | 부천소식 | 부천시청",
+  "final": "https://www.bucheon.go.kr/site/program/board/basicboard/view?boardid=1215542&boardtypeid=26736&menuid=148002001001"
+ },
+ "wk-87": {
+  "status": 200,
+  "len": 157095,
+  "title": "시흥도시공사",
+  "final": "https://www.shsi.or.kr/cop/bbs/selectBoardArticle.do?bbsId=Notice_main&menuNo=070000&nttId=34690&subMenuNo=050100&thirdMenuNo=050101&uuid=6c26e063-2c6a-4f17-98b"
+ },
+ "wk-88": {
+  "status": 200,
+  "len": 130479,
+  "title": "서울시 - 내 손안에 서울",
+  "final": "https://mediahub.seoul.go.kr/archives/2020395"
+ },
+ "wk-89": {
+  "status": 200,
+  "len": 1844872,
+  "title": "한강바람축제 -2026 겨울 한강페스티벌 < 행사·공연 정보 < 축제·관광 < 미래한강본부, 한강공원",
+  "final": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=499&mid=538"
+ },
+ "wk-90": {
+  "status": 200,
+  "len": 153592,
+  "title": "펀서울 | FUN SEOUL",
+  "final": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=586"
+ },
+ "wk-91": {
+  "status": 200,
+  "len": 150043,
+  "title": "펀서울 | FUN SEOUL",
+  "final": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=489"
+ },
+ "wk-92": {
+  "status": 200,
+  "len": 87476,
+  "title": "서울랜드 크리스마스 파티!! | 서울랜드 | 공지사항",
+  "final": "https://seoulland.co.kr/notice/11070"
+ },
+ "wk-93": {
+  "status": 200,
+  "len": 131501,
+  "title": "지역축제 - 포천백운계곡 동장군축제 | 문화체육관광부",
+  "final": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pSeq=12109"
+ },
+ "wk-94": {
+  "status": 200,
+  "len": 268998,
+  "title": "새소식(상세) : HOME > 공고·홍보 > 시정소식 > 새소식",
+  "final": "https://www.paju.go.kr/tour/user/board/BD_board.view.do?bbsCd=2001&q_ctgCd=1003&seq=20261207111709611"
+ },
+ "wk-95": {
+  "status": 200,
+  "len": 35295,
+  "title": "공지사항 < 알림마당 : 남양주시청소년수련관",
+  "final": "https://4season.ncuc.or.kr/youth/843?action=read&action-value=633ca6066bd392ed3dd6cac00d65947e"
+ },
+ "wk-96": {
+  "status": 200,
+  "len": 41480,
+  "title": "홈>운영시설>사계절썰매장",
+  "final": "https://www.yiyf.or.kr/yytc/lay1/S48T808C832/contents.do"
+ },
+ "wk-97": {
+  "status": 200,
+  "len": 146854,
+  "title": "안산도시공사",
+  "final": "https://www.ansanuc.net/homenew/12372/40386/contents.do"
+ },
+ "wk-98": {
+  "status": 200,
+  "len": 44956,
+  "title": "2026 송파구 하하호호 눈썰매장",
+  "final": "https://www.garden5life.com/home/m_view.php?ps_boid=64&ps_db=b5"
+ }
+}
