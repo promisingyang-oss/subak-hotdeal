@@ -1,0 +1,21 @@
+targets 20
+new-20261223-a6 4377937 OK card 79900 149000 46 | live 79900 149000 status ON_SALE selling true sold false buy true rev 0 soldoutTxt 0 http 200 179385
+new-20261223-a7 2434133 OK card 10500 21000 50 | live 10500 21000 status ON_SALE selling true sold false buy true rev 1 soldoutTxt 0 http 200 194015
+new-20261223-a8 2434134 OK card 12500 25000 50 | live 12500 25000 status ON_SALE selling true sold false buy true rev 0 soldoutTxt 0 http 200 180012
+new-20261223-a9 2434076 OK card 12800 25600 50 | live 12800 25600 status ON_SALE selling true sold false buy true rev 0 soldoutTxt 0 http 200 181334
+new-20261223-a10 2452836 OK card 26900 44900 40 | live 26900 44900 status ON_SALE selling true sold false buy true rev 0 soldoutTxt 0 http 200 198778
+new-20261223-a11 4279291 OK card 28900 49000 41 | live 28900 49000 status ON_SALE selling true sold false buy true rev 0 soldoutTxt 0 http 200 187765
+new-20261223-a12 3452712 OK card 27900 45900 39 | live 27900 45900 status ON_SALE selling true sold false buy true rev 3 soldoutTxt 0 http 200 194646
+new-20261223-a13 4316997 OK card 31900 42900 25 | live 31900 42900 status ON_SALE selling true sold false buy true rev 0 soldoutTxt 0 http 200 200117
+new-20261223-a14 2107899 OK card 17900 27900 35 | live 17900 27900 status ON_SALE selling true sold false buy true rev 10 soldoutTxt 0 http 200 194282
+new-20261223-a15 4302466 OK card 46000 62200 26 | live 46000 62200 status ON_SALE selling true sold false buy true rev 0 soldoutTxt 0 http 200 205936
+new-20261223-a16 3959583 OK card 12800 25000 48 | live 12800 25000 status ON_SALE selling true sold false buy true rev 0 soldoutTxt 0 http 200 246877
+new-20261223-a17 383220 OK card 10900 49000 77 | live 10900 49000 status ON_SALE selling true sold false buy true rev 16 soldoutTxt 0 http 200 208867
+new-20261223-a18 3835833 OK card 9900 39000 74 | live 9900 39000 status ON_SALE selling true sold false buy true rev 1 soldoutTxt 0 http 200 217962
+new-20261223-a19 4242878 OK card 15900 51600 69 | live 15900 51600 status ON_SALE selling true sold false buy true rev 5 soldoutTxt 0 http 200 199809
+new-20261223-a20 4333405 OK card 8000 25000 68 | live 8000 25000 status ON_SALE selling true sold false buy true rev 0 soldoutTxt 0 http 200 197575
+new-20261223-a21 3817612 OK card 47000 128000 63 | live 47000 128000 status ON_SALE selling true sold false buy true rev 56 soldoutTxt 0 http 200 279108
+new-20261223-a22 3791240 OK card 22900 55000 58 | live 22900 55000 status ON_SALE selling true sold false buy true rev 19 soldoutTxt 0 http 200 200984
+new-20261223-a23 3966995 OK card 25900 56000 53 | live 25900 56000 status ON_SALE selling true sold false buy true rev 49 soldoutTxt 0 http 200 213340
+new-20261223-a24 3437050 OK card 28900 58600 50 | live 28900 58600 status ON_SALE selling true sold false buy true rev 0 soldoutTxt 0 http 200 199839
+new-20261223-a25 3802234 OK card 41900 85000 50 | live 41900 85000 status ON_SALE selling true sold false buy true rev 39 soldoutTxt 0 http 200 273996
