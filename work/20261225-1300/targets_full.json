@@ -1,0 +1,812 @@
+[
+ {
+  "id": "new-20261223-b15",
+  "name": "웅진식품 [2+2] 자연은 토마토 주스 외 10종 골라담기 1.5L 2+2개(총 4개)",
+  "brand": "웅진식품",
+  "price": 8900,
+  "was": 15900,
+  "disc": 44,
+  "unitLabel": "1개당",
+  "unitValue": 2225,
+  "unitBase": 4,
+  "unitWord": "개",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "15,900 → 8,900원(44%) · 무료배송(제주/도서산간 5,000원) · 1.5L×4개(2+2·11종 중 골라담기) · 1개당 2,225원 · 12:00까지 결제 시 오늘 출발 · 12/29(화) 이내 도착 97% · 리뷰 89(4.9) · 구매 4위 과일·야채음료",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 15,900원 → 8,900원(44%) · 자연은 토마토 주스 외 10종 골라담기 1.5L 2+2개(총 4개·망고·샤인머스켓·석류·블루베리·배·사과·포도·당근 등 50개 조합) · 무료배송(일반택배, 제주도/도서산간 지역 5,000원) · 12:00까지 결제 시 오늘 출발 · 12/29(화) 이내 도착 97% · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.9·리뷰 89·스타일링샷 31 · 구매 4위 과일·야채음료 · 이미지 og:image HTTP 200·750×750(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 서울우유 오렌지나무 150ml×24개(new-20261220-b15, 11,500원)을 내려 같은 음료·유제품 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 8,900원·정가 15,900원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 89) → 유지 · 12/23 19:09 재확인(오늘의집 8,900원·정가 15,900원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 89) → 유지 · 12/23 23:13 재확인(오늘의집 8,900원·정가 15,900원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 89) → 유지 · 12/24 08:11 재확인(오늘의집 8,900원·정가 15,900원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 89) → 유지 · 12/24 12:15 재확인(오늘의집 8,900원·정가 15,900원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 89) → 유지 · 12/24 16:10 재확인(오늘의집 8,900원·정가 15,900원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 89) → 유지 · 12/24 20:11 재확인(오늘의집 8,900원·정가 15,900원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 89) → 유지 · 12/25 00:15 재확인(오늘의집 8,900원·정가 15,900원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 89) → 유지 · 12/25 09:13 재확인(오늘의집 8,900원·정가 15,900원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 90) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/3921701",
+  "refUrl": "",
+  "note": "웅진식품 자연은 1.5L 2+2 골라담기(총 4개). 44% 할인 8,900원, 1개당 2,225원, 무료배송, 리뷰 89(4.9), 구매 4위 과일·야채음료.",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "음료·유제품",
+  "emoji": "🧃",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-459588407312512.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b16",
+  "name": "매일유업 바나나는 원래 맛있다 설탕무첨가 멸균 바나나 우유 190ml 24팩",
+  "brand": "매일유업",
+  "price": 21700,
+  "was": 36000,
+  "disc": 39,
+  "unitLabel": "1팩당",
+  "unitValue": 904,
+  "unitBase": 24,
+  "unitWord": "팩",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "36,000 → 21,700원(39%) · 무료배송(제주/도서산간 5,000원) · 190ml×24팩 · 1팩당 904원 · 리뷰 72(4.9) · 상품 쿠폰 1,302원",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 36,000원 → 21,700원(39%) · 바나나는 원래 맛있다 설탕무첨가 멸균 바나나 우유 190ml×24팩(가공유) · 무료배송(일반택배, 제주도/도서산간 지역 5,000원) · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.9·리뷰 72·스타일링샷 54 · 상품 쿠폰 1,302원 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 매일유업 피크닉 청포도 200ml 24팩(new-20261220-b16, 12,600원)을 내려 같은 음료·유제품 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 21,700원·정가 36,000원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 72) → 유지 · 12/23 19:09 재확인(오늘의집 21,700원·정가 36,000원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 72) → 유지 · 12/23 23:13 재확인(오늘의집 21,700원·정가 36,000원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 72) → 유지 · 12/24 08:11 재확인(오늘의집 21,700원·정가 36,000원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 72) → 유지 · 12/24 12:15 재확인(오늘의집 21,700원·정가 36,000원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 72) → 유지 · 12/24 16:10 재확인(오늘의집 21,700원·정가 36,000원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 72) → 유지 · 12/24 20:11 재확인(오늘의집 21,700원·정가 36,000원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 72) → 유지 · 12/25 00:15 재확인(오늘의집 21,700원·정가 36,000원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 72) → 유지 · 12/25 09:13 재확인(오늘의집 21,700원·정가 36,000원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 72) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/3418312",
+  "refUrl": "",
+  "note": "매일유업 바나나는 원래 맛있다 설탕무첨가 바나나 우유 190ml 24팩. 39% 할인 21,700원, 1팩당 904원, 무료배송, 리뷰 72(4.9), 상품 쿠폰 1,302원.",
+  "ages": [
+   "toddler",
+   "kids",
+   "family"
+  ],
+  "cat": "음료·유제품",
+  "emoji": "🥛",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-466975386767488.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b17",
+  "name": "웅진식품 [1+1] 팁코 1L 과채주스 5종 골라담기 (택 2)",
+  "brand": "웅진식품",
+  "price": 8900,
+  "was": 13900,
+  "disc": 35,
+  "unitLabel": "1개당",
+  "unitValue": 4450,
+  "unitBase": 2,
+  "unitWord": "개",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "13,900 → 8,900원(35%) · 무료배송(제주/도서산간 5,000원) · 1L×2개(1+1·5종 중 택2) · 1개당 4,450원 · 12/29(화) 이내 도착 80% · 리뷰 31(4.7) · 구매 11위 과일·야채음료",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 13,900원 → 8,900원(35%) · 팁코 1L 과채주스 1+1 골라담기(소균오렌지·토마토·ABC·코코넛워터·브로콜리 20개 조합) · 무료배송(일반택배, 제주도/도서산간 지역 5,000원) · 12/29(화) 이내 도착 80% · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.7·리뷰 31·스타일링샷 67 · 구매 11위 과일·야채음료 · 이미지 og:image HTTP 200·750×750(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 매일유업 매일야채 고농축 호박의 힘 125ml 24팩(new-20261220-b17, 22,900원)을 내려 같은 음료·유제품 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 8,900원·정가 13,900원(35%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 31) → 유지 · 12/23 19:09 재확인(오늘의집 8,900원·정가 13,900원(35%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 31) → 유지 · 12/23 23:13 재확인(오늘의집 8,900원·정가 13,900원(35%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 31) → 유지 · 12/24 08:11 재확인(오늘의집 8,900원·정가 13,900원(35%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 31) → 유지 · 12/24 12:15 재확인(오늘의집 8,900원·정가 13,900원(35%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 31) → 유지 · 12/24 16:10 재확인(오늘의집 8,900원·정가 13,900원(35%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 31) → 유지 · 12/24 20:11 재확인(오늘의집 8,900원·정가 13,900원(35%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 31) → 유지 · 12/25 00:15 재확인(오늘의집 8,900원·정가 13,900원(35%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 31) → 유지 · 12/25 09:13 재확인(오늘의집 8,900원·정가 13,900원(35%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 31) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/4077777",
+  "refUrl": "",
+  "note": "웅진식품 팁코 1L 과채주스 1+1 골라담기. 35% 할인 8,900원, 1개당 4,450원, 무료배송, 리뷰 31(4.7), 구매 11위 과일·야채음료.",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "음료·유제품",
+  "emoji": "🧃",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-501964309016704.png?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b18",
+  "name": "믈레코비타 수입멸균우유 갓밀크 3.5% 1L 6입",
+  "brand": "믈레코비타",
+  "price": 11800,
+  "was": 17800,
+  "disc": 33,
+  "unitLabel": "1개당",
+  "unitValue": 1967,
+  "unitBase": 6,
+  "unitWord": "개",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "17,800 → 11,800원(33%) · 무료배송(제주/도서산간 7,000원) · 1L×6입 · 1개당 1,967원 · 13:00까지 결제 시 오늘 출발 · 12/28(월) 이내 도착 93% · 리뷰 20(4.8)",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 17,800원 → 11,800원(33%) · 수입멸균우유 갓밀크 3.5% 1L 6입(멸균우유·1000ml 6개입) · 무료배송(일반택배, 제주도/도서산간 지역 7,000원) · 13:00까지 결제 시 오늘 출발 · 12/28(월) 이내 도착 93% · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.8·리뷰 20·스타일링샷 8 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 팔도 뽀로로 음료 10종 15+15 골라담기(new-20261220-b18, 28,800원)을 내려 같은 음료·유제품 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 11,800원·정가 17,800원(33%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 20) → 유지 · 12/23 19:09 재확인(오늘의집 11,800원·정가 17,800원(33%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 20) → 유지 · 12/23 23:13 재확인(오늘의집 11,800원·정가 17,800원(33%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 20) → 유지 · 12/24 08:11 재확인(오늘의집 11,800원·정가 17,800원(33%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 20) → 유지 · 12/24 12:15 재확인(오늘의집 11,800원·정가 17,800원(33%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 20) → 유지 · 12/24 16:10 재확인(오늘의집 11,800원·정가 17,800원(33%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 20) → 유지 · 12/24 20:11 재확인(오늘의집 11,800원·정가 17,800원(33%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 20) → 유지 · 12/25 00:15 재확인(오늘의집 11,800원·정가 17,800원(33%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 20) → 유지 · 12/25 09:13 재확인(오늘의집 11,800원·정가 17,800원(33%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 20) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/4223897",
+  "refUrl": "",
+  "note": "믈레코비타 수입멸균우유 갓밀크 3.5% 1L 6입. 33% 할인 11,800원, 1개당 1,967원, 무료배송, 리뷰 20(4.8).",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "음료·유제품",
+  "emoji": "🥛",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-543739497283648.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b19",
+  "name": "서울우유 속편한우유 저지방 우유 190ml 24개",
+  "brand": "서울우유",
+  "price": 17600,
+  "was": 24900,
+  "disc": 29,
+  "unitLabel": "1개당",
+  "unitValue": 733,
+  "unitBase": 24,
+  "unitWord": "개",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "24,900 → 17,600원(29%) · 무료배송(제주/도서산간 7,000원) · 190ml×24개 · 1개당 733원 · 12:00까지 결제 시 오늘 출발 · 12/29(화) 이내 도착 85% · 리뷰 97(4.9) · 구매 12위 우유·두유",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 24,900원 → 17,600원(29%) · 속편한우유 저지방 우유 190ml×24개(단일옵션) · 무료배송(일반택배, 제주도/도서산간 지역 7,000원) · 12:00까지 결제 시 오늘 출발 · 12/29(화) 이내 도착 85% · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.9·리뷰 97·스타일링샷 46 · 구매 12위 우유·두유 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 파이토메이드 하루의시작 유기농 ABC주스 145ml×24팩(new-20261220-b19, 13,800원)을 내려 같은 음료·유제품 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 17,600원·정가 24,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 97) → 유지 · 12/23 19:09 재확인(오늘의집 17,600원·정가 24,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 97) → 유지 · 12/23 23:13 재확인(오늘의집 17,600원·정가 24,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 97) → 유지 · 12/24 08:11 재확인(오늘의집 17,600원·정가 24,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 97) → 유지 · 12/24 12:15 재확인(오늘의집 17,600원·정가 24,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 98) → 유지 · 12/24 16:10 재확인(오늘의집 17,600원·정가 24,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 98) → 유지 · 12/24 20:11 재확인(오늘의집 17,600원·정가 24,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 98) → 유지 · 12/25 00:15 재확인(오늘의집 17,600원·정가 24,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 98) → 유지 · 12/25 09:13 재확인(오늘의집 17,600원·정가 24,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 98) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/3860866",
+  "refUrl": "",
+  "note": "서울우유 속편한우유 저지방 우유 190ml 24개. 29% 할인 17,600원, 1개당 733원, 무료배송, 리뷰 97(4.9), 구매 12위 우유·두유.",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "음료·유제품",
+  "emoji": "🥛",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/26457462/1788254736545.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b20",
+  "name": "서울우유 유기농 딸기우유 120ml 32개",
+  "brand": "서울우유",
+  "price": 24700,
+  "was": 34900,
+  "disc": 29,
+  "unitLabel": "1개당",
+  "unitValue": 772,
+  "unitBase": 32,
+  "unitWord": "개",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "34,900 → 24,700원(29%) · 무료배송(제주/도서산간 7,000원) · 120ml×32개 · 1개당 772원 · 리뷰 3(4.3)",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 34,900원 → 24,700원(29%) · 유기농 딸기우유 120ml×32개(가공유·단일옵션) · 무료배송(일반택배, 제주도/도서산간 지역 7,000원) · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.3·리뷰 3·스타일링샷 7 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 매일유업 매일 바이오 ZERO 190ml 24팩(new-20261220-b20, 17,300원)을 내려 같은 음료·유제품 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 24,700원·정가 34,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 3) → 유지 · 12/23 19:09 재확인(오늘의집 24,700원·정가 34,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 3) → 유지 · 12/23 23:13 재확인(오늘의집 24,700원·정가 34,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 3) → 유지 · 12/24 08:11 재확인(오늘의집 24,700원·정가 34,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 3) → 유지 · 12/24 12:15 재확인(오늘의집 24,700원·정가 34,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 3) → 유지 · 12/24 16:10 재확인(오늘의집 24,700원·정가 34,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 3) → 유지 · 12/24 20:11 재확인(오늘의집 24,700원·정가 34,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 3) → 유지 · 12/25 00:15 재확인(오늘의집 24,700원·정가 34,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 3) → 유지 · 12/25 09:13 재확인(오늘의집 24,700원·정가 34,900원(29%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 3) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/3879503",
+  "refUrl": "",
+  "note": "서울우유 유기농 딸기우유 120ml 32개. 29% 할인 24,700원, 1개당 772원, 무료배송, 리뷰 3(4.3).",
+  "ages": [
+   "toddler",
+   "kids",
+   "family"
+  ],
+  "cat": "음료·유제품",
+  "emoji": "🥛",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/26457462/1788255580292.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b21",
+  "name": "그릭당 산미없는 무가당 수제 그릭요거트 500g 4가지맛",
+  "brand": "그릭당",
+  "price": 19900,
+  "was": 27900,
+  "disc": 28,
+  "unitLabel": "100g당",
+  "unitValue": 3980,
+  "unitBase": 500,
+  "unitWord": "g",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "27,900 → 19,900원(28%) · 무료배송(제주/도서산간 4,000원) · 500g(플레인·그린티·얼그레이·바닐라빈 4종) · 100g당 3,980원 · 13:00까지 결제 시 오늘 출발 · 리뷰 21(4.9)",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 27,900원 → 19,900원(28%) · 무가당 수제 그릭요거트 500g 4가지맛(플레인·그린티·얼그레이·바닐라빈·그래놀라 추가 옵션) · 무료배송(일반택배, 제주도/도서산간 지역 4,000원) · 13:00까지 결제 시 오늘 출발 · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.9·리뷰 21·스타일링샷 161 · 이미지 og:image HTTP 200·1200×1200(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 서울우유 리이브 사과 190ml×24개(new-20261220-b21, 12,900원)을 내려 같은 음료·유제품 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 19,900원·정가 27,900원(28%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 21) → 유지 · 12/23 19:09 재확인(오늘의집 19,900원·정가 27,900원(28%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 21) → 유지 · 12/23 23:13 재확인(오늘의집 19,900원·정가 27,900원(28%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 21) → 유지 · 12/24 08:11 재확인(오늘의집 19,900원·정가 27,900원(28%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 21) → 유지 · 12/24 12:15 재확인(오늘의집 19,900원·정가 27,900원(28%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 21) → 유지 · 12/24 16:10 재확인(오늘의집 19,900원·정가 27,900원(28%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 21) → 유지 · 12/24 20:11 재확인(오늘의집 19,900원·정가 27,900원(28%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 21) → 유지 · 12/25 00:15 재확인(오늘의집 19,900원·정가 27,900원(28%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 21) → 유지 · 12/25 09:13 재확인(오늘의집 19,900원·정가 27,900원(28%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 21) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/2594338",
+  "refUrl": "",
+  "note": "그릭당 무가당 수제 그릭요거트 500g 4가지맛. 28% 할인 19,900원, 100g당 3,980원, 무료배송, 리뷰 21(4.9).",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "음료·유제품",
+  "emoji": "🥣",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-528241165824128.png?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-c7",
+  "name": "늘신선 [익산] 산지에서 바로오는 햇 양파 5kg / 3kg / 10kg 실중량 농협선별",
+  "brand": "늘신선",
+  "price": 6600,
+  "was": 20000,
+  "disc": 67,
+  "unitLabel": "100g당",
+  "unitValue": 220,
+  "unitBase": 3000,
+  "unitWord": "g",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "20,000 → 6,600원(67%) · 무료배송(제주/도서산간 1,000원) · 3kg/5kg/10kg [특품] 실중량 선택(최저가 옵션 3kg 기준) · 100g당 220원 · 평일 14:00까지 결제 시 · 12/28(월) 이내 도착 92% · 리뷰 838(4.7) · 구매 9위 쌀·채소 · 상품 쿠폰 660원",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 19:09 오늘의집 상품 페이지 확인 · 정가 20,000원 → 6,600원(67%) · 늘신선 [익산] 산지에서 바로오는 햇 양파 5kg / 3kg / 10kg 실중량 농협선별(옵션 [특품] 단단 양파 3kg·5kg·10kg 실중량·최저가 옵션 3kg 기준) · 무료배송(일반택배, 제주도/도서산간 지역 1,000원) · 평일 14:00까지 결제 시 · 12/28(월) 이내 도착 92% · 재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true) · 평점 4.7·리뷰 838·스크랩 514 · 구매 9위 쌀·채소 · 상품 쿠폰 660원 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: 가격 인상(9,900원→10,900원, 68%→65%)된 늘신선 [고창] 김민상 농부 황토밭 꿀밤고구마(new-20261223-b36)를 내려 같은 과일·채소 카테고리의 새 특가로 대체 등록 · 12/23 23:13 재확인(오늘의집 6,600원·정가 20,000원(67%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 842) → 유지 · 12/24 08:11 재확인(오늘의집 6,600원·정가 20,000원(67%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 843) → 유지 · 12/24 12:15 재확인(오늘의집 6,600원·정가 20,000원(67%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 844) → 유지 · 12/24 16:10 재확인(오늘의집 6,600원·정가 20,000원(67%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 847) → 유지 · 12/24 20:11 재확인(오늘의집 6,600원·정가 20,000원(67%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 849) → 유지 · 12/25 00:15 재확인(오늘의집 6,600원·정가 20,000원(67%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 850) → 유지 · 12/25 09:13 재확인(오늘의집 6,600원·정가 20,000원(67%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 852) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/3937760",
+  "refUrl": "",
+  "note": "늘신선 익산 햇 양파 3kg~10kg. 67% 할인 6,600원, 100g당 220원(3kg 기준), 무료배송, 리뷰 838(4.7), 구매 9위 쌀·채소.",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "과일·채소",
+  "emoji": "🧅",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-497393733484608.png?w=1200",
+  "addedAt": "2026-12-23T19:09:00+09:00"
+ },
+ {
+  "id": "new-20261223-b37",
+  "name": "이프레시 26년 첫수확 햇배 4.5kg 실중량 중과 한정수량 / 사이즈 선택",
+  "brand": "이프레시",
+  "price": 10400,
+  "was": 29900,
+  "disc": 65,
+  "unitLabel": "100g당",
+  "unitValue": 231,
+  "unitBase": 4500,
+  "unitWord": "g",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "29,900 → 10,400원(65%) · 무료배송(제주/도서산간 배송 불가) · 4.5kg(중소과·중과·중대과·대과 선택·최저가 옵션 기준) · 100g당 231원 · 평일 14:00까지 결제 시 · 12/30(수) 이내 도착 85% · 리뷰 183(4.5) · 구매 TOP 50 과일 · 상품 쿠폰 1,040원",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 29,900원 → 10,400원(65%) · 국내산 실속형 햇배 4.5kg(중소과 10~11과·중과 8~9과·중대과 6~7과·대과 5과내외 선택·원산지 국내산) · 무료배송(일반택배, 제주도/도서산간 지역 배송 불가) · 평일 14:00까지 결제 시 · 12/30(수) 이내 도착 85% · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.5·리뷰 183·스타일링샷 61 · 구매 TOP 50 과일 · 상품 쿠폰 1,040원 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 늘신선 [산지직송] 햇 신고배 4.5kg 중소과(new-20261220-b23, 10,900원)을 내려 같은 과일·채소 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 10,400원·정가 29,900원(65%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 183) → 유지 · 12/23 19:09 재확인(오늘의집 10,400원·정가 29,900원(65%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 183) → 유지 · 12/23 23:13 재확인(오늘의집 10,400원·정가 29,900원(65%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 184) → 유지 · 12/24 08:11 재확인(오늘의집 10,400원·정가 29,900원(65%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 184) → 유지 · 12/24 12:15 재확인(오늘의집 10,400원·정가 29,900원(65%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 184) → 유지 · 12/24 16:10 재확인(오늘의집 10,400원·정가 29,900원(65%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 184) → 유지 · 12/24 20:11 재확인(오늘의집 10,400원·정가 29,900원(65%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 184) → 유지 · 12/25 00:15 재확인(오늘의집 10,400원·정가 29,900원(65%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 184) → 유지 · 12/25 09:13 재확인(오늘의집 10,400원·정가 29,900원(65%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 184) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/4155057",
+  "refUrl": "",
+  "note": "이프레시 26년 첫수확 햇배 4.5kg. 65% 할인 10,400원, 100g당 231원, 무료배송, 리뷰 183(4.5), 구매 TOP 50 과일, 상품 쿠폰 1,040원.",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "과일·채소",
+  "emoji": "🍐",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-551566996856896.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b38",
+  "name": "늘신선 [익산] 한정수량 특품 특고당도 샤인머스켓 2kg / 4kg 농협선별 산지직송",
+  "brand": "늘신선",
+  "price": 17900,
+  "was": 49900,
+  "disc": 64,
+  "unitLabel": "100g당",
+  "unitValue": 895,
+  "unitBase": 2000,
+  "unitWord": "g",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "49,900 → 17,900원(64%) · 무료배송(제주/도서산간 1,000원) · 2kg/4kg(일반·선물포장 선택·최저가 옵션 2kg 기준) · 100g당 895원 · 평일 12:00까지 결제 시 · 12/29(화) 이내 도착 82% · 리뷰 214(4.6) · 구매 19위 과일 · 상품 쿠폰 1,790원",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 49,900원 → 17,900원(64%) · [특품] 샤인머스켓 2kg(일반포장 3~4수·선물포장)·4kg(일반포장 4~6수·선물포장) 선택(국내산·최저가 옵션 2kg 기준) · 무료배송(일반택배, 제주도/도서산간 지역 1,000원) · 평일 12:00까지 결제 시 · 12/29(화) 이내 도착 82% · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.6·리뷰 214·스타일링샷 491 · 구매 19위 과일 · 상품 쿠폰 1,790원 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 감동몰 [산지직송] 고흥 골드 키위 2kg(new-20261220-b24, 9,900원)을 내려 같은 과일·채소 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 17,900원·정가 49,900원(64%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 214) → 유지 · 12/23 19:09 재확인(오늘의집 17,900원·정가 49,900원(64%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 214) → 유지 · 12/23 23:13 재확인(오늘의집 17,900원·정가 49,900원(64%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 215) → 유지 · 12/24 08:11 재확인(오늘의집 17,900원·정가 49,900원(64%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 215) → 유지 · 12/24 12:15 재확인(오늘의집 17,900원·정가 49,900원(64%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 215) → 유지 · 12/24 16:10 재확인(오늘의집 17,900원·정가 49,900원(64%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 215) → 유지 · 12/24 20:11 재확인(오늘의집 17,900원·정가 49,900원(64%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 215) → 유지 · 12/25 00:15 재확인(오늘의집 17,900원·정가 49,900원(64%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 215) → 유지 · 12/25 09:13 재확인(오늘의집 17,900원·정가 49,900원(64%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 216) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/4182134",
+  "refUrl": "",
+  "note": "늘신선 익산 샤인머스켓 2kg/4kg. 64% 할인 17,900원, 100g당 895원, 무료배송, 리뷰 214(4.6), 구매 19위 과일, 상품 쿠폰 1,790원.",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "과일·채소",
+  "emoji": "🍇",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-530021130153984.png?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b39",
+  "name": "맛젤 [특대과] 제스프리 썬 골드키위 11입 1.5kg내외",
+  "brand": "맛젤",
+  "price": 12990,
+  "was": 27900,
+  "disc": 53,
+  "unitLabel": "100g당",
+  "unitValue": 866,
+  "unitBase": 1500,
+  "unitWord": "g",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "27,900 → 12,990원(53%) · 무료배송(제주/도서산간 7,000원) · 11입 1.5kg내외(특대과·중소과·점보 선택) · 100g당 866원 · 13:00까지 결제 시 오늘 출발 · 12/28(월) 이내 도착 90% · 리뷰 856(4.8) · 구매 20위 과일 · 상품 쿠폰 1,299원",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 27,900원 → 12,990원(53%) · [특대과] 제스프리 썬 골드키위 11입 1.5kg내외(개당 140g내외·제주산·중소과 12입·점보 10입 선택) · 무료배송(일반택배, 제주도/도서산간 지역 7,000원) · 13:00까지 결제 시 오늘 출발 · 12/28(월) 이내 도착 90% · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.8·리뷰 856·스타일링샷 384 · 구매 20위 과일 · 상품 쿠폰 1,299원 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 늘신선 [익산] 산지직송 햇 양파 5kg(new-20261220-b26, 6,600원)을 내려 같은 과일·채소 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 12,990원·정가 27,900원(53%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 856) → 유지 · 12/23 19:09 재확인(오늘의집 12,990원·정가 27,900원(53%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 856) → 유지 · 12/23 23:13 재확인(오늘의집 12,990원·정가 27,900원(53%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 857) → 유지 · 12/24 08:11 재확인(오늘의집 12,990원·정가 27,900원(53%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 857) → 유지 · 12/24 12:15 재확인(오늘의집 12,990원·정가 27,900원(53%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 858) → 유지 · 12/24 16:10 재확인(오늘의집 12,990원·정가 27,900원(53%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 859) → 유지 · 12/24 20:11 재확인(오늘의집 12,990원·정가 27,900원(53%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 859) → 유지 · 12/25 00:15 재확인(오늘의집 12,990원·정가 27,900원(53%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 861) → 유지 · 12/25 09:13 재확인(오늘의집 12,990원·정가 27,900원(53%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 861) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/4004291",
+  "refUrl": "",
+  "note": "맛젤 제스프리 썬 골드키위 특대과 11입 1.5kg. 53% 할인 12,990원, 100g당 866원, 무료배송, 리뷰 856(4.8), 구매 20위 과일, 상품 쿠폰 1,299원.",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "과일·채소",
+  "emoji": "🥝",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-563891017658496.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b22",
+  "name": "일동후디스 후디스 하이키드 킨더밀쉬 200ml 48개",
+  "brand": "일동후디스",
+  "price": 50420,
+  "was": 87200,
+  "disc": 42,
+  "unitLabel": "1개당",
+  "unitValue": 1050,
+  "unitBase": 48,
+  "unitWord": "개",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "87,200 → 50,420원(42%) · 무료배송(도서산간 3,000원) · 200ml×48개(2박스) · 1개당 1,050원 · 리뷰 8(5.0) · 6개월 무이자할부 (월 8,404원)",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 87,200원 → 50,420원(42%) · 하이키드 킨더밀쉬 200ml 2박스(총48개) · 무료배송(일반택배, 도서산간 지역 3,000원) · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 5.0·리뷰 8 · 6개월 무이자할부 (월 8,404원) · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 남양유업 초유성분 아이엠마더 800g 1·2·3단계 6개입(new-20261220-b28, 204,140원)을 내려 같은 분유·이유식 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 50,420원·정가 87,200원(42%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 8) → 유지 · 12/23 19:09 재확인(오늘의집 50,420원·정가 87,200원(42%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 8) → 유지 · 12/23 23:13 재확인(오늘의집 50,420원·정가 87,200원(42%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 8) → 유지 · 12/24 08:11 재확인(오늘의집 50,420원·정가 87,200원(42%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 8) → 유지 · 12/24 12:15 재확인(오늘의집 50,420원·정가 87,200원(42%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 8) → 유지 · 12/24 16:10 재확인(오늘의집 50,420원·정가 87,200원(42%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 8) → 유지 · 12/24 20:11 재확인(오늘의집 50,420원·정가 87,200원(42%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 8) → 유지 · 12/25 00:15 재확인(오늘의집 50,420원·정가 87,200원(42%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 8) → 유지 · 12/25 09:13 재확인(오늘의집 50,420원·정가 87,200원(42%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 8) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/4278430",
+  "refUrl": "",
+  "note": "일동후디스 하이키드 킨더밀쉬 200ml 48개. 42% 할인 50,420원, 1개당 1,050원, 무료배송, 리뷰 8(5.0), 6개월 무이자할부.",
+  "ages": [
+   "toddler",
+   "kids"
+  ],
+  "cat": "분유·이유식",
+  "emoji": "🍼",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-538766541799488.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b23",
+  "name": "일동후디스 후디스 프리미엄 하이키드 600g 3캔",
+  "brand": "일동후디스",
+  "price": 59200,
+  "was": 86700,
+  "disc": 31,
+  "unitLabel": "1캔당",
+  "unitValue": 19733,
+  "unitBase": 3,
+  "unitWord": "캔",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "86,700 → 59,200원(31%) · 무료배송(도서산간 3,000원) · 600g×3캔 · 1캔당 19,733원 · 리뷰 4(5.0) · 6개월 무이자할부 (월 9,867원)",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 86,700원 → 59,200원(31%) · 후디스 프리미엄 하이키드 600g 3캔 · 무료배송(일반택배, 도서산간 지역 3,000원) · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 5.0·리뷰 4·스타일링샷 1 · 6개월 무이자할부 (월 9,867원) · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 남양유업 첫 100일 분유 (산양/아이엠마더/임페리얼XO 택1) 360g 3개입(new-20261220-b29, 27,240원)을 내려 같은 분유·이유식 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 59,200원·정가 86,700원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 4) → 유지 · 12/23 19:09 재확인(오늘의집 59,200원·정가 86,700원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 4) → 유지 · 12/23 23:13 재확인(오늘의집 59,200원·정가 86,700원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 4) → 유지 · 12/24 08:11 재확인(오늘의집 59,200원·정가 86,700원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 4) → 유지 · 12/24 12:15 재확인(오늘의집 59,200원·정가 86,700원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 4) → 유지 · 12/24 16:10 재확인(오늘의집 59,200원·정가 86,700원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 4) → 유지 · 12/24 20:11 재확인(오늘의집 59,200원·정가 86,700원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 4) → 유지 · 12/25 00:15 재확인(오늘의집 59,200원·정가 86,700원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 4) → 유지 · 12/25 09:13 재확인(오늘의집 59,200원·정가 86,700원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 4) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/4278435",
+  "refUrl": "",
+  "note": "일동후디스 프리미엄 하이키드 600g 3캔. 31% 할인 59,200원, 1캔당 19,733원, 무료배송, 리뷰 4(5.0), 6개월 무이자할부.",
+  "ages": [
+   "toddler",
+   "kids"
+  ],
+  "cat": "분유·이유식",
+  "emoji": "🍼",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-538769724293120.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b24",
+  "name": "홀레 [해외] 분유 4단계 600g x 8팩",
+  "brand": "홀레",
+  "price": 165300,
+  "was": 240000,
+  "disc": 31,
+  "unitLabel": "1팩당",
+  "unitValue": 20663,
+  "unitBase": 8,
+  "unitWord": "팩",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "240,000 → 165,300원(31%) · 무료배송(제주/도서산간 3,000원) · 600g×8팩(해외직구·스위스 홀레 4단계) · 1팩당 20,663원 · 리뷰 0 · 6개월 무이자할부 (월 27,550원)",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 240,000원 → 165,300원(31%) · [해외] 분유 4단계 600g×8팩(해외직구·스위스 홀레분유 4단계·단일옵션) · 무료배송(해외직구 일반택배, 제주도/도서산간 지역 3,000원) · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 리뷰 0 · 6개월 무이자할부 (월 27,550원) · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 남양유업 유기농 산양분유 800g 1·2·3단계 3개입(new-20261220-b30, 137,580원)을 내려 같은 분유·이유식 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 165,300원·정가 240,000원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 0) → 유지 · 12/23 19:09 재확인(오늘의집 165,300원·정가 240,000원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 0) → 유지 · 12/23 23:13 재확인(오늘의집 165,300원·정가 240,000원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/24 08:11 재확인(오늘의집 165,300원·정가 240,000원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/24 12:15 재확인(오늘의집 165,300원·정가 240,000원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/24 16:10 재확인(오늘의집 165,300원·정가 240,000원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/24 20:11 재확인(오늘의집 165,300원·정가 240,000원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/25 00:15 재확인(오늘의집 165,300원·정가 240,000원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/25 09:13 재확인(오늘의집 165,300원·정가 240,000원(31%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/1486952",
+  "refUrl": "",
+  "note": "홀레 분유 4단계 600g 8팩(해외직구). 31% 할인 165,300원, 1팩당 20,663원, 무료배송, 리뷰 0, 6개월 무이자할부.",
+  "ages": [
+   "toddler",
+   "kids"
+  ],
+  "cat": "분유·이유식",
+  "emoji": "🍼",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/9460889/1754454987294.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b25",
+  "name": "힙 [해외] 분유 프레 단계 600g x 8팩 독일분유",
+  "brand": "힙",
+  "price": 232600,
+  "was": 310000,
+  "disc": 24,
+  "unitLabel": "1팩당",
+  "unitValue": 29075,
+  "unitBase": 8,
+  "unitWord": "팩",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "310,000 → 232,600원(24%) · 무료배송(제주/도서산간 3,000원) · 600g×8팩(해외직구·독일 힙 프레) · 1팩당 29,075원 · 리뷰 10(5.0) · 구매 TOP 50 분유 · 6개월 무이자할부 (월 38,767원)",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 310,000원 → 232,600원(24%) · [해외] 분유 프레 단계 600g×8팩 독일분유(해외직구·독일 힙분유 프레·단일옵션) · 무료배송(해외직구 일반택배, 제주도/도서산간 지역 3,000원) · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 5.0·리뷰 10·스타일링샷 35 · 구매 TOP 50 분유 · 6개월 무이자할부 (월 38,767원) · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 일동후디스 트루맘 초유밀 플러스 90g 3캔(new-20261220-b31, 43,000원)을 내려 같은 분유·이유식 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 232,600원·정가 310,000원(24%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 10) → 유지 · 12/23 19:09 재확인(오늘의집 232,600원·정가 310,000원(24%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 10) → 유지 · 12/23 23:13 재확인(오늘의집 232,600원·정가 310,000원(24%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 10) → 유지 · 12/24 08:11 재확인(오늘의집 232,600원·정가 310,000원(24%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 10) → 유지 · 12/24 12:15 재확인(오늘의집 232,600원·정가 310,000원(24%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 10) → 유지 · 12/24 16:10 재확인(오늘의집 232,600원·정가 310,000원(24%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 10) → 유지 · 12/24 20:11 재확인(오늘의집 232,600원·정가 310,000원(24%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 10) → 유지 · 12/25 00:15 재확인(오늘의집 232,600원·정가 310,000원(24%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 10) → 유지 · 12/25 09:13 재확인(오늘의집 232,600원·정가 310,000원(24%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 10) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/1486963",
+  "refUrl": "",
+  "note": "힙 분유 프레 단계 600g 8팩(해외직구). 24% 할인 232,600원, 1팩당 29,075원, 무료배송, 리뷰 10(5.0), 6개월 무이자할부.",
+  "ages": [
+   "infant",
+   "toddler"
+  ],
+  "cat": "분유·이유식",
+  "emoji": "🍼",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/productions/165881735888383566.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b26",
+  "name": "남양유업 임페리얼 드림 XO 골드 2단계 800g 6캔",
+  "brand": "남양유업",
+  "price": 132000,
+  "was": 160000,
+  "disc": 17,
+  "unitLabel": "1캔당",
+  "unitValue": 22000,
+  "unitBase": 6,
+  "unitWord": "캔",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "160,000 → 132,000원(17%) · 무료배송(제주/도서산간 6,000원) · 800g×6캔(2단계) · 1캔당 22,000원 · 12:00까지 결제 시 오늘 출발 · 리뷰 10(4.9) · 6개월 무이자할부 (월 22,000원)",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 160,000원 → 132,000원(17%) · 임페리얼 드림 XO 골드 2단계 800g 6캔 · 무료배송(일반택배, 제주도/도서산간 지역 6,000원) · 12:00까지 결제 시 오늘 출발 · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.9·리뷰 10·스타일링샷 16 · 6개월 무이자할부 (월 22,000원) · 이미지 og:image HTTP 200·1080×1080(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 짱죽 냉장이유식 초기 미음 (5개월부터) 140g(new-20261220-b32, 3,400원)을 내려 같은 분유·이유식 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 132,000원·정가 160,000원(17%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 10) → 유지 · 12/23 19:09 재확인(오늘의집 132,000원·정가 160,000원(17%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 10) → 유지 · 12/23 23:13 재확인(오늘의집 132,000원·정가 160,000원(17%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 10) → 유지 · 12/24 08:11 재확인(오늘의집 132,000원·정가 160,000원(17%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 10) → 유지 · 12/24 12:15 재확인(오늘의집 132,000원·정가 160,000원(17%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 10) → 유지 · 12/24 16:10 재확인(오늘의집 132,000원·정가 160,000원(17%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 10) → 유지 · 12/24 20:11 재확인(오늘의집 132,000원·정가 160,000원(17%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 10) → 유지 · 12/25 00:15 재확인(오늘의집 132,000원·정가 160,000원(17%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 10) → 유지 · 12/25 09:13 재확인(오늘의집 132,000원·정가 160,000원(17%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 10) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/2010629",
+  "refUrl": "",
+  "note": "남양유업 임페리얼 드림 XO 골드 2단계 800g 6캔. 17% 할인 132,000원, 1캔당 22,000원, 무료배송, 리뷰 10(4.9), 6개월 무이자할부.",
+  "ages": [
+   "infant",
+   "toddler"
+  ],
+  "cat": "분유·이유식",
+  "emoji": "🍼",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/productions/170227698117645048.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b27",
+  "name": "짱죽 냉장이유식 초기 묽은죽 (7개월부터)",
+  "brand": "짱죽",
+  "price": 3400,
+  "was": 6000,
+  "disc": 43,
+  "unitLabel": "100g당",
+  "unitValue": 2429,
+  "unitBase": 140,
+  "unitWord": "g",
+  "badges": [
+   "조건부 무료배송"
+  ],
+  "condition": "6,000 → 3,400원(43%) · 배송비 3,000원(30,000원 이상 무료배송) · 140g(12종 중 1개) · 100g당 2,429원 · 리뷰 0",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 6,000원 → 3,400원(43%) · 냉장이유식 초기 묽은죽 140g 1개(한우콜라비묽은죽 등 12종 중 선택·영·유아용 이유식·냉장보관 약 20~21일) · 배송비 3,000원(30,000원 이상 무료배송) · 일반택배 · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 리뷰 0 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 짱죽 냉장이유식 후기 진밥 (11개월부터) 160g(new-20261220-b33, 5,200원)을 내려 같은 분유·이유식 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 0) → 유지 · 12/23 19:09 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 0) → 유지 · 12/23 23:13 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/24 08:11 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/24 12:15 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/24 16:10 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/24 20:11 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/25 00:15 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/25 09:13 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/3472004",
+  "refUrl": "",
+  "note": "짱죽 냉장이유식 초기 묽은죽 140g. 43% 할인 3,400원, 100g당 2,429원, 리뷰 0.",
+  "ages": [
+   "infant"
+  ],
+  "cat": "분유·이유식",
+  "emoji": "🥣",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-360877277413504.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b28",
+  "name": "짱죽 실온 이유식 초기 묽은죽 (7개월부터)",
+  "brand": "짱죽",
+  "price": 3400,
+  "was": 6000,
+  "disc": 43,
+  "unitLabel": "100g당",
+  "unitValue": 2429,
+  "unitBase": 140,
+  "unitWord": "g",
+  "badges": [
+   "조건부 무료배송"
+  ],
+  "condition": "6,000 → 3,400원(43%) · 배송비 3,000원(30,000원 이상 무료배송) · 140g(8종 중 1개) · 100g당 2,429원 · 리뷰 0",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 6,000원 → 3,400원(43%) · 실온 이유식 초기 묽은죽 140g 1개(한우콜라비묽은죽 등 8종 중 선택·영·유아용 이유식·실온보관 약 5개월) · 배송비 3,000원(30,000원 이상 무료배송) · 일반택배 · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 리뷰 0 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 짱죽 냉장이유식 어린이 반찬 19종(new-20261220-b34, 5,200원)을 내려 같은 분유·이유식 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 0) → 유지 · 12/23 19:09 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 0) → 유지 · 12/23 23:13 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/24 08:11 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/24 12:15 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/24 16:10 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/24 20:11 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/25 00:15 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지 · 12/25 09:13 재확인(오늘의집 3,400원·정가 6,000원(43%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 0) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/3516932",
+  "refUrl": "",
+  "note": "짱죽 실온 이유식 초기 묽은죽 140g. 43% 할인 3,400원, 100g당 2,429원, 리뷰 0.",
+  "ages": [
+   "infant"
+  ],
+  "cat": "분유·이유식",
+  "emoji": "🥣",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-371110149521408.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b29",
+  "name": "마녀바스켓 맘스터치 시그니처 통살 치킨텐더 1kg",
+  "brand": "마녀바스켓",
+  "price": 14500,
+  "was": 33900,
+  "disc": 57,
+  "unitLabel": "100g당",
+  "unitValue": 1450,
+  "unitBase": 1000,
+  "unitWord": "g",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "33,900 → 14,500원(57%) · 무료배송(제주/도서산간 배송 불가) · 1kg(1개) · 100g당 1,450원 · 리뷰 6(5.0)",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 33,900원 → 14,500원(57%) · 맘스터치 시그니처 통살 치킨텐더 1kg 1개(분쇄가공육제품·단일상품) · 무료배송(일반택배, 제주도/도서산간 지역 배송 불가) · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 5.0·리뷰 6·스타일링샷 17 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 아임닭 맛있는 두부 볶음밥 200g 4종 12팩(new-20261220-b35, 18,900원)을 내려 같은 냉동·간편식 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 14,500원·정가 33,900원(57%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 6) → 유지 · 12/23 19:09 재확인(오늘의집 14,500원·정가 33,900원(57%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 6) → 유지 · 12/23 23:13 재확인(오늘의집 14,500원·정가 33,900원(57%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 6) → 유지 · 12/24 08:11 재확인(오늘의집 14,500원·정가 33,900원(57%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 6) → 유지 · 12/24 12:15 재확인(오늘의집 14,500원·정가 33,900원(57%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 6) → 유지 · 12/24 16:10 재확인(오늘의집 14,500원·정가 33,900원(57%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 6) → 유지 · 12/24 20:11 재확인(오늘의집 14,500원·정가 33,900원(57%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 6) → 유지 · 12/25 00:15 재확인(오늘의집 14,500원·정가 33,900원(57%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 6) → 유지 · 12/25 09:13 재확인(오늘의집 14,500원·정가 33,900원(57%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 6) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/2262363",
+  "refUrl": "",
+  "note": "마녀바스켓 맘스터치 시그니처 통살 치킨텐더 1kg. 57% 할인 14,500원, 100g당 1,450원, 무료배송, 리뷰 6(5.0).",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "냉동·간편식",
+  "emoji": "🍗",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/18656723/1793582164102.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b30",
+  "name": "CJ제일제당 냉동 비비고 생선구이 3종 골라담기 (순살고등어/순살삼치/연어)",
+  "brand": "CJ제일제당",
+  "price": 30900,
+  "was": 69900,
+  "disc": 55,
+  "unitLabel": "",
+  "unitValue": null,
+  "unitBase": null,
+  "unitWord": "",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "69,900 → 30,900원(55%) · 무료배송(제주/도서산간 7,000원) · 3종 골라담기(고등어·삼치·연어 2봉 조합) · 12/28(월) 이내 도착 80% · 리뷰 26(4.6) · 상품 쿠폰 3,090원",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 69,900원 → 30,900원(55%) · 냉동 비비고 생선구이 3종 골라담기(순살 고등어 60g×3·순살 삼치 60g×3·연어 스테이크 60g×2 2봉 조합 9개) · 무료배송(일반택배, 제주도/도서산간 지역 7,000원) · 12/28(월) 이내 도착 80% · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.6·리뷰 26·스타일링샷 68 · 상품 쿠폰 3,090원 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 CJ제일제당 비비고 왕교자 1.05kg×2 + 김치 왕교자 1.05kg×2(new-20261220-b36, 37,900원)을 내려 같은 냉동·간편식 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 30,900원·정가 69,900원(55%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 26) → 유지 · 12/23 19:09 재확인(오늘의집 30,900원·정가 69,900원(55%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 26) → 유지 · 12/23 23:13 재확인(오늘의집 30,900원·정가 69,900원(55%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 26) → 유지 · 12/24 08:11 재확인(오늘의집 30,900원·정가 69,900원(55%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 26) → 유지 · 12/24 12:15 재확인(오늘의집 30,900원·정가 69,900원(55%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 26) → 유지 · 12/24 16:10 재확인(오늘의집 30,900원·정가 69,900원(55%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 26) → 유지 · 12/24 20:11 재확인(오늘의집 30,900원·정가 69,900원(55%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 26) → 유지 · 12/25 00:15 재확인(오늘의집 30,900원·정가 69,900원(55%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 26) → 유지 · 12/25 09:13 재확인(오늘의집 30,900원·정가 69,900원(55%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 26) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/3131491",
+  "refUrl": "",
+  "note": "CJ제일제당 냉동 비비고 생선구이 3종 골라담기. 55% 할인 30,900원, 무료배송, 리뷰 26(4.6), 상품 쿠폰 3,090원.",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "냉동·간편식",
+  "emoji": "🐟",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-555141804314688.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b31",
+  "name": "아임닭 바쁘닭 현미주먹밥 6종 100g 30팩",
+  "brand": "아임닭",
+  "price": 39900,
+  "was": 88500,
+  "disc": 54,
+  "unitLabel": "1팩당",
+  "unitValue": 1330,
+  "unitBase": 30,
+  "unitWord": "팩",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "88,500 → 39,900원(54%) · 무료배송(지역별 차등배송비) · 100g×30팩(6종 혼합) · 1팩당 1,330원 · 12:00까지 결제 시 오늘 출발 · 12/28(월) 이내 도착 99% · 리뷰 298(4.8) · 구매 TOP 50 즉석밥·볶음밥",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 88,500원 → 39,900원(54%) · 바쁘닭 현미주먹밥 6종 혼합 100g 30팩(즉석조리식품·가열하여 섭취하는 냉동식품) · 무료배송(일반택배, 지역별 차등배송비) · 12:00까지 결제 시 오늘 출발 · 12/28(월) 이내 도착 99% · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.8·리뷰 298·스타일링샷 165 · 구매 TOP 50 즉석밥·볶음밥 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 한우물 참치김치 구운주먹밥 100g×5 + 참치마요 구운주먹밥 100g×5(new-20261220-b37, 12,100원)을 내려 같은 냉동·간편식 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 39,900원·정가 88,500원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 298) → 유지 · 12/23 19:09 재확인(오늘의집 39,900원·정가 88,500원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 298) → 유지 · 12/23 23:13 재확인(오늘의집 39,900원·정가 88,500원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 298) → 유지 · 12/24 08:11 재확인(오늘의집 39,900원·정가 88,500원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 298) → 유지 · 12/24 12:15 재확인(오늘의집 39,900원·정가 88,500원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 298) → 유지 · 12/24 16:10 재확인(오늘의집 39,900원·정가 88,500원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 298) → 유지 · 12/24 20:11 재확인(오늘의집 39,900원·정가 88,500원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 298) → 유지 · 12/25 00:15 재확인(오늘의집 39,900원·정가 88,500원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 298) → 유지 · 12/25 09:13 재확인(오늘의집 39,900원·정가 88,500원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 298) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/1940228",
+  "refUrl": "",
+  "note": "아임닭 바쁘닭 현미주먹밥 6종 100g 30팩. 54% 할인 39,900원, 1팩당 1,330원, 무료배송, 리뷰 298(4.8), 구매 TOP 50 즉석밥·볶음밥.",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "냉동·간편식",
+  "emoji": "🍙",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-219228913492096.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b32",
+  "name": "맛꾼 물 넣으면 완성! 간편한 가성비 순대/돼지 국밥 150g 2팩",
+  "brand": "맛꾼",
+  "price": 9900,
+  "was": 21900,
+  "disc": 54,
+  "unitLabel": "1팩당",
+  "unitValue": 4950,
+  "unitBase": 2,
+  "unitWord": "팩",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "21,900 → 9,900원(54%) · 무료배송(제주/도서산간 배송 불가) · 150g×2팩(돼지국밥·순대국밥 등 선택) · 1팩당 4,950원 · 12/28(월) 이내 도착 91% · 리뷰 29(4.9) · 구매 16위 국·탕·찌개",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 21,900원 → 9,900원(54%) · 순대/돼지 국밥 150g 2팩(돼지국밥·순대국밥·얼큰돼지국밥·얼큰순대국밥 등 7개 조합) · 무료배송(일반택배, 제주도/도서산간 지역 배송 불가) · 12/28(월) 이내 도착 91% · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.9·리뷰 29·스타일링샷 76 · 구매 16위 국·탕·찌개 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 CJ제일제당 고메 소바바 순살 210g 3+3 골라담기(new-20261220-b38, 27,500원)을 내려 같은 냉동·간편식 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 9,900원·정가 21,900원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 29) → 유지 · 12/23 19:09 재확인(오늘의집 9,900원·정가 21,900원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 29) → 유지 · 12/23 23:13 재확인(오늘의집 9,900원·정가 21,900원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 29) → 유지 · 12/24 08:11 재확인(오늘의집 9,900원·정가 21,900원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 29) → 유지 · 12/24 12:15 재확인(오늘의집 9,900원·정가 21,900원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 29) → 유지 · 12/24 16:10 재확인(오늘의집 9,900원·정가 21,900원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 29) → 유지 · 12/24 20:11 재확인(오늘의집 9,900원·정가 21,900원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 29) → 유지 · 12/25 00:15 재확인(오늘의집 9,900원·정가 21,900원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 29) → 유지 · 12/25 09:13 재확인(오늘의집 9,900원·정가 21,900원(54%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 29) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/1660401",
+  "refUrl": "",
+  "note": "맛꾼 순대/돼지 국밥 150g 2팩. 54% 할인 9,900원, 1팩당 4,950원, 무료배송, 리뷰 29(4.9), 구매 16위 국·탕·찌개.",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "냉동·간편식",
+  "emoji": "🍲",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-468108851228672.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b33",
+  "name": "옥이네 떡볶이 340g*4팩",
+  "brand": "옥이네",
+  "price": 10900,
+  "was": 19600,
+  "disc": 44,
+  "unitLabel": "1팩당",
+  "unitValue": 2725,
+  "unitBase": 4,
+  "unitWord": "팩",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "19,600 → 10,900원(44%) · 무료배송(제주/도서산간 배송 불가) · 340g×4팩(순한맛·매운맛·쫄볶이 선택) · 1팩당 2,725원 · 12:00까지 결제 시 오늘 출발 · 리뷰 53(4.7) · 구매 TOP 50 떡볶이·튀김·분식",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 19,600원 → 10,900원(44%) · 옥이네 떡볶이 340g×4팩(순한맛·매운맛·쫄볶이 조합 16개·떡류) · 무료배송(일반택배, 제주도/도서산간 지역 배송 불가) · 12:00까지 결제 시 오늘 출발 · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.7·리뷰 53·스타일링샷 60 · 구매 TOP 50 떡볶이·튀김·분식 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 유혜광돈까스 수제통등심돈까스 10장 (1팩 2개·총 5팩)(new-20261220-b39, 19,900원)을 내려 같은 냉동·간편식 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 10,900원·정가 19,600원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 53) → 유지 · 12/23 19:09 재확인(오늘의집 10,900원·정가 19,600원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 53) → 유지 · 12/23 23:13 재확인(오늘의집 10,900원·정가 19,600원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 53) → 유지 · 12/24 08:11 재확인(오늘의집 10,900원·정가 19,600원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 53) → 유지 · 12/24 12:15 재확인(오늘의집 10,900원·정가 19,600원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 53) → 유지 · 12/24 16:10 재확인(오늘의집 10,900원·정가 19,600원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 53) → 유지 · 12/24 20:11 재확인(오늘의집 10,900원·정가 19,600원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 53) → 유지 · 12/25 00:15 재확인(오늘의집 10,900원·정가 19,600원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 53) → 유지 · 12/25 09:13 재확인(오늘의집 10,900원·정가 19,600원(44%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 53) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/2372334",
+  "refUrl": "",
+  "note": "옥이네 떡볶이 340g 4팩. 44% 할인 10,900원, 1팩당 2,725원, 무료배송, 리뷰 53(4.7).",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "냉동·간편식",
+  "emoji": "🍲",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-207598097612864.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b34",
+  "name": "오뚜기 XO 수제통새우만두 4봉 외 4봉+4봉 골라담기 (고기/김치/군만두/굴림만두/딤섬/동파육)",
+  "brand": "오뚜기",
+  "price": 27900,
+  "was": 45900,
+  "disc": 39,
+  "unitLabel": "",
+  "unitValue": null,
+  "unitBase": null,
+  "unitWord": "",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "45,900 → 27,900원(39%) · 무료배송(제주/도서산간 배송 불가) · 4봉 또는 4+4봉 골라담기(수제통새우만두·교자·군만두·굴림만두·딤섬 등) · 지금 주문 시 내일 출발 · 12/28(월) 이내 도착 90% · 리뷰 1,088(4.9) · 구매 1위 만두·치킨·돈까스 · 상품 쿠폰 3,348원",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 45,900원 → 27,900원(39%) · XO 수제통새우만두 4봉 외 4봉+4봉 골라담기(수제통새우만두·교자고기·교자새우홍게살·교자김치·군만두고기듬뿍·굴림만두고기·물만두·딤섬 등 48개 조합) · 무료배송(일반택배, 제주도/도서산간 지역 배송 불가) · 지금 주문 시 내일 출발 · 12/28(월) 이내 도착 90% · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.9·리뷰 1,088·스타일링샷 305 · 구매 1위 만두·치킨·돈까스 · 상품 쿠폰 3,348원 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 오뚜기 냉동 피자 14종 골라담기 (이딸리아나/크러스트/콤비네이션/불고기 등)(new-20261220-b40, 26,950원)을 내려 같은 냉동·간편식 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 27,900원·정가 45,900원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 1,088) → 유지 · 12/23 19:09 재확인(오늘의집 27,900원·정가 45,900원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 1,088) → 유지 · 12/23 23:13 재확인(오늘의집 27,900원·정가 45,900원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 1,088) → 유지 · 12/24 08:11 재확인(오늘의집 27,900원·정가 45,900원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 1088) → 유지 · 12/24 12:15 재확인(오늘의집 27,900원·정가 45,900원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 1,088) → 유지 · 12/24 16:10 재확인(오늘의집 27,900원·정가 45,900원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 1,088) → 유지 · 12/24 20:11 재확인(오늘의집 27,900원·정가 45,900원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 1,088) → 유지 · 12/25 00:15 재확인(오늘의집 27,900원·정가 45,900원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 1,088) → 유지 · 12/25 09:13 재확인(오늘의집 27,900원·정가 45,900원(39%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 1,088) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/2845337",
+  "refUrl": "",
+  "note": "오뚜기 XO 수제통새우만두 4봉 외 4봉+4봉 골라담기. 39% 할인 27,900원, 무료배송, 리뷰 1,088(4.9), 구매 1위 만두·치킨·돈까스, 상품 쿠폰 3,348원.",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "냉동·간편식",
+  "emoji": "🥟",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-569203976032256.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261223-b35",
+  "name": "올반 인생 왕교자 210g 5+5 (총10봉) 외 짬뽕 명란 김치 갈비",
+  "brand": "올반",
+  "price": 17900,
+  "was": 28900,
+  "disc": 38,
+  "unitLabel": "1봉당",
+  "unitValue": 1790,
+  "unitBase": 10,
+  "unitWord": "봉",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "28,900 → 17,900원(38%) · 무료배송(제주/도서산간 3,000원) · 210g×10봉(5+5) 외 골라담기 · 1봉당 1,790원 · 12/28(월) 이내 도착 95% · 리뷰 316(4.9) · 구매 TOP 50 만두·치킨·돈까스 · 상품 쿠폰 3,043원",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-23 11:24 오늘의집 상품 페이지 확인 · 정가 28,900원 → 17,900원(38%) · 인생 왕교자 210g 5+5(총10봉) 외 짬뽕·명란·김치·갈비 등 12개 조합 · 무료배송(일반택배, 제주도/도서산간 지역 3,000원) · 12/28(월) 이내 도착 95% · 재고 있음(isSoldOut false)·구매가능(isBuyable true) · 평점 4.9·리뷰 316·스타일링샷 82 · 구매 TOP 50 만두·치킨·돈까스 · 상품 쿠폰 3,043원 · 이미지 og:image HTTP 200·1200×1200(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-20 11:10)한 욜로부로 팔도진미 수원식 뼈없는 순살 왕 갈비탕 500g×4팩(new-20261220-b41, 15,900원)을 내려 같은 냉동·간편식 카테고리의 새 특가로 대체 등록(11:00 75건 대량 교체 파트 B) · 12/23 15:07 재확인(오늘의집 17,900원·정가 28,900원(38%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 316) → 유지 · 12/23 19:09 재확인(오늘의집 17,900원·정가 28,900원(38%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·리뷰 316) → 유지 · 12/23 23:13 재확인(오늘의집 17,900원·정가 28,900원(38%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 316) → 유지 · 12/24 08:11 재확인(오늘의집 17,900원·정가 28,900원(38%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 316) → 유지 · 12/24 12:15 재확인(오늘의집 17,900원·정가 28,900원(38%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 316) → 유지 · 12/24 16:10 재확인(오늘의집 17,900원·정가 28,900원(38%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 316) → 유지 · 12/24 20:11 재확인(오늘의집 17,900원·정가 28,900원(38%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 316) → 유지 · 12/25 00:15 재확인(오늘의집 17,900원·정가 28,900원(38%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 317) → 유지 · 12/25 09:13 재확인(오늘의집 17,900원·정가 28,900원(38%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 317) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/3527255",
+  "refUrl": "",
+  "note": "올반 인생 왕교자 210g 5+5 총 10봉. 38% 할인 17,900원, 1봉당 1,790원, 무료배송, 리뷰 316(4.9), 상품 쿠폰 3,043원.",
+  "ages": [
+   "family",
+   "kids"
+  ],
+  "cat": "냉동·간편식",
+  "emoji": "🥟",
+  "image": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/openapi/25323844/1790638083590.jpg?w=1200",
+  "addedAt": "2026-12-23T11:24:00+09:00"
+ },
+ {
+  "id": "new-20261224-6",
+  "name": "타카타카 new39컬러 유아KC인증 솔리드/스트라이프패턴 WP워터쉴드 방수매트리스커버 13사이즈",
+  "brand": "타카타카",
+  "price": 9900,
+  "was": 23900,
+  "disc": 58,
+  "unitLabel": "",
+  "unitValue": null,
+  "unitBase": null,
+  "unitWord": "",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "23,900 → 9,900원(58%) · 무료배송(제주도/도서산간 5,000원) · 13사이즈·39컬러 · 유아KC인증 · 방수매트리스커버 1장 · 이면 PU방수코팅 · 12/29(화) 이내 도착 90% · 리뷰 102,596(4.8)",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-24 12:15 오늘의집 상품 페이지 확인 · 정가 23,900원 → 9,900원(58%) · 타카타카 new39컬러 유아KC인증 솔리드/스트라이프패턴 WP워터쉴드 방수매트리스커버 13사이즈(구성 방수매트리스커버 1장·윗면 WP울트라파인화이바(폴리에스터 100%)·이면 PU방수코팅·측면 울트라파인화이바·13사이즈·39컬러) · 무료배송(제주도/도서산간 5,000원) · 12/29(화) 이내 도착 예정 90% · 재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true) · 평점 4.8·리뷰 102,596 · 이미지 og:image HTTP 200·750×750(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-21 12:10)한 슈너글 국민 아기욕조(온도감지 배수플러그)(new-20261221-5)를 내려 같은 유아용품 카테고리 새 특가로 대체 등록 · 12/24 16:10 재확인(오늘의집 9,900원·정가 23,900원(58%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 102,607) → 유지 · 12/24 20:11 재확인(오늘의집 9,900원·정가 23,900원(58%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 102,611) → 유지 · 12/25 00:15 재확인(오늘의집 9,900원·정가 23,900원(58%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 102,625) → 유지 · 12/25 09:13 재확인(오늘의집 9,900원·정가 23,900원(58%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 102,631) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/107013",
+  "refUrl": "",
+  "note": "타카타카 유아KC인증 방수매트리스커버(13사이즈·39컬러). 58% 할인 9,900원, 무료배송, 리뷰 102,596(4.8).",
+  "ages": [
+   "infant",
+   "toddler"
+  ],
+  "cat": "유아용품",
+  "emoji": "🛏️",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-571050813681792.jpg?w=1200",
+  "addedAt": "2026-12-24T12:15:00+09:00"
+ },
+ {
+  "id": "new-20261224-7",
+  "name": "아망떼물티슈 부드럽고 두꺼운 대용량 물티슈 볼드 75gsm 고평량 72매 20팩",
+  "brand": "아망떼물티슈",
+  "price": 31900,
+  "was": 79000,
+  "disc": 59,
+  "unitLabel": "1매당",
+  "unitValue": 22,
+  "unitBase": 1440,
+  "unitWord": "매",
+  "badges": [
+   "무료배송"
+  ],
+  "condition": "79,000 → 31,900원(59%) · 무료배송(제주도/도서산간 8,000원) · 72매×20팩(1,440매)·1매당 22원 · 75gsm·1팩당 445g · 평일 14:00까지 결제 시 오늘 출발 · 12/30(수) 이내 도착 99% · 리뷰 1,240(4.8)",
+  "source": "오늘의집",
+  "sourceNote": "2026-12-24 12:15 오늘의집 상품 페이지 확인 · 정가 79,000원 → 31,900원(59%) · 아망떼물티슈 부드럽고 두꺼운 대용량 물티슈 볼드 75gsm 고평량 72매 20팩(75gsm·72매×20팩=1,440매·1팩당 445g·1매당 22원) · 무료배송(제주도/도서산간 8,000원) · 평일 14:00까지 결제 시 오늘 출발·12/30(수) 이내 도착 예정 99% · 재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true) · 평점 4.8·리뷰 1,240 · 이미지 og:image HTTP 200·1000×1000(640px 이상) · 교체 사유: addedAt 72시간 경과(2026-12-21 12:10)한 디어커스 일장백 빅사이즈 캡형 무향 엠보싱 도톰한 아기물티슈 80매 10팩(new-20261221-6)을 내려 같은 기저귀·물티슈 카테고리 새 특가로 대체 등록 · 12/24 16:10 재확인(오늘의집 31,900원·정가 79,000원(59%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 1,240) → 유지 · 12/24 20:11 재확인(오늘의집 31,900원·정가 79,000원(59%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 1,240) → 유지 · 12/25 00:15 재확인(오늘의집 31,900원·정가 79,000원(59%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 1,241) → 유지 · 12/25 09:13 재확인(오늘의집 31,900원·정가 79,000원(59%) 유지·재고 있음(isSoldOut false)·구매가능(isBuyable true)·판매중(goodsStatus ON_SALE·isSelling true)·리뷰 1,241) → 유지",
+  "checked": "2026-12-25 09:13",
+  "url": "https://store.ohou.se/goods/3167470",
+  "refUrl": "",
+  "note": "아망떼 볼드 고평량 아기물티슈 75gsm 72매×20팩(1,440매, 1매당 22원). 59% 할인 31,900원, 무료배송, 리뷰 1,240(4.8).",
+  "ages": [
+   "infant",
+   "toddler"
+  ],
+  "cat": "기저귀·물티슈",
+  "emoji": "🧻",
+  "image": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-361954173214784.jpg?w=1200",
+  "addedAt": "2026-12-24T12:15:00+09:00"
+ }
+]
