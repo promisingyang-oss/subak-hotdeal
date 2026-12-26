@@ -22637,3 +22637,120 @@ deals.json : {
 - 대상 25건은 `checked`·`sourceNote` 외 필드는 백업과 완전 동일, 나머지 75건·`weekend`·`gonggu`·기타 메타 필드는 백업과 필드 단위 동일. 기존 라이브 61건은 백업과 동일, 신규 10건만 추가.
 - `python3 build.py` → `index.html` 내장 `EMBEDDED`가 `deals.json`과 JSON 동등(딜 100 · 라이브 71 · 주말 87 · 오늘공구 50 · `updatedAt` 2026-12-27T00:05:00+09:00).
 - 이 절이 이번 회차 확인 근거의 기록본입니다.
+
+## 2026-12-27 07:00 네 탭 전체 갱신 — 핫딜 100 유지(50건 확인 · 72시간 도래 0 · 가격 변동 0 · 쿠팡 403) · 라이브 71 유지(신규 0 · 제거 0) · 주말 87 → 91(제거 0 · 신규 4: wk-108~111 · 재확인 86 · wk-26 유지) · **오늘공구 50건 새 수집**(인기순 40 + 식품 인기순 10, 신규 9 · 제외 9 · 기간연장 0 · 가격 변동 0 · 오늘마감 21 · 오픈예정 7 · 인스타 프로필 50 · 09now 0 · 09now 자체 API 수집) (핫딜 100 · 라이브 71 · 주말 91 · 오늘공구 50) (`updatedAt` 2026-12-27T07:36:00+09:00)
+
+07:00 전체 갱신 회차입니다. 초안 `work/draft_part1.json`(핫딜·라이브·주말, 확인 07:16)과 `work/draft_gonggu.json`(오늘공구, 확인 07:36)을 `work/20261227-0700/merge_1227.py`로 통합해 `deals.json`에 반영했습니다. 직전 배포본 백업 `work/20261227-0700/deals.backup.0700.json`(통합 전 `deals.json`과 동일). `updatedAt`은 초안의 최신 확인 시각 **2026-12-27T07:36:00+09:00**입니다. 직전 배포(2026-12-27 00:05)에서 핫딜·라이브는 변동 없음, 주말 +4건, 오늘공구는 41건 유지·9건 신규로 전면 갱신했습니다.
+
+### 1) 핫딜 100건 · 순환 점검 50건 전원 유지 · 72시간 도래 0건 · 쿠팡 403
+- 대상: `checked` 2026-12-26 21:05 25건 + 2026-12-26 22:05 25건 = 50건(전부 오늘의집).
+- curl_cffi `chrome124` 상품 페이지 200, `sellingPrice`·`originalPrice`·`disc` 일치, `goodsStatus:"ON_SALE"`·`isSelling:true`·`isSoldOut:false`·`isBuyable:true`·품절 표기 0 전건 확인 → 50건 전원 유지. 이미지 URL 50건 HTTP 200 확인.
+- `checked`는 오늘 확인한 50건만 `2026-12-27 07:16`으로 갱신(나머지 50건은 2026-12-27 00:05 유지).
+- 72시간 규칙(addedAt 기준): 07:16 기준 72시간 지난 항목 0건. 다음 도래는 `new-20261224-1`(addedAt 12-24 09:15 → 오늘 09:15).
+- 쿠팡: 대표 1건(`https://www.coupang.com/vp/products/6904721397`) `chrome124`·`chrome110` 모두 403 Access Denied → 차단 지속, 즉시 중단(쿠팡 항목 0건).
+
+### 2) 라이브 편성표 71건 유지 (추가 0 · 제거 0)
+- 07:16 이전 시작 방송 0건(가장 이른 방송 12/27 19:00 카카오 쇼핑라이브 3건·네이버 21:00 1건 등).
+- 네이버 캘린더(dc:6 키즈·dc:2 푸드, 12/27~2027-01-04) 신규 29건: 전부 dc:2 푸드의 성인 건기식·영양제·커피(뉴트리·뉴트리원·덴프스·유한양행·세노비스·닥터린·CJ웰케어·헬스헬퍼·하루틴·올프로틴·달바·에센티아팩토리 등) → 제외. dc:6 키즈 신규 0건.
+- 카카오 캘린더(12/27~2027-01-04) 신규 75건: 뷰티·패션·여행·테크·리빙·성인 건강식품·커피 → 제외. 키즈 신규 0건('마른파이브 성인/키즈 보온내의' 패션·'한화리조트 뽀로로아쿠아빌리지' 여행·'양털양말' 리빙 → 제외).
+- 캘린더 타임라인에 없지만 기존 lives 4건(`2103303`·`2125593`·`2138598`·`2141025`)은 페이지 확인 결과 exposed true·deleted false(confirmStatus PENDING) → 유지.
+
+### 3) 주말 나들이 87 → 91건 (제거 0 · 신규 4 · 재확인 86)
+- 12/26 이전 종료 일정 0건 제거. 12/27(일) 종료 일정 21건(+서울시립과학관 '일상실험실' 12월 마지막 회차)은 오늘 운영 확인 후 유지(내일 07시 회차에서 정리 대상).
+- 재확인: 86건 공식 페이지 HTTP 200 → `checked` 2026-12-27 07:16 갱신 + 근거 추가. 이 가운데 12/27 종료 21건은 기간·운영 여부를 추가 확인(HTTP 본문 날짜 확인 14건 + web_fetch 확인 7건: wk-36·wk-54·wk-60·wk-68·wk-76·wk-78·wk-80). `wk-26`(롯데타운 크리스마스 마켓)은 HTTP 200이지만 봇 차단 페이지('Pardon Our Interruption')만 반환 → `checked` 2026-12-17 07:19 유지.
+- `wk-10`·`wk-48`: 12/27 기온·강수확률 예보를 12/27 예보로 최신화(-13~-1도·강수확률 50%).
+- 신규 4건(공식 페이지·기간·장소·요금·이미지 HTTP 200 확인, `subak-hotdeal/images/` 로컬 저장):
+  - wk-108 2026~2027 중랑구 어린이 눈썰매장 (2026.12.29~2027.1.31·10:00~17:00 월 휴장·중랑천 둔치 중화체육공원·무료·18세 미만·대형·유아용 슬로프·눈놀이동산·개장식 12.29 10:30) — `images/wk-108.jpg` 966×1366
+  - wk-109 김포 사계절썰매장 (2026.12.24~2027.2.14·10:00~17:00 월·설날 휴무·김포국제조각공원·어린이 5,250원·120m 대형+80m 가족 전용 슬로프) — `images/wk-109.jpg` 2016×1512
+  - wk-110 서울생활사박물관 어린이체험실 《옴팡》 (2027.1.2~12.31·화~일 3회차·월·1/1 휴관·무료·36개월~초등·온라인 예약+현장 접수) — `images/wk-110.jpg` 1280×960
+  - wk-111 서울기록원 《꼬불꼬불 기록 탐험》 (2027.1.2~8.31·화~일 10:30~16:30·무료·7~10세·예약제·1월 개별관람 1.2~1.31) — `images/wk-111.jpg` 640×903
+- `weekendNote`: 2026-12-27 07:16 기준 날씨(수원·서울·인천 눈 예보, 아침 -11~-13도, 미세먼지 '좋음')·주간 예보·12/27 종료 21건·겨울방학 지속 일정·신규 4건으로 최신화.
+
+### 4) 오늘공구 — 50건 전면 새 수집 (인기순 40 + 식품 인기순 10 · **신규 9 · 제외 9 · 기간연장 0 · 가격 변동 0 · 제목 변경 0**)
+
+- **수집 경로 (원격 브라우저 장애 → 09now 자체 API)**: 07:02~07:35 원격 브라우저가 모든 URL에서 `net::ERR_TUNNEL_CONNECTION_FAILED`(example.com 포함)를 내 `09now.com` 웹 페이지를 직접 열 수 없었습니다. 대신 09now 사이트가 실제 페이지에 쓰는 자체 API `https://www.09now.com/api/v1/deals`(기본 정렬 = popular)를 `curl_cffi`(chrome124)로 호출해 수집했습니다.
+  - `sort=popular` 목록(응답 ref_time `2026-12-27T07:05:00+09:00~c0`) 1~40위 = 일반 인기순 40건(웹 인기순 목록처럼 40위에서 끝남)
+  - `category=food` 인기순(응답 ref_time `2026-12-27T07:20:00+09:00~c0`)에서 일반 40위와 겹치지 않는 10건 = 41~50위(41~50번은 전체 인기순이 아니라 식품 인기순 순서)
+  - API 429(`TooManyRequests`) 속도 제한이 있어 간격을 두고 4회만 호출했고 응답 원문은 `work/20261227-0700/api_raw_p1p2.json`에 보존했습니다.
+- **09now 비로그인 응답 변조 회피**: API의 `product_name`·`seller_handle`·`caption_text`·`original_url`은 다른 공구 값으로 바뀐 변조값(예: `DW8aC_0Ehkw` product_name '도무스 가습기')이라 쓰지 않았습니다. 사용한 필드는 `slug`(코드)·`show_path`(실제 제목 슬러그)·`category_names`·`price_min`·`price_original`·`discount_rate`·`deal_starts_at`·`deal_ends_at`·`image_url`(포스터 경로)·`views_count`·`follower_count`입니다. `follower_count`는 보존 41건 전부에서 기존 검증 진행자의 실제 팔로워 수와 일치함을 확인해 진행자 식별 보조 근거로만 썼습니다.
+- **검증**: 보존 41건은 09now API 값과 직전(12/26) `deals.json` gonggu의 가격·원가·할인율·기간 문구·시작/종료일·카테고리가 전 41건 완전 일치(변동 0). 기간 문구는 API의 시작·종료 일시로 생성했으며 보존 41건의 기존 문구를 100% 재현했습니다. 신규 9건의 가격·할인율·기간·카테고리는 API 원본 값을 썼고 할인율 산식(반올림)은 50건 일치합니다. 이미지 50/50 HTTP 200(image/webp, 11.6KB~394.7KB, `work/20261227-0700/image_check.json`)으로 핫링크 차단 없음. 보존 중 이미지가 바뀐 2건(`DXsKk3bAcUI`·`DXU-mSgE5L-`)은 09now가 대표 포스터를 바꾼 것으로 오늘 API의 최신 포스터로 갱신했습니다.
+- **링크**: 인스타그램 프로필 50건(게시물 직링크 0건 · 09now 폴백 0건). 인스타그램 비로그인 접속이 로그인 화면으로 넘겨져 프로필 직접 열람은 오늘도 불가했고, 게시물(피드) 직링크는 확인하지 못해 전부 프로필로 연결했습니다.
+- **직전(12/26 07시) 대비**: 유지 41건 · **신규 9건** · 제외 9건(그중 12/26 마감 3건 · 인기순 밖 6건) · 기간연장 0 · 가격 변동 0 · 제목 변경 0.
+  - 제외 9건 — 12/26 마감 3건: 우리별피자 수제 화덕피자(`DWAPMubk1Fb`) · 어린이집 입소 준비물모음전(`DWQBhPTEQgc`) · 맘카페 대란템 곡물도자기 식판/보울/컵 증정이벤트🎁(`DXaCidJkyNw`) / 인기순 밖 6건: 코즈 3차 겨울 시리즈(`DXNC_EMkdqz`) · 코즈 2차 겨울 시리즈(`DXnexnKEUyL`) · (EBS방영) 까이유 한글&영어 보드북 시리즈(`DXYLBwVkSlZ`, 인기순 48위) · 디즈니 아기 수면조끼 공구 OPEN(`DXVm2vCilRW`) · 발리 물리아 특전(`DXguBKrkLdu`, 인기순 46위) · 생면으로 탱탱 쫄깃~ 어묵 쫄우동(`DXbiPZMk9ok`, 식품 12위).
+  - 신규 9건(순위·코드·진행자 확인 근거):
+  - 11위 `DXd7dTiFkiB` **호들 낮잠이불 3월 어린이집 입소 전에 꼭** — 진행자 밤비린 @bambi_rin (맘캘린더 호들 페이지 '호들 낮잠이불 · 밤비린 · 2027-01-28 ~ 2027-02-01', API 팔로워 24,969 = 밤비린 기존 검증값)
+  - 18위 `DXskjoYDG8A` **투에이치 테이프형 곰팡이제거제** — 진행자 하하맘로그 @hahamom_log (맘캘린더 투에이치 페이지 'hahamom_log · 2026-12-24~12-31', 인스타 프로필 소개 '투에이치테이프 세정제 공구OPEN[12/24~31]', 인포크 link.inpock.co.kr/hahamomlog, 팔로워 18,491)
+  - 19위 `DWi9i35E-5s` **이니셜 각인 키즈 바라클라바** — 진행자 서온로그 @seo.on_log (인공(insta-gong.com) 키즈패션 '키즈 바라클라바 자수 각인 — @seo.on_log · 32% 18,050원 · 12월 30일까지' = 이 공구 할인율·가격·마감 일치, API 판매자명 '서온로그 | 아기랑 여행 · 주말 가볼만한 곳')
+  - 26위 `DXpa_eZP4aB` **휴대용 미니 실링기❤️코드리스 휴대용 무선 실링기** — 진행자 하유네 @haune_always (12/19~12/23 회차에서 같은 코드로 확인한 공구 승계(12/24~12/31 재오픈), API 팔로워 39,786 = 하유네)
+  - 32위 `DWNKAKQFwf4` **맥씽크 큐브 자석 블럭 300피스 피규어 10개포함** — 진행자 유니몽 @hiangggg_2 (공구잇 맥씽크 페이지 '지금 진행 중 맥씽크 큐브 자석 블럭 @hiangggg_2', API 판매자명 '유니몽 | 서윤맘 🤍', 팔로워 10,681 = 기존 검증값)
+  - 33위 `DXO049eAcNw` **나트랑 여행 숙소 3택1 호텔 항공 특가공구 해외여행 패키지** — 진행자 루루 l 캠핑 l 여행 LULU @lulu_camping (루루 인포크 link.inpock.co.kr/lulubestpick의 인스타 계정 lulucamping·'나트랑 & 푸꾸옥 공구 고객센터', 09스테이·인공 팔로워 14.6~15만 ≈ API 148,791)
+  - 34위 `DXdqaPekrq_` **베베추피 돌잡이 전집** — 진행자 닌자초퍼 @olijini_4 (API 판매자명 '닌자초퍼 꼬비도비 선풍기 냉감이불 공구중'·팔로워 701 = 기존 검증 닌자초퍼)
+  - 35위 `DXLMlXWE2vP` **버드시아 욕조용  아기세면대 욕실의자** — 진행자 닌자초퍼 @olijini_4 (12/22~12/23 회차에서 같은 코드로 확인한 공구 승계, API 팔로워 701)
+  - 37위 `DXgYY4Tkabn` **몽쿨 유모차 방풍커버** — 진행자 닌자초퍼 @olijini_4 (API 판매자명 '닌자초퍼 꼬비도비 선풍기 냉감이불 공구중'·팔로워 701)
+- **상태**: 진행중 22 · 오늘마감 21 · 오픈예정 7. code·title·id 중복 0, rank 1~50 연속, `checked` 2026-12-27 07:36 전건, `refUrl` 50/50 존재. `work/20261227-0700/gonggu_audit.md`·`gonggu_table.md`·`details.json`·`build_today.py`가 수집 산출물입니다.
+
+| 순위 | 코드 | 상품 | 진행자 | 링크 | 기간 | 가격 | 상태 | url |
+|---|---|---|---|---|---|---|---|---|
+| 1 | `DW8aC_0Ehkw` | 루솔 이유식 & 유아식 모음전 | @mukizm | 프로필 | 12/23(수) ~ 12/27(일) 까지 | 22,900원 | 오늘마감 | https://www.instagram.com/mukizm/ |
+| 2 | `DX7HD8DAxHu` | 천재교육 인기만점 돌잡이 시리즈 - 선택구매 | @hiangggg_2 | 프로필 | 12/24(목) 오후 1시 ~ 12/28(월) 밤 11시 까지 | 94,000원 | 진행중 | https://www.instagram.com/hiangggg_2/ |
+| 3 | `DXb765qj4py` | 올로미미 실내복 수면조끼 | @jelly_ddori | 프로필 | 12/22(화) 오전 10시 ~ 12/27(일) 까지 | 10,900원 | 오늘마감 | https://www.instagram.com/jelly_ddori/ |
+| 4 | `DWTwcfkktxt` | 호주어그 미국어그 어그 공구 | @olijini_4 | 프로필 | 12/20(일) ~ 12/27(일) 까지 | 90,200원 | 오늘마감 | https://www.instagram.com/olijini_4/ |
+| 5 | `DWEz6n7k3Wp` | 요즘 제일 핫한 가위죠!!❤️ 1개만 구매해도 6,900원에 무료배송‼️ | @haune_always | 프로필 | 12/24(목) ~ 12/31(목) 오전 10시 까지 | 6,900원 | 진행중 | https://www.instagram.com/haune_always/ |
+| 6 | `DXIumpfEf3U` | 하뚱 아기병풍 세이하우스 (세이톡,세이펜 + 자석놀이) | @poopu_zip | 프로필 | 12/24(목) 오전 10시 ~ 12/27(일) 까지 | 69,000원 | 오늘마감 | https://www.instagram.com/poopu_zip/ |
+| 7 | `DWV7-xAkSZY` | 비지북🎅 크리스마스 특가🎄 | @jun_s2_56 | 프로필 | 12/21(월) ~ 12/28(월) 까지 | 49,000원 | 진행중 | https://www.instagram.com/jun_s2_56/ |
+| 8 | `DWaLXmTjxjm` | 🎀오뜨베베 아기옷 공구 모음전🎀 | @jun_s2_56 | 프로필 | 12/21(월) ~ 12/28(월) 까지 | 11,700원 | 진행중 | https://www.instagram.com/jun_s2_56/ |
+| 9 | `DX6W2P5E51b` | 미니 깜찍 팝업북 세트 | @euno._.mommy | 프로필 | 12/24(목) 저녁 6시 ~ 12/27(일) 밤 11시 까지 | 31,850원 | 오늘마감 | https://www.instagram.com/euno._.mommy/ |
+| 10 | `DWe8gSUEVak` | 튤립사운드북 & 아이스크림봉봉 | @olijini_4 | 프로필 | 12/20(일) ~ 12/27(일) 까지 | 32,650원 | 오늘마감 | https://www.instagram.com/olijini_4/ |
+| 11 | `DXd7dTiFkiB` | 호들 낮잠이불 3월 어린이집 입소 전에 꼭 | @bambi_rin | 프로필 | 1/28(목) ~ 2/1(월) 까지 | 185,000원 | 오픈예정 | https://www.instagram.com/bambi_rin/ |
+| 12 | `DXzYCa4kykB` | 딸기 과일자르기 오픈! | @mybabyautumn_ | 프로필 | 12/22(화) ~ 12/27(일) 까지 | 36,900원 | 오늘마감 | https://www.instagram.com/mybabyautumn_/ |
+| 13 | `DWLOhG3jQji` | 도무스 가습기 | @olijini_4 | 프로필 | 12/20(일) ~ 12/27(일) 까지 | 49,800원 | 오늘마감 | https://www.instagram.com/olijini_4/ |
+| 14 | `DWBKRrlCuXX` | 사이즈고민없는⭐올핏 | @haune_always | 프로필 | 12/24(목) ~ 12/31(목) 까지 | 6,900원 | 진행중 | https://www.instagram.com/haune_always/ |
+| 15 | `DX3UjTcEh5N` | 실리콘 투약병 공구오픈🔛 | @haune_always | 프로필 | 1/1(금) ~ 1/8(금) 까지 | 300원 | 오픈예정 | https://www.instagram.com/haune_always/ |
+| 16 | `DXQPBCASuzo` | 아베크 플레이짐 \| 우리 집이 프라이빗 키즈카페로! | @bambi_rin | 프로필 | 1/11(월) ~ 1/14(목) 까지 | 89,000원 | 오픈예정 | https://www.instagram.com/bambi_rin/ |
+| 17 | `DX67n_EAZ4y` | 공부방 정리 1티어 아이템 ‘리템X하유네’ | @haune_always | 프로필 | 12/24(목) ~ 12/31(목) 까지 | 2,900원 | 진행중 | https://www.instagram.com/haune_always/ |
+| 18 | `DXskjoYDG8A` | 투에이치 테이프형 곰팡이제거제 | @hahamom_log | 프로필 | 12/24(목) 오전 10시 ~ 12/31(목) 까지 | 18,900원 | 진행중 | https://www.instagram.com/hahamom_log/ |
+| 19 | `DWi9i35E-5s` | 이니셜 각인 키즈 바라클라바 | @seo.on_log | 프로필 | 12/24(목) ~ 12/30(수) 까지 | 18,050원 | 진행중 | https://www.instagram.com/seo.on_log/ |
+| 20 | `DXROYJqD2Cw` | ✔️신학기 준비물 모음전, 실시간 업뎃중 | @jun_s2_56 | 프로필 | 12/21(월) ~ 12/28(월) 까지 | 3,800원 | 진행중 | https://www.instagram.com/jun_s2_56/ |
+| 21 | `DXxtvJ7Ea6l` | 주니 필수안전템 4종 | @im.cyeon | 프로필 | 12/23(수) ~ 12/27(일) 까지 | 4,900원 | 오늘마감 | https://www.instagram.com/im.cyeon/ |
+| 22 | `DXHm0bBi0xs` | i100 과일자르기 OPEN! | @mybabyautumn_ | 프로필 | 12/22(화) ~ 12/27(일) 까지 | 36,900원 | 오늘마감 | https://www.instagram.com/mybabyautumn_/ |
+| 23 | `DX8StWqTbbv` | amoo 아무 장난감정리함 최저가 공구 (본품제공 공구는 유누네뿐💗) | @yunu_uno | 프로필 | 12/23(수) ~ 12/30(수) 까지 | 8,100원 | 진행중 | https://www.instagram.com/yunu_uno/ |
+| 24 | `DW3nDVRDifN` | 아넬라 퓨레 로지오가닉 떡뻥 최대 63%할인 연말 특별공구 | @yunu_uno | 프로필 | 12/23(수) ~ 12/30(수) 까지 | 28,900원 | 진행중 | https://www.instagram.com/yunu_uno/ |
+| 25 | `DXJHFLgFW97` | 난각번호 1번 유정란 새벽햇살달걀 | @jjeopdaejang | 프로필 | 12/24(목) 저녁 8시 ~ 12/28(월) 까지 | 6,900원 | 진행중 | https://www.instagram.com/jjeopdaejang/ |
+| 26 | `DXpa_eZP4aB` | 휴대용 미니 실링기❤️코드리스 휴대용 무선 실링기 | @haune_always | 프로필 | 12/24(목) ~ 12/31(목) 까지 | 10,900원 | 진행중 | https://www.instagram.com/haune_always/ |
+| 27 | `DXFJY5wE3ld` | 자브 보냉 백팩 \| 기저귀가방도 이렇게 예쁠 수 있다고? | @bambi_rin | 프로필 | 1/7(목) ~ 1/10(일) 까지 | 89,000원 | 오픈예정 | https://www.instagram.com/bambi_rin/ |
+| 28 | `DXL-2qlkjFk` | 레몬테라피 주방세제 젖병세정 4L×2개 + 공병 | @rami_eun.j | 프로필 | 12/22(화) 오전 10시 ~ 12/29(화) 까지 | 15,900원 | 진행중 | https://www.instagram.com/rami_eun.j/ |
+| 29 | `DWqZDupDxR5` | BAS 바스 생활 탈취제 & 세정제 모음전 공구 | @olijini_4 | 프로필 | 12/20(일) ~ 12/27(일) 까지 | 9,900원 | 오늘마감 | https://www.instagram.com/olijini_4/ |
+| 30 | `DXsKk3bAcUI` | 미니깜찍 팝업북 전 시리즈 -선택구매 | @hiangggg_2 | 프로필 | 12/24(목) 오후 1시 ~ 12/30(수) 까지 | 31,850원 | 진행중 | https://www.instagram.com/hiangggg_2/ |
+| 31 | `DXxhKnoGtdE` | 프레벨롱 골라담기 | @bambi_rin | 프로필 | 12/30(수) ~ 12/31(목) 까지 | 2,800원 | 오픈예정 | https://www.instagram.com/bambi_rin/ |
+| 32 | `DWNKAKQFwf4` | 맥씽크 큐브 자석 블럭 300피스 피규어 10개포함 | @hiangggg_2 | 프로필 | 12/26(토) 오전 11시 ~ 1/2(토) 까지 | 29,800원 | 진행중 | https://www.instagram.com/hiangggg_2/ |
+| 33 | `DXO049eAcNw` | 나트랑 여행 숙소 3택1 호텔 항공 특가공구 해외여행 패키지 | @lulu_camping | 프로필 | 12/29(화) 오전 10시 ~ 1/5(화) 까지 | 599,000원 | 오픈예정 | https://www.instagram.com/lulu_camping/ |
+| 34 | `DXdqaPekrq_` | 베베추피 돌잡이 전집 | @olijini_4 | 프로필 | 12/20(일) ~ 12/27(일) 까지 | 183,750원 | 오늘마감 | https://www.instagram.com/olijini_4/ |
+| 35 | `DXLMlXWE2vP` | 버드시아 욕조용  아기세면대 욕실의자 | @olijini_4 | 프로필 | 12/20(일) ~ 12/27(일) 까지 | 27,180원 | 오늘마감 | https://www.instagram.com/olijini_4/ |
+| 36 | `DXYfV-dkg7z` | 추피 한글 & 영어 전집 | @olijini_4 | 프로필 | 12/20(일) ~ 12/27(일) 까지 | 178,500원 | 오늘마감 | https://www.instagram.com/olijini_4/ |
+| 37 | `DXgYY4Tkabn` | 몽쿨 유모차 방풍커버 | @olijini_4 | 프로필 | 12/20(일) ~ 12/27(일) 까지 | 44,000원 | 오늘마감 | https://www.instagram.com/olijini_4/ |
+| 38 | `DWYVMP7AfyB` | 데코아르자동센서휴지통 | @olijini_4 | 프로필 | 12/20(일) ~ 12/27(일) 까지 | 39,900원 | 오늘마감 | https://www.instagram.com/olijini_4/ |
+| 39 | `DX5TNtzkTNs` | 🔥벨벳 트레이닝복,아기랑 엄빠랑🔥1차완판,2차소량진행 | @jun_s2_56 | 프로필 | 12/21(월) ~ 12/28(월) 까지 | 23,500원 | 진행중 | https://www.instagram.com/jun_s2_56/ |
+| 40 | `DW2D8cIk0z-` | 베베누보 자가발열매트(전자파❌ | @bambi_rin | 프로필 | 12/22(화) ~ 12/27(일) 까지 | 70,900원 | 오늘마감 | https://www.instagram.com/bambi_rin/ |
+| 41 | `DXU-mSgE5L-` | 라꽁비에뜨 버터 가염 무염 | @jelly_ddori | 프로필 | 12/29(화) ~ 1/1(금) 까지 | 35,000원 | 오픈예정 | https://www.instagram.com/jelly_ddori/ |
+| 42 | `DXWooqUDkCy` | 요리꿀템 ! 모두의푸드 야채/사골/멸치육수 오픈했어요. | @haune_always | 프로필 | 12/24(목) ~ 12/31(목) 까지 | 7,900원 | 진행중 | https://www.instagram.com/haune_always/ |
+| 43 | `DX0iqhwE5re` | 우리별피자 특별가 공구 | @olijini_4 | 프로필 | 12/20(일) ~ 12/27(일) 까지 | 11,900원 | 오늘마감 | https://www.instagram.com/olijini_4/ |
+| 44 | `DXboSc4Fa0t` | 명란톡톡 2.5 저염명란젓 | @olijini_4 | 프로필 | 12/20(일) ~ 12/27(일) 까지 | 23,500원 | 오늘마감 | https://www.instagram.com/olijini_4/ |
+| 45 | `DX3OYomk_jE` | 트루푸드 소고기칩 비프칩 돼지고기칩 | @euno._.mommy | 프로필 | 12/23(수) 오전 10시 ~ 12/28(월) 까지 | 53,900원 | 진행중 | https://www.instagram.com/euno._.mommy/ |
+| 46 | `DXEkfoMEWPB` | 경자국밥 8+1 (순대국밥, 돼지국밥) | @olijini_4 | 프로필 | 12/20(일) ~ 12/27(일) 까지 | 6,900원 | 오늘마감 | https://www.instagram.com/olijini_4/ |
+| 47 | `DWDALZ2kpLz` | 무설탕 꿔바로우?.. 저당 고단백 통닭가슴살 핫딜 | @hr914 | 프로필 | 12/22(화) 오전 9시 ~ 12/29(화) 까지 | 31,900원 | 진행중 | https://www.instagram.com/hr914/ |
+| 48 | `DWqS2f6JpO2` | 카니보어 트루푸드 비프칩 | @olijini_4 | 프로필 | 12/20(일) ~ 12/27(일) 까지 | 53,900원 | 오늘마감 | https://www.instagram.com/olijini_4/ |
+| 49 | `DXqSPMrEQ3x` | 연말준비 8분컷 등갈비바베큐🍖 | @dodamuncle | 프로필 | 12/22(화) 낮 12시 ~ 12/28(월) 까지 | 22,300원 | 진행중 | https://www.instagram.com/dodamuncle/ |
+| 50 | `DXdabmgz_fy` | 밥도둑 종결❤️명란김 | @haune_always | 프로필 | 12/24(목) ~ 12/31(목) 까지 | 9,500원 | 진행중 | https://www.instagram.com/haune_always/ |
+
+### 5) 무결성 · 시각 · 배포
+
+- 건수: **deals 100 · lives 71 · weekend 91 · gonggu 50**. 각 배열 `id` 중복 0 · deals·lives·weekend `url` 중복 0 · deals `name` 중복 0 · gonggu `code`·`title` 중복 0 · gonggu `refUrl` 누락 0 · 필수 필드 누락 0.
+  - 오늘공구 `url`은 같은 진행자의 여러 공구가 인스타그램 프로필 주소를 공유하는 것이 링크 규칙상 정상입니다(프로필 50건 · 09now 폴백 0건 · 게시물 0건, 프로필 주소 공유 9개).
+  - 핫딜 구성: 판매처 오늘의집 100 / 카테고리 키즈 26 · 유아용품 14 · 기저귀·물티슈 14 · 간식 12 · 음료·유제품 11 · 과일·채소 8 · 분유·이유식 8 · 냉동·간편식 7. 상품 이미지 100/100 · `price >= was` 0 · 할인율 산식 불일치 0 · 72시간 경과 잔존 0(다음 도래 12/27 09:15 `new-20261224-1` 1건, 다음 대량 도래 12/29 11:13 36건·11:20 37건).
+  - 라이브 구성: 네이버 쇼핑라이브 36 · 카카오 쇼핑라이브 35, 날짜별 12/27 5 · 12/28 17 · 12/29 22 · 12/30 7 · 12/31 2 · 1/1 3 · 1/2 3 · 1/3 2 · 1/4 10. 이미지 71/71 · url 중복 0 · 시작 지난 방송 0.
+  - 주말 구성: 겨울축제 33 · 전시·체험 26 · 팝업 17 · 도서관·박물관 11 · 공원·자연 4. 신규 4건(wk-108~111) 이미지 실물 확인(`images/wk-108.jpg` 231,814 · `wk-109.jpg` 737,758 · `wk-110.jpg` 274,907 · `wk-111.jpg` 103,542 bytes) · 기존 4건(wk-26·34·36·41)은 직전 회차와 동일하게 image `""` 유지.
+- **시각 정합성**: 통합 실행 시각은 **2026-12-27 07:41 (KST)**. 초안의 `weekendUpdatedAt`(07:16)과 `gongguUpdatedAt`·`gongguLinkCheckedAt`(07:36)은 모두 통합 시각 이전의 실제 확인 시각이라 미래가 아닙니다. `updatedAt`은 초안의 최신 확인 시각 **`2026-12-27T07:36:00+09:00`**으로 기록했습니다. 전 항목 `checked`·`addedAt`·본문 시각 문구가 통합 시각을 넘지 않음을 병합 스크립트에서 확인했습니다.
+- `cd subak-hotdeal && python3 build.py` → `index.html` 내장 `EMBEDDED` 갱신(딜 100건 · 확인 2026-12-27T07:36:00+09:00). 내장 `EMBEDDED`와 `deals.json` **완전 일치(JSON 동등) 확인**.
+- 배포 대상: `deals.json`, `index.html`, `SOURCES.md`, `images/wk-108.jpg`~`wk-111.jpg`. 초안·작업 파일은 `work/20261227-0700/`(merge_1227.py · deals.backup.0700.json · gonggu_audit.md · gonggu_table.md · image_check.json · api_raw_p1p2.json · wk/ · live/ 등)와 `work/draft_part1.json`·`work/draft_gonggu.json`에 있으며 커밋에 넣지 않았습니다.
+- 이 절이 이번 회차 확인 근거의 기록본입니다.
+
