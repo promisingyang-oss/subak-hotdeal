@@ -24845,3 +24845,139 @@ deals.json : {
 - 순환 점검 대상 25건은 `checked`·`sourceNote` 외 필드는 백업과 완전 동일, 나머지 75건과 `weekend`·`gonggu`·기타 메타 필드는 백업과 필드 단위 동일합니다. `lives`는 기존 88건 그대로 + 신규 8건뿐입니다.
 - `python3 build.py` → `index.html` 내장 `EMBEDDED`가 `deals.json`과 JSON 동등(딜 100 · 라이브 96 · 주말 73 · 오늘공구 50 · `updatedAt` 2026-12-29T00:15:00+09:00).
 - 이 절이 이번 회차 확인 근거의 기록본입니다.
+
+## 2026-12-29 07:41 07시 전체 갱신 회차 — 핫딜 100 유지(순환 점검 50건 전원 유지 · 72시간 도래 0 · 쿠팡 403) · 라이브 96 유지(신규 0 · 제거 0) · 주말 73 → 77(제거 1: wk-91 마곡 위시 빌리지 · 신규 5: wk-116~120 · 재확인 71 · wk-26 유지 · 날씨/미세먼지 최신화) · **오늘공구 50건 새 수집**(일반 인기순 39 + 식품 인기순 11, 유지 28 · 신규 22 · 제외 22 · 기간연장 8 · 가격 변동 1 · 오늘마감 2 · 오픈예정 10 · 인스타 게시물 4 · 프로필 46 · 09now 0 · 원격 브라우저 직접 확인) (핫딜 100 · 라이브 96 · 주말 77 · 오늘공구 50) (`updatedAt` 2026-12-29T07:41:00+09:00)
+
+07:00 전체 갱신 회차입니다. 초안 `work/draft_part1.json`(핫딜·라이브·주말, 확인 07:28)과 `work/draft_gonggu.json`(오늘공구, 확인 07:41)을 `work/20261229-0700/merge_1229.py`로 통합해 `deals.json`에 반영했습니다. 직전 배포본 백업 `work/20261229-0700/deals.backup.0700.json`(통합 전 `deals.json`과 동일). `updatedAt`은 초안의 최신 확인 시각 **2026-12-29T07:41:00+09:00**입니다. 직전 배포(2026-12-29 00:15)에서 핫딜 교체 0건(100 유지), 라이브 변동 없음(96 유지), 주말 1건 제거·5건 신규(73 → 77), 오늘공구는 28건 유지·22건 신규로 전면 갱신했습니다.
+
+### 1) 핫딜 100건 · 순환 점검 50건 전원 유지 · 72시간 도래 0건 · 쿠팡 403
+- 점검 대상: `checked` 2026-12-28 21:15 그룹 23건 + 2026-12-28 22:15 그룹 27건 = 50건(전부 오늘의집).
+- curl_cffi `chrome124`로 `store.ohou.se/goods/{id}` 50/50 HTTP 200 확인. 50건 모두 카드값과 일치: `sellingPrice`·`originalPrice`·할인율 동일, `goodsStatus` ON_SALE·`isSelling` true·`isSoldOut` false·`isBuyable` true, 품절 표기 0. `checked` 2026-12-29 07:28 갱신, 각 `sourceNote`에 재확인 문구 추가.
+- 72시간 규칙: 07:30 창 기준 `addedAt` + 72h 경과 0건(가장 오래된 `new-20261226-a1` 2026-12-26 11:13 → 68시간 경과). 오늘 11:13에 2026-12-26 11:13 등록 35건이 한꺼번에 도래.
+- 쿠팡: 대표 1건(`https://www.coupang.com/vp/products/6904721397`) `chrome124`→403 Access Denied, `chrome110`→403 Access Denied → 차단 지속, 즉시 중단. `deals` 100건(오늘의집 100) 유지, 교체 0건.
+- 작업 파일: `work/20261229-0700/targets.json`·`verify_ohou.py`·`verify_ohou.log`·`verify_ohou.json`·`pages/`·`coupang_probe.py`.
+
+### 2) 라이브 편성표 96건 유지 (지난 방송 0 · 신규 0)
+- 07:28 기준 이미 시작된 방송 0건(가장 이른 방송 12/29 09:00 네이버 「[블루밍]12월 농협안심한우 라이브」).
+- 네이버 쇼핑라이브 캘린더(12/29~2027-01-06, dc:6 키즈·dc:2 푸드)와 카카오 쇼핑라이브 캘린더(같은 기간) 재수집·대조(`work/20261229-0700/live/`).
+- 네이버 신규 미등록 32건은 전부 dc:2 푸드(덴프스·뉴트리원·올프로틴·비거너리·헬스헬퍼·CJ웰케어·씨스팡·동아제약·뉴트리·안국약품·세노비스·하루틴·유한양행·GNM·라이프밀·동서식품 맥심·주영엔에스)의 성인 건기식·영양제·커피 → 제외. dc:6 키즈 신규 0건.
+- 카카오 신규 78건은 뷰티·패션·여행·테크·리빙·성인 건기식·커피·생필품으로 제외(63130 마른파이브 성인/키즈 보온내의는 이전 회차 검토·제외분).
+- 캘린더 타임라인 미노출 기존 네이버 3건(`2103686`·`2125637`·`2141638`)은 방송 페이지 확인 결과 exposed true·deleted false → 유지. `lives` 96건(네이버 52·카카오 44) 그대로.
+
+### 3) 주말에뭐하지 73→77 (1건 제거 · 71건 재확인 · 신규 5건 · 날씨 최신화)
+- 제거: `wk-91` 2026 마곡 위시 빌리지(2026.11.27~12.28, 마지막 운영일 12/28) — 종료.
+- 재확인: 기존 72건 중 71건을 재확인(HTTP 200 69건, `wk-10`·`wk-111`은 web_fetch로 정상 열림 확인)해 `checked` 2026-12-29 07:28 갱신·`weekendNote`에 재확인 문구 추가. `wk-26` 롯데타운 크리스마스 마켓은 HTTP 200이지만 봇 차단 안내('Pardon Our Interruption')만 반환해 `checked` 2026-12-17 07:19 유지.
+- 신규 5건(공식 페이지·예약 공고 확인, 이미지 `images/wk-116.jpg`~`wk-120.jpg` 로컬 저장):
+  - `wk-116` 서울백제어린이박물관 겨울방학 교육 '쿵쿵! 매머드와 함께 떠나는 구석기 시간 여행' — 2027.1.12~1.15, 무료, 초등 1~3학년 동반 10가족, 접수 12/29 10:00~1/8 08:00 (서울시 공공서비스예약 S261228164819844439).
+  - `wk-117` 서울생활사박물관 '조각조각 가족이야기 엮기 — 공릉동 할아버지·할머니댁 나들이' — 2027.1.13~1.22, 무료, 초등 동반 가족, 접수 12/17~1/7 16:00 (박물관 교육예약 접수중).
+  - `wk-118` 국립어린이과학관 2027 겨울방학 과학탐구 — 2027.1.20~2.20 기수별 2일, 25,000원, 초등 1~4학년, 반별 12명 (1·2기 12/18 11:00, 3·4기 12/18 14:00, 5·6기 1/20 11:00 오픈).
+  - `wk-119` 경기도서관×한국은행 경기본부 겨울방학 어린이 경제교실 — 2027.1.13·1.21·1.29 10:10~12:00, 무료, 초등 1~3학년 회차별 60명, 접수 12/30 10:00~ (library.kr).
+  - `wk-120` G밸리산업박물관 '수출의 정석Ⅰ: 개념완성' — 2027.1.13~1.27 매주 수 14:00~15:30, 무료, 초등 전학년(만 6세 이상) 동반 가족 15팀 (서울시 공공서비스예약 S261205100409255788).
+- 날씨: Apple Weather·AirKorea 12/29 07:00~07:26 기준 서울·수원·인천 맑음, 아침 -7~-5도·낮 최고 3도·강수확률 0%, 미세먼지 1시간 '좋음'(인천 PM2.5 24시간 '보통'). 주간 예보(12/30 흐림, 12/31 눈·진눈깨비, 1/1 맑음·한파, 1/2~1/3 눈날림)로 `weekendNote` 최신화, `wk-10`·`wk-48`의 날씨 문구도 12/29 기준으로 교체.
+- 작업 파일: `work/20261229-0700/wk/`(`check_wk.py`·`check_wk.log`·`check_wk.json` · `weather_*.json` · `wk_images_saved.json`).
+
+### 산출물
+- `subak-hotdeal/work/draft_part1.json`: `updatedAt` 2026-12-29T07:28:00+09:00, `deals` 100건(오늘의집 100), `lives` 96건, `weekend` 77건, `weekendNote`·`weekendUpdatedAt` 갱신. `note`는 그대로. git commit/push 및 `deals.json` 덮어쓰기 없음.
+
+### 4) 오늘공구 — 50건 전면 새 수집 (일반 인기순 39 + 식품 인기순 11 · **유지 28 · 신규 22 · 제외 22 · 기간연장 8 · 가격 변동 1 · 제목 표기 변경 0**)
+
+- **수집 경로 (원격 브라우저 정상)**: 07:11~07:25 09now 인기순 페이지 `https://www.09now.com/?sort=popular`를 열어 끝까지 스크롤해 일반 인기순 **39건**을 확인했고(39위 다음 "더 많은 공구는 휴대폰 앱에서 확인하세요"), `https://www.09now.com/?category=food&sort=popular` 식품 인기순 40건에서 일반 39건과 겹치지 않는 **11건**을 40~50위로 보충했습니다. 40~50번은 전체 인기순이 아니라 식품 인기순 순서입니다.
+  - 각 `/dp/{코드}` 상세 페이지를 브라우저로 직접 열어 제목(h1)·분류·가격·할인율·정가·기간·포스터(og:image)를 확인했습니다. 09now가 주는 인스타그램 링크·진행자 아이디는 쓰지 않았습니다.
+  - 12/28 마감분 10건은 목록에 없었고, 오늘 시작(오픈 시각 지남)으로 목록 카드에 "마감 N일전"으로 표시된 1건(`DXobQh1ENZN` 우아한김, 12/29~1/1)은 `진행중`으로 처리했습니다.
+- **링크**: 인스타그램 게시물 4건(직접 확인) · 프로필 46건 · 09now 폴백 0건. 오늘은 인스타그램 비로그인 열람이 가능해 신규 22건 중 4건은 공구 오픈 게시물을 직접 확인해 게시물 직링크로 연결했습니다. 나머지 46건은 진행자 프로필로 연결했습니다. `refUrl` 전건 `https://www.09now.com/dp/{코드}`.
+  - 게시물 직링크 4건: `DXdZOpOE0XB` 미스터버블 유아 목욕용품 → https://www.instagram.com/p/DheRdr8nzQL/ (공구 기간 12/28~12/31) · `DX60PxSk_oJ` 에이봉 패딩 우주복 → https://www.instagram.com/p/DhURxkCojuj/ (12/28~12/31, 정상가 65,000원→공구가 49,800원) · `DXIJkpQAiDo` 젬소 속눈썹 영양제 → https://www.instagram.com/p/Dhcdt5okeMu/ (젬소 15차 공구) · `DXJXfQEkaLB` 베네네 360 회전책장 → https://www.instagram.com/reel/DhfdaBhhuAR/ (328,000원→73% 89,800원).
+- **검증**: 이미지 50/50 HTTP 200(`image/webp`, 11.4KB~350.5KB, `work/20261229-0700/image_check.json`)으로 핫링크 차단 없음. 가격·할인율·기간·카테고리는 `/dp/{코드}` 상세 원본 값이며 할인율 산식(반올림)은 50건 일치합니다.
+- **직전(12/28 07시) 대비**: 유지 28건 · **신규 22건** · 제외 22건(12/28 마감 10건 + 인기순 밖 12건) · 기간연장 8건 · 가격 변동 1건 · 제목 표기 변경 0건.
+  - 가격 변동 1건: `DXGE-aAknCf` 호들 낮잠이불 최저가 핫딜 185,000원(39%) → 215,000원(29%).
+  - 기간 변경(연장) 8건: 요즘 제일 핫한 가위죠!!❤️ 1개만 구매해도 6,900원에 무료배송‼️(`DWEz6n7k3Wp`, 2026-12-31→2027-01-04) · 아넬라 퓨레 로지오가닉 떡뻥 최대 63%할인 연말 특별공구(`DW3nDVRDifN`, 2026-12-30→2026-12-31) · 🎀오뜨베베 아기옷 공구 모음전🎀(`DWaLXmTjxjm`, 2026-12-28→2027-01-04) · 사이즈고민없는⭐올핏(`DWBKRrlCuXX`, 2026-12-31→2027-01-04) · 요리꿀템 ! 모두의푸드 야채/사골/멸치육수 오픈했어요.(`DXWooqUDkCy`, 2026-12-31→2027-01-04) · ✔️신학기 준비물 모음전, 실시간 업뎃중(`DXROYJqD2Cw`, 2026-12-28→2027-01-04) · ✨깜짝 이벤트 연장✨ 12월 공구 경자국밥은 진리❤️(`DWOOeFvE5s2`, 2026-12-31→2027-01-04) · 밥도둑 종결❤️명란김(`DXdabmgz_fy`, 2026-12-31→2027-01-04).
+  - 제외 22건 — 12/28 마감 10건: 천재교육 인기만점 돌잡이 시리즈 - 선택구매(`DX7HD8DAxHu`) · 비지북🎅 크리스마스 특가🎄(`DWV7-xAkSZY`) · 난각번호 1번 유정란 새벽햇살달걀(`DXJHFLgFW97`) · 닥터바이오1+1 센시티브로션앤오일 디타이드크림(`DWyUOHsE7Dh`) · 🔥벨벳 트레이닝복,아기랑 엄빠랑🔥1차완판,2차소량진행(`DX5TNtzkTNs`) · 몬테소리 원목 교구 공구 OPEN(`DXGUL0oj8qU`) · 디즈니 아기 수면조끼 공구 OPEN(`DXVm2vCilRW`) · 트루푸드 소고기칩 비프칩 돼지고기칩(`DX3OYomk_jE`) · 연말준비 8분컷 등갈비바베큐🍖(`DXqSPMrEQ3x`) · 꿀고구마｜온 가족이 함께 먹는 겨울 먹거리(`DX3gbc3AI1S`) / 인기순 밖 12건: 휴대용 미니 실링기❤️코드리스 휴대용 무선 실링기(`DXpa_eZP4aB`) · 투에이치 테이프형 곰팡이제거제(`DXskjoYDG8A`) · amoo 아무 장난감정리함 최저가 공구 (본품제공 공구는 유누네뿐💗)(`DX8StWqTbbv`) · 마인크래프트 좋아하면 크리스마스 선물로 딱❤️❤️큐브 자석블럭(`DXAP1GbEjS8`) · 미닉스 더 슬림 스테이션 무선청소기(`DWe136PkwhA`) · 닥터베크만 세탁조클리너(`DX3g59bgTzl`) · 추피 한글 & 영어 전집(`DXYBgMBk9Ny`) · 베네네 4단회전책장 오픈특가!! 8만원대 회전책장???(`DWdUdeZDc7c`) · 아이누오 두상베개(`DWJdS_ckDsv`) · 발리 물리아 특전, 신혼여행, 가족여행 공구(`DXguBKrkLdu`) · 올리브영 1위 앰플 1+1 핫딜 ! ❤️(`DX3wXTBizD7`) · 띵커미틀리 양고기 \| 비싼 양고기 외식, 이제 집에서!(`DXI19b-kGrW`).
+  - 신규 22건(순위·코드·진행자 확인 근거):
+  - 1위 `DXdZOpOE0XB` **미스터버블 유아 목욕용품🫧** — 진행자 @__snubble.home (프로필 이름 일치('스너블홈☁️🫧 | 육아 • 리빙 • 홈쿡'), 소개에 '미스터버블 목욕용품', 맘캘린더 미스터버블 유아 목욕 용품 12/28~12/31, 게시물 DheRdr8nzQL 직접 확인)
+  - 4위 `DXy1FTnDVkL` **호주어그 미국어그 어그 공구** — 진행자 @olijini_4 (닌자초퍼 기존 검증 계정)
+  - 7위 `DXIJkpQAiDo` **젬소 속눈썹 영양제, 로마니 블랙세럼** — 진행자 @0401_sy (프로필 이름 일치('쏭이 | 노송이 | 립발색 | 가을웜톤'), 소개 '젬소 12/28-30', 게시물 Dhcdt5okeMu 직접 확인)
+  - 8위 `DXU-mSgE5L-` **라꽁비에뜨 버터 가염 무염** — 진행자 @jelly_ddori (젤리또리 기존 검증 계정)
+  - 10위 `DWUsAKqDXGM` **옴모크레용** — 진행자 @olijini_4 (닌자초퍼 기존 검증 계정)
+  - 17위 `DX60PxSk_oJ` **에이봉 패딩 우주복 공구 (12/28~12/31)** — 진행자 @dongle__baby (프로필 이름 일치('동글이ᡣ𐭩⊹ | 뱀띠맘 | 육아기록'), 게시물 DhURxkCojuj 직접 확인)
+  - 19위 `DXJamxQjA79` **이거 없으면 세탁 못해요! 세탁박사 오픈🔛** — 진행자 @haune_always (하유네 기존 검증 계정)
+  - 22위 `DXRSz4ej-md` **레벨릭스 썼다 지웠다 쉽게 시작하는 워크북 5종** — 진행자 @iam.hayan (하이얀 기존 검증 계정(12/17~18 회차))
+  - 23위 `DX00SDIkv4r` **투에이치 테이프형 곰팡이제거제** — 진행자 @hahamom_log (하하맘로그 기존 검증 계정)
+  - 24위 `DXToCmSA6kL` **호주 어그 신상 최대보유 마켓 🔥** — 진행자 @oneulhee (오늘희 기존 검증 계정(12/17~18·12/23 회차))
+  - 26위 `DXOABJyllgh` **4만원대 무연마 스텐 가열식 가습기** — 진행자 @euno._.mommy (으노맘 기존 검증 계정)
+  - 29위 `DXZZaz4Debp` **비비안 착시 기모 스타킹** — 진행자 @oneulhee (오늘희 기존 검증 계정)
+  - 30위 `DXDiOT_CorO` **마망코르 낮잠이불 신상** — 진행자 @jelly_ddori (젤리또리 기존 검증 계정)
+  - 34위 `DXVC9Xfg1zr` **도무스 가습기** — 진행자 @olijini_4 (닌자초퍼 기존 검증 계정)
+  - 35위 `DWeje-4E9fU` **몽쿨 유모차 방풍커버** — 진행자 @olijini_4 (닌자초퍼 기존 검증 계정)
+  - 36위 `DXJXfQEkaLB` **73%할인 32만>8만원대 회전책장 아기책장 아기가구** — 진행자 @todayharu_mom (프로필 이름 일치('하루맘 | 에스테틱원장맘 출산후관리 베이비마사지'), 맘캘린더 360 회전책장 12/28~1/3, 릴스 DhfdaBhhuAR 직접 확인)
+  - 39위 `DXor75Yjmxk` **심플먼트홈 알렉사 선반** — 진행자 @asyouare1181 (프로필 이름 일치('애즈유아 |인테리어노하우 |홈쿡🍒'), 인포크링크 link.inpock.co.kr/asyouare1181)
+  - 40위 `DX3LBUqERfp` **우리별피자 특별가 공구** — 진행자 @olijini_4 (닌자초퍼 기존 검증 계정)
+  - 41위 `DXJm1wZEIo0` **경자국밥 8+1 (순대국밥, 돼지국밥)** — 진행자 @olijini_4 (닌자초퍼 기존 검증 계정)
+  - 44위 `DX0xwsFEoPg` **명란톡톡 2.5 저염명란젓** — 진행자 @olijini_4 (닌자초퍼 기존 검증 계정)
+  - 45위 `DXDBI5xAsL0` **✨깜짝 이벤트 연장✨ 경자국밥은 진리❤️** — 진행자 @haune_always (하유네 기존 검증 계정)
+  - 46위 `DWBvSfyEk2v` **진짜 맛있어요!! 진심입니다❤️가메골x곰표 왕만두⭐** — 진행자 @haune_always (하유네 기존 검증 계정)
+- **상태**: 진행중 38 · 오늘마감 2 · 오픈예정 10(그중 오늘 오픈 2건: 나트랑 여행 12/29 오전 10시 · 도시농장 로얄벌꿀고구마 12/29 오전 10시). code·title·id 중복 0, rank 1~50 연속, `checked` 2026-12-29 07:41 전건, `refUrl` 50/50 존재. `work/20261229-0700/gonggu_audit.md`·`gonggu_table.md`·`details.json`·`build_today.py`가 수집 산출물입니다.
+
+| 순위 | 코드 | 상품 | 진행자 | 링크 | 기간 | 가격 | 상태 | url |
+|---|---|---|---|---|---|---|---|---|
+| 1 | `DXdZOpOE0XB` | 미스터버블 유아 목욕용품🫧 | @__snubble.home | 게시물 | 12/28(월) 오전 10시 ~ 12/31(목) 까지 | 27,900원 | 진행중 | https://www.instagram.com/p/DheRdr8nzQL/ |
+| 2 | `DWHs6ReCtIr` | 튤립사운드북 & 아이스크림봉봉 | @olijini_4 | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 32,650원 | 진행중 | https://www.instagram.com/olijini_4/ |
+| 3 | `DXO049eAcNw` | 나트랑 여행 숙소 3 택1 호텔 항공 특가공구 해외여행 패키지 | @lulu_camping | 프로필 | 12/29(화) 오전 10시 ~ 1/5(화) 까지 | 599,000원 | 오픈예정 | https://www.instagram.com/lulu_camping/ |
+| 4 | `DXy1FTnDVkL` | 호주어그 미국어그 어그 공구 | @olijini_4 | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 90,200원 | 진행중 | https://www.instagram.com/olijini_4/ |
+| 5 | `DWEz6n7k3Wp` | 요즘 제일 핫한 가위죠!!❤️ 1개만 구매해도 6,900원에 무료배송‼️ | @haune_always | 프로필 | 12/28(월) ~ 1/4(월) 오전 10시 까지 | 6,900원 | 진행중 | https://www.instagram.com/haune_always/ |
+| 6 | `DXd7dTiFkiB` | 호들 낮잠이불 \| 3월 어린이집 입소 전에 꼭! | @bambi_rin | 프로필 | 1/28(목) ~ 2/1(월) 까지 | 185,000원 | 오픈예정 | https://www.instagram.com/bambi_rin/ |
+| 7 | `DXIJkpQAiDo` | 젬소 속눈썹 영양제, 로마니 블랙세럼 | @0401_sy | 게시물 | 12/28(월) 오전 10시 ~ 12/30(수) 까지 | 39,900원 | 진행중 | https://www.instagram.com/p/Dhcdt5okeMu/ |
+| 8 | `DXU-mSgE5L-` | 라꽁비에뜨 버터 가염 무염 | @jelly_ddori | 프로필 | 12/28(월) 오전 10시 ~ 1/3(일) 까지 | 35,000원 | 진행중 | https://www.instagram.com/jelly_ddori/ |
+| 9 | `DXga-1VEZP0` | ‘트로이아르케 힐링 칵테일 앰플토너‘ 최저가 마켓 오픈! | @lee.cheon.couple | 프로필 | 12/28(월) 오전 10시 ~ 12/31(목) 까지 | 83,000원 | 진행중 | https://www.instagram.com/lee.cheon.couple/ |
+| 10 | `DWUsAKqDXGM` | 옴모크레용 | @olijini_4 | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 21,900원 | 진행중 | https://www.instagram.com/olijini_4/ |
+| 11 | `DWi9i35E-5s` | 이니셜 각인 키즈 바라클라바 | @seo.on_log | 프로필 | 12/24(목) ~ 12/30(수) 까지 | 18,050원 | 진행중 | https://www.instagram.com/seo.on_log/ |
+| 12 | `DX67n_EAZ4y` | 공부방 정리 1티어 아이템 ‘리템X하유네’ | @haune_always | 프로필 | 12/24(목) ~ 12/31(목) 까지 | 2,900원 | 진행중 | https://www.instagram.com/haune_always/ |
+| 13 | `DX3UjTcEh5N` | 실리콘 투약병 공구오픈🔛 | @haune_always | 프로필 | 1/1(금) ~ 1/8(금) 까지 | 300원 | 오픈예정 | https://www.instagram.com/haune_always/ |
+| 14 | `DW3nDVRDifN` | 아넬라 퓨레 로지오가닉 떡뻥 최대 63%할인 연말 특별공구 | @yunu_uno | 프로필 | 12/28(월) ~ 12/31(목) 까지 | 28,900원 | 진행중 | https://www.instagram.com/yunu_uno/ |
+| 15 | `DWjUcpYkMYm` | 사파 플레이어 & 슈퍼심플송 / 페파피그 | @euno._.mommy | 프로필 | 12/28(월) ~ 1/3(일) 밤 11시 까지 | 69,000원 | 진행중 | https://www.instagram.com/euno._.mommy/ |
+| 16 | `DXQPBCASuzo` | 아베크 플레이짐 \| 우리 집이 프라이빗 키즈카페로! | @bambi_rin | 프로필 | 1/11(월) ~ 1/14(목) 까지 | 89,000원 | 오픈예정 | https://www.instagram.com/bambi_rin/ |
+| 17 | `DX60PxSk_oJ` | 에이봉 패딩 우주복 공구 (12/28~12/31) | @dongle__baby | 게시물 | 12/28(월) ~ 12/31(목) 까지 | 49,500원 | 진행중 | https://www.instagram.com/p/DhURxkCojuj/ |
+| 18 | `DWaLXmTjxjm` | 🎀오뜨베베 아기옷 공구 모음전🎀 | @jun_s2_56 | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 11,700원 | 진행중 | https://www.instagram.com/jun_s2_56/ |
+| 19 | `DXJamxQjA79` | 이거 없으면 세탁 못해요! 세탁박사 오픈🔛 | @haune_always | 프로필 | 12/28(월) ~ 1/4(월) 밤 11시 까지 | 13,500원 | 진행중 | https://www.instagram.com/haune_always/ |
+| 20 | `DWBKRrlCuXX` | 사이즈고민없는⭐올핏 | @haune_always | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 6,900원 | 진행중 | https://www.instagram.com/haune_always/ |
+| 21 | `DXGE-aAknCf` | 호들 낮잠이불 최저가 핫딜 | @luv.pero | 프로필 | 1/17(일) ~ 1/20(수) 까지 | 215,000원 | 오픈예정 | https://www.instagram.com/luv.pero/ |
+| 22 | `DXRSz4ej-md` | 레벨릭스 썼다 지웠다 쉽게 시작하는 워크북 5종 | @iam.hayan | 프로필 | 12/28(월) 오전 10시 ~ 12/30(수) 까지 | 9,900원 | 진행중 | https://www.instagram.com/iam.hayan/ |
+| 23 | `DX00SDIkv4r` | 투에이치 테이프형 곰팡이제거제 | @hahamom_log | 프로필 | 12/24(목) 오전 10시 ~ 12/31(목) 까지 | 18,900원 | 진행중 | https://www.instagram.com/hahamom_log/ |
+| 24 | `DXToCmSA6kL` | 호주 어그 신상 최대보유 마켓 🔥 | @oneulhee | 프로필 | 12/28(월) 저녁 8시 ~ 1/4(월) 까지 | 71,100원 | 진행중 | https://www.instagram.com/oneulhee/ |
+| 25 | `DXWooqUDkCy` | 요리꿀템 ! 모두의푸드 야채/사골/멸치육수 오픈했어요. | @haune_always | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 7,900원 | 진행중 | https://www.instagram.com/haune_always/ |
+| 26 | `DXOABJyllgh` | 4만원대 무연마 스텐 가열식 가습기 | @euno._.mommy | 프로필 | 12/28(월) ~ 1/3(일) 밤 11시 까지 | 49,800원 | 진행중 | https://www.instagram.com/euno._.mommy/ |
+| 27 | `DWNKAKQFwf4` | [맥씽크] 큐브 자석 블럭 300피스 피규어 10개포함 | @hiangggg_2 | 프로필 | 12/26(토) 오전 11시 ~ 1/2(토) 까지 | 29,800원 | 진행중 | https://www.instagram.com/hiangggg_2/ |
+| 28 | `DXROYJqD2Cw` | ✔️신학기 준비물 모음전, 실시간 업뎃중 | @jun_s2_56 | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 3,800원 | 진행중 | https://www.instagram.com/jun_s2_56/ |
+| 29 | `DXZZaz4Debp` | 비비안 착시 기모 스타킹 | @oneulhee | 프로필 | 12/28(월) 저녁 8시 ~ 12/31(목) 까지 | 16,900원 | 진행중 | https://www.instagram.com/oneulhee/ |
+| 30 | `DXDiOT_CorO` | 마망코르 낮잠이불 신상 | @jelly_ddori | 프로필 | 1/7(목) 오전 10시 ~ 1/14(목) 까지 | 138,900원 | 오픈예정 | https://www.instagram.com/jelly_ddori/ |
+| 31 | `DXxhKnoGtdE` | 프레벨롱 골라담기 | @bambi_rin | 프로필 | 12/30(수) ~ 12/31(목) 까지 | 2,800원 | 오픈예정 | https://www.instagram.com/bambi_rin/ |
+| 32 | `DXsKk3bAcUI` | 미니깜찍 팝업북 전 시리즈 -선택구매 | @hiangggg_2 | 프로필 | 12/24(목) 오후 1시 ~ 12/30(수) 까지 | 31,850원 | 진행중 | https://www.instagram.com/hiangggg_2/ |
+| 33 | `DXFJY5wE3ld` | 자브 보냉 백팩 \| 기저귀가방도 이렇게 예쁠 수 있다고? | @bambi_rin | 프로필 | 1/7(목) ~ 1/10(일) 까지 | 89,000원 | 오픈예정 | https://www.instagram.com/bambi_rin/ |
+| 34 | `DXVC9Xfg1zr` | 도무스 가습기 | @olijini_4 | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 49,800원 | 진행중 | https://www.instagram.com/olijini_4/ |
+| 35 | `DWeje-4E9fU` | 몽쿨 유모차 방풍커버 | @olijini_4 | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 44,000원 | 진행중 | https://www.instagram.com/olijini_4/ |
+| 36 | `DXJXfQEkaLB` | 73%할인 32만>8만원대 회전책장 아기책장 아기가구 | @todayharu_mom | 게시물 | 12/28(월) ~ 1/3(일) 까지 | 89,800원 | 진행중 | https://www.instagram.com/reel/DhfdaBhhuAR/ |
+| 37 | `DXL-2qlkjFk` | 레몬테라피 주방세제 젖병세정 4L×2개 + 공병 | @rami_eun.j | 프로필 | 12/22(화) 오전 10시 ~ 12/29(화) 까지 | 15,900원 | 오늘마감 | https://www.instagram.com/rami_eun.j/ |
+| 38 | `DXobQh1ENZN` | 우아한김 조미김 무조미김 김자반 포켓국 유기농보리차 | @jelly_ddori | 프로필 | 12/29(화) ~ 1/1(금) 까지 | 8,000원 | 진행중 | https://www.instagram.com/jelly_ddori/ |
+| 39 | `DXor75Yjmxk` | 심플먼트홈 알렉사 선반 | @asyouare1181 | 프로필 | 1/7(목) 오전 11시 ~ 1/12(화) 까지 | 71,910원 | 오픈예정 | https://www.instagram.com/asyouare1181/ |
+| 40 | `DX3LBUqERfp` | 우리별피자 특별가 공구 | @olijini_4 | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 11,900원 | 진행중 | https://www.instagram.com/olijini_4/ |
+| 41 | `DXJm1wZEIo0` | 경자국밥 8+1 (순대국밥, 돼지국밥) | @olijini_4 | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 6,900원 | 진행중 | https://www.instagram.com/olijini_4/ |
+| 42 | `DWDALZ2kpLz` | 무설탕 꿔바로우?.. 저당 고단백 통닭가슴살 핫딜 | @hr914 | 프로필 | 12/22(화) 오전 9시 ~ 12/29(화) 까지 | 31,900원 | 오늘마감 | https://www.instagram.com/hr914/ |
+| 43 | `DWYBvj2i9V-` | 도시농장 로얄벌꿀고구마 | @jelly_ddori | 프로필 | 12/29(화) 오전 10시 ~ 1/1(금) 까지 | 27,900원 | 오픈예정 | https://www.instagram.com/jelly_ddori/ |
+| 44 | `DX0xwsFEoPg` | 명란톡톡 2.5 저염명란젓 | @olijini_4 | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 23,500원 | 진행중 | https://www.instagram.com/olijini_4/ |
+| 45 | `DXDBI5xAsL0` | ✨깜짝 이벤트 연장✨ 경자국밥은 진리❤️ | @haune_always | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 6,900원 | 진행중 | https://www.instagram.com/haune_always/ |
+| 46 | `DWBvSfyEk2v` | 진짜 맛있어요!! 진심입니다❤️가메골x곰표 왕만두⭐ | @haune_always | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 18,900원 | 진행중 | https://www.instagram.com/haune_always/ |
+| 47 | `DWOOeFvE5s2` | ✨깜짝 이벤트 연장✨ 12월 공구 경자국밥은 진리❤️ | @haune_always | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 6,900원 | 진행중 | https://www.instagram.com/haune_always/ |
+| 48 | `DXHZ9HXEbf3` | 고구메스, 명품 고구마 | @tteokguk2025 | 프로필 | 12/25(금) 오전 10시 ~ 12/31(목) 까지 | 16,800원 | 진행중 | https://www.instagram.com/tteokguk2025/ |
+| 49 | `DXdabmgz_fy` | 밥도둑 종결❤️명란김 | @haune_always | 프로필 | 12/28(월) ~ 1/4(월) 까지 | 9,500원 | 진행중 | https://www.instagram.com/haune_always/ |
+| 50 | `DWbDfThEWuU` | 가나슈 초코모찌핫딜 적앙금모찌 딸기 감귤 바나나 택배로받는 디저트✨️ | @hr914 | 프로필 | 12/26(토) 밤 9시 ~ 1/2(토) 까지 | 13,900원 | 진행중 | https://www.instagram.com/hr914/ |
+
+### 5) 무결성 · 시각 · 배포
+
+- 건수: **deals 100 · lives 96 · weekend 77 · gonggu 50**. 각 배열 `id` 중복 0 · deals·lives·weekend `url` 중복 0 · deals `name` 중복 0 · gonggu `code`·`title` 중복 0 · gonggu `refUrl` 누락 0 · 필수 필드 누락 0.
+  - 오늘공구 `url`은 같은 진행자의 여러 공구가 인스타그램 프로필 주소를 공유하는 것이 링크 규칙상 정상입니다(프로필 46건 · 게시물 4건 · 09now 폴백 0건, 프로필 주소 공유 9개).
+  - 핫딜 구성: 판매처 오늘의집 100 / 카테고리 키즈 26 · 유아용품 14 · 기저귀·물티슈 14 · 간식 12 · 음료·유제품 11 · 과일·채소 8 · 분유·이유식 8 · 냉동·간편식 7. 상품 이미지 100/100 · `price >= was` 0 · 할인율 산식 불일치 0 · 72시간 경과 잔존 0(다음 도래 오늘 11:13 35건(`new-20261226-a1`~`new-20261226-a36`), 11:20 37건(`new-20261226-b1`~`new-20261226-b34`), 12:09 3건(`new-20261226-c1`~`new-20261226-c3`), 16:07 1건(`new-20261226-e1`), 19:07 1건(`new-20261226-f1`)).
+  - 라이브 구성: 네이버 쇼핑라이브 52 · 카카오 쇼핑라이브 44, 날짜별 12/29 27 · 12/30 11 · 12/31 4 · 1/1 3 · 1/2 3 · 1/3 2 · 1/4 14 · 1/5 24 · 1/6 8. 이미지 96/96 · url 중복 0 · 시작 지난 방송 0.
+  - 주말 구성: 겨울축제 29 · 전시·체험 23 · 팝업 11 · 도서관·박물관 11 · 공원·자연 3. 신규 5건(wk-116~120) 이미지 실물 확인(`images/wk-116.jpg` 95,437 · `wk-117.jpg` 68,917 · `wk-118.jpg` 287,290 · `wk-119.jpg` 314,117 · `wk-120.jpg` 298,810 bytes) · 기존 1건(wk-26)은 직전 회차와 동일하게 image `""` 유지 · `wk-91` 마곡 위시 빌리지 제거.
+- **시각 정합성**: 통합 실행 시각은 **2026-12-29 07:47 (KST)**. 초안의 `weekendUpdatedAt`(07:28)과 `gongguUpdatedAt`·`gongguLinkCheckedAt`(07:41)은 모두 통합 시각 이전의 실제 확인 시각이라 미래가 아닙니다. `updatedAt`은 초안의 최신 확인 시각 **`2026-12-29T07:41:00+09:00`**으로 기록했습니다. 전 항목 `checked`·`addedAt`·본문 시각 문구가 통합 시각을 넘지 않음을 병합 스크립트에서 확인했습니다.
+- `cd subak-hotdeal && python3 build.py` → `index.html` 내장 `EMBEDDED` 갱신(딜 100건 · 라이브 96건 · 주말 77건 · 오늘공구 50건 · 확인 2026-12-29T07:41:00+09:00). 내장 `EMBEDDED`와 `deals.json` **완전 일치(JSON 동등) 확인**.
+- 배포 대상: `deals.json`, `index.html`, `SOURCES.md`, `images/wk-116.jpg`~`wk-120.jpg`. 초안·작업 파일은 `work/20261229-0700/`(merge_1229.py · deals.backup.0700.json · gonggu_audit.md · gonggu_table.md · image_check.json · wk/ · live/ 등)와 `work/draft_part1.json`·`work/draft_gonggu.json`에 있으며 커밋에 넣지 않았습니다.
+- 이 절이 이번 회차 확인 근거의 기록본입니다.
+
